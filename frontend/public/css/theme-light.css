@@ -1,0 +1,1280 @@
+/* ==========================================================================
+   Ergonomic Musical Instruments - Light Mode Engine Overrides
+   ========================================================================== */
+
+/* 1. Global Page Background & Root Defaults */
+html.theme-light,
+body.theme-light {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+/* 2. Top Trust & Value Bar */
+body.theme-light .bg-gradient-to-r[class*="from-obsidian"],
+body.theme-light div[class*="bg-gradient"][class*="from-obsidian"] {
+  background: #f1f5f9 !important;
+  background-image: none !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+  color: #475569 !important;
+}
+
+body.theme-light .bg-gradient-to-r[class*="from-obsidian"] span,
+body.theme-light .bg-gradient-to-r[class*="from-obsidian"] a {
+  color: #475569 !important;
+}
+
+body.theme-light .bg-gradient-to-r[class*="from-obsidian"] a:hover {
+  color: #b45309 !important;
+}
+
+body.theme-light .bg-gradient-to-r[class*="from-obsidian"] .text-amber-400 {
+  color: #b45309 !important;
+}
+
+body.theme-light .bg-gradient-to-r[class*="from-obsidian"] .text-emerald-400 {
+  color: #047857 !important;
+}
+
+body.theme-light .bg-gradient-to-r[class*="from-obsidian"] .text-sky-400 {
+  color: #0284c7 !important;
+}
+
+body.theme-light .bg-gradient-to-r[class*="from-obsidian"] .text-slate-700 {
+  color: #cbd5e1 !important;
+}
+
+/* 3. Main Navigation Header */
+body.theme-light header {
+  background-color: rgba(255, 255, 255, 0.96) !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+body.theme-light header a div.text-white {
+  color: #0f172a !important;
+}
+
+body.theme-light header a div.text-slate-400 {
+  color: #64748b !important;
+}
+
+/* Search input in header */
+body.theme-light header input[name="q"],
+body.theme-light input[type="text"],
+body.theme-light input[type="tel"],
+body.theme-light input[type="email"],
+body.theme-light input[type="password"],
+body.theme-light select,
+body.theme-light textarea {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+body.theme-light header input[name="q"]::placeholder,
+body.theme-light input::placeholder,
+body.theme-light textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+body.theme-light header input[name="q"]:focus {
+  border-color: #f59e0b !important;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2) !important;
+}
+
+/* Search submit button */
+body.theme-light header button[type="submit"] {
+  background-color: #f59e0b !important;
+  color: #04070e !important;
+}
+
+/* Live Search Autocomplete Dropdown in Light Mode */
+body.theme-light .emi-live-search-dropdown {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  box-shadow: 0 16px 40px -8px rgba(15, 23, 42, 0.15), 0 4px 12px rgba(15, 23, 42, 0.05) !important;
+}
+
+body.theme-light .emi-live-search-header {
+  background-color: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+  color: #b45309 !important;
+}
+
+body.theme-light .emi-live-search-item {
+  border-color: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+body.theme-light .emi-live-search-item:hover,
+body.theme-light .emi-live-search-item.is-selected {
+  background-color: #f8fafc !important;
+}
+
+body.theme-light .emi-live-search-item-title {
+  color: #0f172a !important;
+}
+
+body.theme-light .emi-live-search-item-brand {
+  color: #64748b !important;
+}
+
+body.theme-light .emi-live-search-thumb {
+  background-color: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+}
+
+body.theme-light .emi-live-search-footer {
+  background-color: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+}
+
+body.theme-light #mobile-search-bar {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* Fit Finder CTA button in header */
+body.theme-light a[href*="finder=open"] {
+  background: #fef3c7 !important;
+  border-color: #f59e0b !important;
+  color: #92400e !important;
+}
+
+body.theme-light a[href*="finder=open"]:hover {
+  background: #fde68a !important;
+  color: #78350f !important;
+}
+
+/* Cart Button */
+body.theme-light a[href="/gio-hang"].rounded-xl {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+body.theme-light a[href="/gio-hang"].rounded-xl:hover {
+  border-color: #f59e0b !important;
+}
+
+body.theme-light a[href="/gio-hang"] .fa-bag-shopping {
+  color: #0f172a !important;
+}
+
+/* Theme & Lang Switcher Buttons */
+body.theme-light .emi-theme-toggle-btn,
+body.theme-light .emi-lang-toggle-btn {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+body.theme-light .emi-theme-toggle-btn:hover,
+body.theme-light .emi-lang-toggle-btn:hover {
+  border-color: #f59e0b !important;
+  background-color: #f8fafc !important;
+}
+
+/* User dropdown menu */
+body.theme-light #user-menu-dropdown > div {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1) !important;
+}
+
+body.theme-light #user-menu-dropdown a,
+body.theme-light #user-menu-dropdown button {
+  color: #334155 !important;
+}
+
+body.theme-light #user-menu-dropdown a:hover,
+body.theme-light #user-menu-dropdown button:hover {
+  background-color: #f1f5f9 !important;
+}
+
+/* 4. Sub-Navigation (Categories & Funnel Bar) */
+body.theme-light nav[class*="bg-obsidian"],
+body.theme-light nav {
+  background-color: #ffffff !important;
+  background-image: none !important;
+  border-top: 1px solid #e2e8f0 !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+body.theme-light nav a {
+  color: #334155 !important;
+}
+
+body.theme-light nav a:hover {
+  color: #b45309 !important;
+}
+
+body.theme-light nav a.text-amber-400 {
+  color: #b45309 !important;
+  font-weight: 700 !important;
+}
+
+body.theme-light nav a.text-emerald-400 {
+  color: #047857 !important;
+}
+
+body.theme-light nav a.text-purple-400 {
+  color: #7e22ce !important;
+}
+
+/* 5. Sections & Gradients (Hero, Fit Finder, Funnel, QC-55, etc.) */
+body.theme-light section,
+body.theme-light main {
+  background-color: #f8fafc !important;
+}
+
+/* Override all Tailwind dark gradients on sections & outer containers completely */
+body.theme-light section[class*="bg-gradient"],
+body.theme-light div[class*="bg-gradient"][class*="from-obsidian"],
+body.theme-light section[class*="from-obsidian"],
+body.theme-light section[class*="from-obsidian-950"],
+body.theme-light main > div[class*="from-obsidian-950"] {
+  background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 60%, #ffffff 100%) !important;
+  background-image: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 60%, #ffffff 100%) !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* Specific section alternates for visual depth */
+body.theme-light section#fit-finder,
+body.theme-light section[class*="bg-obsidian-900"] {
+  background-color: #ffffff !important;
+  background-image: none !important;
+  border-color: #e2e8f0 !important;
+}
+
+body.theme-light section[class*="bg-obsidian-850"] {
+  background-color: #f1f5f9 !important;
+  background-image: none !important;
+  border-color: #e2e8f0 !important;
+}
+
+body.theme-light section[class*="bg-obsidian-950"]:not(footer) {
+  background-color: #f8fafc !important;
+  background-image: none !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* Trade-In Banner Section */
+body.theme-light section[class*="from-amber-600"] {
+  background: linear-gradient(90deg, #fef3c7 0%, #f8fafc 50%, #d1fae5 100%) !important;
+  background-image: linear-gradient(90deg, #fef3c7 0%, #f8fafc 50%, #d1fae5 100%) !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* 6. Cards & Containers */
+body.theme-light .luxury-card {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05), 0 2px 6px -1px rgba(0, 0, 0, 0.02) !important;
+}
+
+body.theme-light .luxury-card:hover {
+  border-color: #f59e0b !important;
+  box-shadow: 0 16px 30px -8px rgba(0, 0, 0, 0.08), 0 0 15px -3px rgba(245, 158, 11, 0.2) !important;
+}
+
+/* Image containers inside cards & article blocks */
+body.theme-light .group\/img[class*="bg-obsidian"],
+body.theme-light [class*="luxury-card"] div[class*="bg-obsidian"],
+body.theme-light [class*="luxury-card"] a[class*="bg-obsidian"],
+body.theme-light article a[class*="bg-obsidian"],
+body.theme-light div[class*="bg-obsidian-950"],
+body.theme-light div[class*="bg-obsidian-900"],
+body.theme-light div[class*="bg-obsidian-850"],
+body.theme-light a.block[class*="bg-obsidian-950"] {
+  background-color: #f1f5f9 !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* Dark transparent image overlays - ensure they remain transparent so photos are never covered */
+body.theme-light div.absolute[class*="from-obsidian-950"],
+body.theme-light div.absolute[class*="from-obsidian-900"],
+body.theme-light div[class*="from-obsidian-950\/"],
+body.theme-light .emi-img-overlay {
+  background: linear-gradient(to top, rgba(15, 23, 42, 0.45) 0%, rgba(15, 23, 42, 0.05) 50%, transparent 100%) !important;
+  background-image: linear-gradient(to top, rgba(15, 23, 42, 0.45) 0%, rgba(15, 23, 42, 0.05) 50%, transparent 100%) !important;
+}
+
+/* 7. Typography & Headings */
+body.theme-light h1,
+body.theme-light h2,
+body.theme-light h3,
+body.theme-light h4,
+body.theme-light h5,
+body.theme-light h6 {
+  color: #0f172a !important;
+}
+
+body.theme-light .text-white {
+  color: #0f172a !important;
+}
+
+body.theme-light p {
+  color: #334155 !important;
+}
+
+body.theme-light .text-slate-200,
+body.theme-light .text-slate-300 {
+  color: #334155 !important;
+}
+
+body.theme-light .text-slate-400 {
+  color: #475569 !important;
+}
+
+body.theme-light .text-slate-500 {
+  color: #64748b !important;
+}
+
+/* Gold Gradient Text */
+body.theme-light .gold-gradient-text {
+  background: linear-gradient(135deg, #92400e 0%, #b45309 50%, #d97706 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+/* Color Accent Text on Light Mode */
+body.theme-light .text-amber-400,
+body.theme-light .text-amber-300 {
+  color: #b45309 !important;
+}
+
+body.theme-light .text-emerald-400,
+body.theme-light .text-emerald-300 {
+  color: #047857 !important;
+}
+
+body.theme-light .text-sky-400,
+body.theme-light .text-sky-300 {
+  color: #0369a1 !important;
+}
+
+body.theme-light .text-purple-400,
+body.theme-light .text-purple-300 {
+  color: #7e22ce !important;
+}
+
+body.theme-light .text-rose-400 {
+  color: #be123c !important;
+}
+
+/* 8. Action Buttons & Badges (Keep high contrast) */
+body.theme-light .text-obsidian-950,
+body.theme-light [class*="bg-amber"] .text-obsidian-950,
+body.theme-light a[class*="bg-amber"] span,
+body.theme-light button[class*="bg-amber"] span {
+  color: #04070e !important;
+}
+
+body.theme-light [class*="bg-amber-500"] .text-white,
+body.theme-light [class*="bg-amber-600"] .text-white,
+body.theme-light [class*="bg-emerald-500"] .text-white,
+body.theme-light [class*="bg-rose-500"] .text-white,
+body.theme-light [class*="bg-red-500"] .text-white,
+body.theme-light [class*="bg-blue-500"] .text-white,
+body.theme-light [class*="bg-purple-500"] .text-white,
+body.theme-light button[type="submit"].text-white,
+body.theme-light button.bg-amber-600 {
+  color: #ffffff !important;
+}
+
+/* Ghost / Outlined Buttons on Light Mode */
+body.theme-light a[href="/san-pham"][class*="bg-white"],
+body.theme-light [class*="bg-white\/5"],
+body.theme-light [class*="bg-white\/10"],
+body.theme-light [class*="bg-white\/15"] {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+body.theme-light a[href="/san-pham"][class*="bg-white"]:hover,
+body.theme-light [class*="bg-white\/5"]:hover,
+body.theme-light [class*="bg-white\/10"]:hover {
+  background-color: #f1f5f9 !important;
+  border-color: #94a3b8 !important;
+}
+
+/* Hero Badge: "Tiên Phong Công Nghệ Nhạc Cụ Cơ Sinh Học" */
+body.theme-light div.inline-flex[class*="bg-white"] {
+  background-color: #ffffff !important;
+  border: 1px solid #fde68a !important;
+  color: #b45309 !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+body.theme-light div.inline-flex[class*="bg-white"] span {
+  color: #b45309 !important;
+}
+
+/* 9. Universal Borders */
+body.theme-light [class*="border-white\/"],
+body.theme-light .border-white\/5,
+body.theme-light .border-white\/10,
+body.theme-light .border-white\/15,
+body.theme-light .border-white\/20,
+body.theme-light .border-slate-700,
+body.theme-light .border-slate-700\/80,
+body.theme-light .border-slate-700\/60 {
+  border-color: #e2e8f0 !important;
+}
+
+/* 10. Standalone Auth Pages (Login, Register, Password Reset) */
+body.theme-light.bg-slate-900,
+body.theme-light .bg-slate-900 {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+body.theme-light .bg-slate-800,
+body.theme-light .bg-slate-800\/90 {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* 10.1 Universal Form Controls & Inputs (Contact, Trade-In, Checkout, Auth) */
+body.theme-light input:not([type="radio"]):not([type="checkbox"]):not([type="submit"]):not([type="button"]),
+body.theme-light input[type="text"],
+body.theme-light input[type="tel"],
+body.theme-light input[type="email"],
+body.theme-light input[type="password"],
+body.theme-light input[type="number"],
+body.theme-light input[type="search"],
+body.theme-light select,
+body.theme-light textarea {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+body.theme-light input[type="tel"] {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+body.theme-light input::placeholder,
+body.theme-light textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+body.theme-light input:focus,
+body.theme-light select:focus,
+body.theme-light textarea:focus {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #f59e0b !important;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.18) !important;
+  outline: none !important;
+}
+
+body.theme-light form label,
+body.theme-light label[class*="text-slate-300"],
+body.theme-light label[class*="text-slate-400"] {
+  color: #334155 !important;
+}
+
+/* 10.2 User Account Dropdowns (Navbar & Topbar) */
+body.theme-light #navbar-user-dropdown > div,
+body.theme-light #user-menu-dropdown > div {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.15), 0 4px 6px -2px rgba(15, 23, 42, 0.05) !important;
+}
+
+body.theme-light #navbar-user-dropdown a,
+body.theme-light #user-menu-dropdown a {
+  color: #334155 !important;
+}
+
+body.theme-light #navbar-user-dropdown a:hover,
+body.theme-light #user-menu-dropdown a:hover {
+  background-color: #f1f5f9 !important;
+  color: #b45309 !important;
+}
+
+body.theme-light #navbar-user-dropdown button,
+body.theme-light #user-menu-dropdown button {
+  color: #e11d48 !important;
+}
+
+body.theme-light #navbar-user-dropdown button:hover,
+body.theme-light #user-menu-dropdown button:hover {
+  background-color: #fff1f2 !important;
+}
+
+body.theme-light #navbar-user-dropdown .border-b,
+body.theme-light #navbar-user-dropdown .border-t,
+body.theme-light #user-menu-dropdown .border-b,
+body.theme-light #user-menu-dropdown .border-t {
+  border-color: #e2e8f0 !important;
+}
+
+body.theme-light #navbar-user-dropdown .text-white,
+body.theme-light #user-menu-dropdown .text-white {
+  color: #0f172a !important;
+}
+
+body.theme-light a[href="/dang-nhap"][class*="bg-obsidian"],
+body.theme-light #navbar-user-btn {
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+body.theme-light a[href="/dang-nhap"][class*="bg-obsidian"]:hover,
+body.theme-light #navbar-user-btn:hover {
+  border-color: #f59e0b !important;
+  color: #b45309 !important;
+}
+
+/* 11. Footer Light Mode */
+body.theme-light footer,
+body.theme-light footer[class*="bg-obsidian"] {
+  background-color: #f8fafc !important;
+  background-image: none !important;
+  color: #475569 !important;
+  border-top: 1px solid #e2e8f0 !important;
+}
+
+body.theme-light footer h4,
+body.theme-light footer .font-heading,
+body.theme-light footer .text-white,
+body.theme-light footer span.text-white {
+  color: #0f172a !important;
+}
+
+body.theme-light footer p.text-slate-400,
+body.theme-light footer .text-slate-400 {
+  color: #64748b !important;
+}
+
+body.theme-light footer a {
+  color: #475569 !important;
+}
+
+body.theme-light footer a:hover {
+  color: #b45309 !important;
+}
+
+body.theme-light footer .text-slate-300 {
+  color: #334155 !important;
+}
+
+/* Pillar icon boxes in footer */
+body.theme-light footer [class*="bg-amber-500\/"] {
+  background-color: #fef3c7 !important;
+  border-color: #fde68a !important;
+  color: #b45309 !important;
+}
+
+body.theme-light footer [class*="bg-emerald-500\/"] {
+  background-color: #d1fae5 !important;
+  border-color: #a7f3d0 !important;
+  color: #047857 !important;
+}
+
+body.theme-light footer [class*="bg-sky-500\/"] {
+  background-color: #e0f2fe !important;
+  border-color: #bae6fd !important;
+  color: #0284c7 !important;
+}
+
+body.theme-light footer [class*="bg-purple-500\/"] {
+  background-color: #f3e8ff !important;
+  border-color: #e9d5ff !important;
+  color: #7e22ce !important;
+}
+
+/* Footer dividing borders */
+body.theme-light footer .border-b,
+body.theme-light footer .border-t,
+body.theme-light footer [class*="border-white\/"] {
+  border-color: #e2e8f0 !important;
+}
+
+/* Footer bottom payment icons */
+body.theme-light footer .fa-cc-visa,
+body.theme-light footer .fa-cc-mastercard {
+  color: #64748b !important;
+}
+
+body.theme-light footer .fa-cc-visa:hover,
+body.theme-light footer .fa-cc-mastercard:hover {
+  color: #0f172a !important;
+}
+
+body.theme-light footer .fa-qrcode {
+  color: #b45309 !important;
+}
+
+/* 12. Floating Scroll-to-Top */
+#emi-scroll-top {
+  box-shadow: 0 10px 25px -5px rgba(245, 158, 11, 0.5);
+}
+
+/* 13. Comprehensive Components & Pages Refinements */
+
+/* Breadcrumb Bar across Subpages (Articles, About, Contact, Product Detail) */
+body.theme-light div[class*="bg-obsidian-900\/40"] {
+  background-color: #f1f5f9 !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+nav, nav a, nav span,
+body.theme-light nav,
+body.theme-light nav a,
+body.theme-light nav span {
+  font-family: 'Plus Jakarta Sans', 'Be Vietnam Pro', sans-serif !important;
+}
+
+body.theme-light div[class*="bg-obsidian-900\/40"] a,
+body.theme-light nav[class*="text-slate-400"] a {
+  color: #475569 !important;
+  text-decoration: none !important;
+}
+
+body.theme-light div[class*="bg-obsidian-900\/40"] a:hover,
+body.theme-light nav[class*="text-slate-400"] a:hover {
+  color: #b45309 !important;
+  text-decoration: underline !important;
+}
+
+body.theme-light div[class*="bg-obsidian-900\/40"] span.text-white,
+body.theme-light nav[class*="text-slate-400"] span.text-white {
+  color: #0f172a !important;
+}
+
+/* Prevent Google Translate from reverting to browser serif (Times New Roman) font */
+font, font * {
+  font-family: inherit !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
+  color: inherit !important;
+  background: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  text-decoration: none !important;
+}
+
+/* Prevent text turning white on hover in Light Mode */
+body.theme-light .hover\:text-white:hover {
+  color: #0f172a !important;
+}
+
+body.theme-light a.hover\:text-white:hover {
+  color: #b45309 !important;
+}
+
+/* Radio & Checkbox Filters & Size Chips (Product listing & Product Detail) */
+body.theme-light label {
+  color: #334155 !important;
+}
+
+body.theme-light input[type="radio"]:not(.hidden) {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+}
+
+body.theme-light input[type="radio"]:checked:not(.hidden) {
+  background-color: #f59e0b !important;
+  border-color: #f59e0b !important;
+}
+
+/* Size Chips (Size S, M, L) in Filters and Setup Forms */
+body.theme-light label.cursor-pointer input[type="radio"] + div {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #334155 !important;
+}
+
+body.theme-light label.cursor-pointer input[type="radio"] + div strong {
+  color: #0f172a !important;
+}
+
+body.theme-light label.cursor-pointer input[type="radio"]:checked + div {
+  background-color: #fef3c7 !important;
+  border-color: #f59e0b !important;
+  color: #92400e !important;
+}
+
+body.theme-light label.cursor-pointer input[type="radio"]:checked + div strong {
+  color: #92400e !important;
+}
+
+/* Quantity Picker Controls (Product Detail & Cart) */
+body.theme-light .w-28.flex[class*="bg-obsidian"],
+body.theme-light form[action*="cap-nhat"].flex[class*="bg-obsidian"] {
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+body.theme-light .w-28.flex[class*="bg-obsidian"] input,
+body.theme-light form[action*="cap-nhat"].flex[class*="bg-obsidian"] input {
+  color: #0f172a !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+body.theme-light .w-28.flex[class*="bg-obsidian"] button,
+body.theme-light form[action*="cap-nhat"].flex[class*="bg-obsidian"] button {
+  color: #475569 !important;
+}
+
+body.theme-light .w-28.flex[class*="bg-obsidian"] button:hover,
+body.theme-light form[action*="cap-nhat"].flex[class*="bg-obsidian"] button:hover {
+  color: #0f172a !important;
+}
+
+/* Table Dividing Lines & Spec Rows */
+body.theme-light .divide-y > * + *,
+body.theme-light [class*="divide-white\/"] > * + * {
+  border-color: #e2e8f0 !important;
+}
+
+/* Biomechanical Spec Grid Cards (Product Detail & Inspection) */
+body.theme-light div[class*="bg-obsidian-950\/80"],
+body.theme-light div[class*="bg-obsidian-900\/80"] {
+  background-color: #f1f5f9 !important;
+  border-color: #e2e8f0 !important;
+}
+
+body.theme-light div[class*="bg-obsidian-950\/80"] strong,
+body.theme-light div[class*="bg-obsidian-900\/80"] strong {
+  color: #b45309 !important;
+}
+
+/* Product & Showcase Floating Badges on Images (Trọng lượng, Cần đàn, Cỡ tay, Thương hiệu) */
+body.theme-light [class*="bg-black\/"],
+body.theme-light span[class*="bg-black"],
+body.theme-light span.backdrop-blur-md[class*="bg-black"],
+body.theme-light span.backdrop-blur-sm[class*="bg-black"],
+body.theme-light .emi-spec-badge,
+body.theme-light div.absolute > span[class*="bg-black"],
+body.theme-light div.absolute span[class*="bg-black\/60"],
+body.theme-light div.absolute span[class*="bg-black\/70"],
+body.theme-light span[class*="bg-obsidian-950\/80"],
+body.theme-light span[class*="bg-obsidian-900\/80"] {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1) !important;
+  font-weight: 700 !important;
+}
+
+body.theme-light [class*="bg-black\/"] span,
+body.theme-light [class*="bg-black\/"] strong,
+body.theme-light [class*="bg-black\/"] i,
+body.theme-light div.absolute > span[class*="bg-black"] span {
+  color: #0f172a !important;
+}
+
+body.theme-light [class*="bg-black\/50"] {
+  background-color: #ffffff !important;
+  border: 1px solid #fde68a !important;
+  color: #b45309 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06) !important;
+}
+
+body.theme-light [class*="bg-black\/50"] i,
+body.theme-light [class*="bg-black\/50"] span {
+  color: #b45309 !important;
+}
+
+/* Category Filter Tabs (Articles Listing) */
+body.theme-light a[class*="bg-obsidian-900"] {
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #334155 !important;
+}
+
+body.theme-light a[class*="bg-obsidian-900"]:hover {
+  border-color: #f59e0b !important;
+  color: #b45309 !important;
+  background-color: #fffbeb !important;
+}
+
+/* Article Prose Typography (Article Detail) */
+body.theme-light .prose,
+body.theme-light .prose-invert {
+  color: #334155 !important;
+}
+
+body.theme-light .prose h1,
+body.theme-light .prose h2,
+body.theme-light .prose h3,
+body.theme-light .prose h4,
+body.theme-light .prose-invert h1,
+body.theme-light .prose-invert h2,
+body.theme-light .prose-invert h3,
+body.theme-light .prose-invert h4 {
+  color: #0f172a !important;
+}
+
+body.theme-light .prose p,
+body.theme-light .prose li,
+body.theme-light .prose-invert p,
+body.theme-light .prose-invert li {
+  color: #334155 !important;
+  line-height: 1.8 !important;
+}
+
+body.theme-light .prose strong,
+body.theme-light .prose-invert strong {
+  color: #0f172a !important;
+  font-weight: 700 !important;
+}
+
+body.theme-light .prose a,
+body.theme-light .prose-invert a {
+  color: #b45309 !important;
+  text-decoration: underline !important;
+}
+
+body.theme-light .prose blockquote,
+body.theme-light .prose-invert blockquote {
+  color: #475569 !important;
+  border-left-color: #f59e0b !important;
+  background-color: #f8fafc !important;
+}
+
+/* Payment Method Cards (Checkout Page) */
+body.theme-light label[class*="bg-obsidian-950"] {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+}
+
+body.theme-light label[class*="bg-obsidian-950"]:hover {
+  border-color: #f59e0b !important;
+  background-color: #fffbeb !important;
+}
+
+body.theme-light label[class*="bg-obsidian-950"] strong {
+  color: #0f172a !important;
+}
+
+/* VietQR Transfer Card (Order Success Page) */
+body.theme-light div[class*="bg-obsidian-950"][class*="border-amber-500\/40"] {
+  background-color: #ffffff !important;
+  border-color: #fde68a !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08) !important;
+}
+
+body.theme-light code,
+body.theme-light strong.font-mono {
+  background-color: #f1f5f9 !important;
+  color: #b45309 !important;
+  border: 1px solid #e2e8f0 !important;
+}
+
+/* Inspection QC55 Feeler Gauge Measurement Cards */
+body.theme-light .p-5.rounded-2xl[class*="bg-obsidian-950"] {
+  background-color: #f1f5f9 !important;
+  border-color: #e2e8f0 !important;
+}
+
+body.theme-light .p-5.rounded-2xl[class*="bg-obsidian-950"] .bg-white\/5 {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Callout Alert Boxes (Universal) */
+body.theme-light [class*="bg-emerald-500\/15"],
+body.theme-light [class*="bg-emerald-500\/10"] {
+  background-color: #ecfdf5 !important;
+  border-color: #a7f3d0 !important;
+  color: #065f46 !important;
+}
+
+body.theme-light [class*="bg-rose-500\/15"],
+body.theme-light [class*="bg-rose-500\/10"] {
+  background-color: #fff1f2 !important;
+  border-color: #fecdd3 !important;
+  color: #9f1239 !important;
+}
+
+body.theme-light [class*="bg-amber-500\/10"],
+body.theme-light [class*="bg-amber-500\/15"] {
+  background-color: #fffbeb !important;
+  border-color: #fde68a !important;
+  color: #92400e !important;
+}
+
+body.theme-light [class*="bg-sky-500\/10"] {
+  background-color: #f0f9ff !important;
+  border-color: #bae6fd !important;
+  color: #0369a1 !important;
+}
+
+body.theme-light [class*="bg-purple-500\/10"],
+body.theme-light [class*="bg-purple-500\/15"] {
+  background-color: #faf5ff !important;
+  border-color: #e9d5ff !important;
+  color: #6b21a8 !important;
+}
+
+/* Laravel Tailwind Pagination Links */
+body.theme-light nav[role="navigation"] {
+  color: #334155 !important;
+}
+
+body.theme-light nav[role="navigation"] a,
+body.theme-light nav[role="navigation"] span {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #334155 !important;
+}
+
+body.theme-light nav[role="navigation"] span[aria-current="page"] span {
+  background-color: #f59e0b !important;
+  color: #04070e !important;
+  border-color: #f59e0b !important;
+  font-weight: 800 !important;
+}
+
+body.theme-light nav[role="navigation"] a:hover {
+  background-color: #f1f5f9 !important;
+  color: #b45309 !important;
+}
+
+/* Light Scrollbar */
+body.theme-light .custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1 !important;
+  border-radius: 9999px !important;
+}
+
+body.theme-light .custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f5f9 !important;
+}
+
+/* ==========================================================================
+   CUSTOMER PROFILE & ORDER HISTORY (LIGHT MODE)
+   ========================================================================== */
+body.theme-light .customer-breadcrumb {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+body.theme-light .customer-breadcrumb a {
+  color: #64748b !important;
+}
+body.theme-light .customer-breadcrumb a:hover {
+  color: #b45309 !important;
+}
+body.theme-light .customer-breadcrumb span {
+  color: #0f172a !important;
+}
+
+body.theme-light .customer-avatar-inner {
+  background-color: #0f172a !important;
+  color: #f59e0b !important;
+}
+
+body.theme-light .customer-vip-badge {
+  background-color: #fef3c7 !important;
+  border-color: #fde68a !important;
+  color: #92400e !important;
+}
+
+body.theme-light .customer-admin-badge {
+  background-color: #faf5ff !important;
+  border-color: #e9d5ff !important;
+  color: #6b21a8 !important;
+}
+
+body.theme-light .customer-user-meta {
+  color: #64748b !important;
+}
+body.theme-light .customer-user-meta i {
+  color: #94a3b8 !important;
+}
+
+body.theme-light .customer-metrics-container {
+  border-color: #e2e8f0 !important;
+}
+
+body.theme-light .customer-metric-box {
+  background-color: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+}
+body.theme-light .customer-metric-box:hover {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+}
+body.theme-light .customer-metric-box .text-slate-400 {
+  color: #64748b !important;
+}
+body.theme-light .customer-metric-number {
+  color: #0f172a !important;
+}
+body.theme-light .customer-metric-spent {
+  color: #b45309 !important;
+}
+body.theme-light .customer-metric-qc {
+  color: #047857 !important;
+}
+
+body.theme-light .customer-tabs-bar {
+  border-color: #e2e8f0 !important;
+}
+
+body.theme-light .customer-tab-btn {
+  background-color: #f1f5f9 !important;
+  color: #475569 !important;
+  border: 1px solid #e2e8f0 !important;
+}
+body.theme-light .customer-tab-btn:hover {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+body.theme-light .customer-tab-btn.is-active {
+  background-color: #f59e0b !important;
+  color: #04070e !important;
+  border-color: #f59e0b !important;
+  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.3) !important;
+}
+
+body.theme-light .customer-section-header,
+body.theme-light .customer-order-divider {
+  border-color: #e2e8f0 !important;
+}
+
+body.theme-light .customer-heading {
+  color: #0f172a !important;
+}
+body.theme-light .customer-subheading {
+  color: #64748b !important;
+}
+
+body.theme-light .customer-input {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+body.theme-light .customer-input:focus {
+  border-color: #f59e0b !important;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15) !important;
+}
+
+body.theme-light .customer-input-readonly {
+  background-color: #f1f5f9 !important;
+  color: #64748b !important;
+  border-color: #e2e8f0 !important;
+  cursor: not-allowed !important;
+}
+
+body.theme-light .customer-order-card {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03) !important;
+}
+body.theme-light .customer-order-card:hover {
+  border-color: #cbd5e1 !important;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06) !important;
+}
+
+body.theme-light .customer-order-code {
+  color: #0f172a !important;
+}
+body.theme-light .customer-order-date {
+  color: #64748b !important;
+}
+
+body.theme-light .customer-qc-badge {
+  background-color: #ecfdf5 !important;
+  border-color: #a7f3d0 !important;
+  color: #047857 !important;
+}
+
+body.theme-light .customer-order-thumb {
+  background-color: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+}
+body.theme-light .customer-item-link {
+  color: #0f172a !important;
+}
+body.theme-light .customer-item-link:hover {
+  color: #b45309 !important;
+}
+body.theme-light .customer-item-qty {
+  color: #64748b !important;
+}
+body.theme-light .customer-item-price {
+  color: #0f172a !important;
+}
+
+body.theme-light .customer-order-recipient {
+  color: #64748b !important;
+}
+body.theme-light .customer-recipient-name {
+  color: #1e293b !important;
+}
+
+body.theme-light .customer-order-total-label {
+  color: #64748b !important;
+}
+body.theme-light .customer-order-total-value {
+  color: #b45309 !important;
+}
+
+body.theme-light .customer-btn-qc {
+  background-color: #fef3c7 !important;
+  border-color: #f59e0b !important;
+  color: #92400e !important;
+}
+body.theme-light .customer-btn-qc:hover {
+  background-color: #f59e0b !important;
+  color: #04070e !important;
+}
+
+body.theme-light .customer-btn-secondary {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+body.theme-light .customer-btn-secondary:hover {
+  background-color: #e2e8f0 !important;
+  color: #b45309 !important;
+}
+
+body.theme-light .status-badge-delivered {
+  background-color: #ecfdf5 !important;
+  border-color: #a7f3d0 !important;
+  color: #047857 !important;
+}
+body.theme-light .status-badge-shipping {
+  background-color: #f0f9ff !important;
+  border-color: #bae6fd !important;
+  color: #0369a1 !important;
+}
+body.theme-light .status-badge-inspecting {
+  background-color: #fffbeb !important;
+  border-color: #fde68a !important;
+  color: #92400e !important;
+}
+body.theme-light .status-badge-cancelled {
+  background-color: #fff1f2 !important;
+  border-color: #fecdd3 !important;
+  color: #9f1239 !important;
+}
+body.theme-light .status-badge-pending {
+  background-color: #fefce8 !important;
+  border-color: #fef08a !important;
+  color: #854d0e !important;
+}
+body.theme-light .status-badge-paid {
+  background-color: #ecfdf5 !important;
+  color: #047857 !important;
+  border: 1px solid #a7f3d0 !important;
+}
+body.theme-light .status-badge-unpaid {
+  background-color: #f1f5f9 !important;
+  color: #64748b !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+body.theme-light .customer-benefit-card {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03) !important;
+}
+body.theme-light .customer-benefit-card h4 {
+  color: #0f172a !important;
+}
+body.theme-light .customer-benefit-card p {
+  color: #475569 !important;
+}
+body.theme-light .customer-benefit-card strong {
+  color: #0f172a !important;
+}
+body.theme-light .customer-empty-icon {
+  background-color: #f1f5f9 !important;
+  border-color: #e2e8f0 !important;
+  color: #64748b !important;
+}
+
+/* ==========================================================================
+   QC55 INSPECTION & CERTIFICATE (LIGHT MODE)
+   ========================================================================== */
+body.theme-light .qc55-cert-card {
+  background: #ffffff !important;
+  border: 2px solid #f59e0b !important;
+  box-shadow: 0 15px 35px -5px rgba(245, 158, 11, 0.12), 0 4px 12px rgba(0, 0, 0, 0.04) !important;
+}
+
+body.theme-light .qc55-box-bg {
+  background-color: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+}
+
+body.theme-light .qc55-item-row:hover {
+  background-color: #f1f5f9 !important;
+}
+
+body.theme-light .qc55-text-heading {
+  color: #0f172a !important;
+}
+
+body.theme-light .qc55-text-sub {
+  color: #64748b !important;
+}
+
+body.theme-light .qc55-text-body {
+  color: #334155 !important;
+}
+
+body.theme-light .qc55-divider {
+  border-color: #e2e8f0 !important;
+}
+
+body.theme-light .qc55-input {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+body.theme-light .qc55-step-card {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03) !important;
+}
+
+body.theme-light .qc55-step-header {
+  background-color: #f8fafc !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+/* ==========================================================================
+   CART & CHECKOUT PAYMENT WITH COD DEPOSIT (LIGHT MODE)
+   ========================================================================== */
+body.theme-light .cart-payment-card,
+body.theme-light .checkout-method-box {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+}
+
+body.theme-light .cart-payment-card.is-active,
+body.theme-light .checkout-method-box.is-selected {
+  background-color: #fffbeb !important;
+  border-color: #f59e0b !important;
+}
+
+body.theme-light .cart-deposit-box,
+body.theme-light .checkout-deposit-subbox,
+body.theme-light .qr-info-box {
+  background-color: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+}
+
+body.theme-light .qr-card-bg {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ergonomic-musical-instruments-mean",
+  "version": "1.0.0",
+  "description": "Ergonomic Musical Instruments E-Commerce - MEAN Stack (MongoDB, Express, Angular, Node.js)",
+  "scripts": {
+    "start:backend": "cd backend && npm start",
+    "dev:backend": "cd backend && npm run dev",
+    "start:frontend": "cd frontend && npm start",
+    "seed": "cd backend && npm run seed",
+    "build:frontend": "cd frontend && npm run build"
+  }
+}

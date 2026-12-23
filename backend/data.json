@@ -1,0 +1,4865 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "slug": "strandberg-boden-original-nx-6",
+      "ten": "Đàn Guitar Điện Strandberg Boden Original NX 6",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Strandberg",
+      "gia": 54500000,
+      "gia_cu": 58000000,
+      "giam_gia": "6%",
+      "nhan": "Flagship Công Thái Học",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 38,
+      "hinh_anh": "/images/products/strandberg-boden-original-nx-6.jpg",
+      "mo_ta": "Bằng sáng chế EndurNeck™ dẫn hướng ngón tay cái tự nhiên, giảm 50% nguy cơ viêm bao gân cổ tay (De Quervain). Thân đàn nhẹ 2.2kg.",
+      "thong_so_ky_thuat": {
+        "Số dây": "6",
+        "Thân đàn": "Swamp Ash khoét rỗng âm",
+        "Mặt phím": "Gỗ Maple xẻ góc 20 inch",
+        "Pickup": "Suhr SSH+ & SSV"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Bằng sáng chế EndurNeck™ dẫn hướng ngón tay cái tự nhiên, giảm 50% nguy cơ viêm bao gân cổ tay (De Quervain). Thân đàn nhẹ 2.2kg.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Dáng cần": "EndurNeck™ đa diện bản quyền",
+        "Trọng lượng": "2.2 kg",
+        "Thiết kế": "Headless không đầu triệt tiêu đổ cần"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 2,
+      "slug": "strandberg-boden-prog-nx-7",
+      "ten": "Đàn Guitar Điện 7 Dây Strandberg Boden Prog NX 7 Tremolo",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Strandberg",
+      "gia": 62000000,
+      "gia_cu": 66000000,
+      "giam_gia": "6%",
+      "nhan": "Pro Multiscale",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 24,
+      "hinh_anh": "/images/products/strandberg-boden-prog-nx-7.jpg",
+      "mo_ta": "Phím quạt Multiscale 25.5” - 26.25” ôm trọn quỹ đạo gập của cổ tay khi di chuyển trên 7 dây đàn dày.",
+      "thong_so_ky_thuat": {
+        "Số dây": "7 dây phím quạt",
+        "Thân": "Gỗ Basswood rỗng khí",
+        "Pickup": "Fishman Fluence Modern"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Phím quạt Multiscale 25.5” - 26.25” ôm trọn quỹ đạo gập của cổ tay khi di chuyển trên 7 dây đàn dày.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai"
+      ],
+      "kich_co_tay_de_xuat": "M, L",
+      "thong_so_cong_thai_hoc": {
+        "Dáng cần": "EndurNeck™ 7 dây",
+        "Trọng lượng": "2.35 kg",
+        "Góc phím": "Fanned frets đa tỉ lệ"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 3,
+      "slug": "strandberg-boden-metal-nx-8",
+      "ten": "Đàn Guitar Điện 8 Dây Strandberg Boden Metal NX 8",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Strandberg",
+      "gia": 68500000,
+      "gia_cu": 72000000,
+      "giam_gia": "5%",
+      "nhan": "Extended Range",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 19,
+      "hinh_anh": "/images/products/strandberg-boden-metal-nx-8.jpg",
+      "mo_ta": "Thang âm kéo dài đến 28” ở dây 8 nhưng cần đàn siêu mỏng giúp bàn tay không bị chuột rút khi với phím trầm.",
+      "thong_so_ky_thuat": {
+        "Số dây": "8 dây",
+        "Scale": "26.5” - 28”",
+        "Pickup": "Fishman Fluence 8-String"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Thang âm kéo dài đến 28” ở dây 8 nhưng cần đàn siêu mỏng giúp bàn tay không bị chuột rút khi với phím trầm.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "L",
+      "thong_so_cong_thai_hoc": {
+        "Cần đàn": "EndurNeck Carbon gia cường",
+        "Trọng lượng": "2.4 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 4,
+      "slug": "strandberg-salen-jazz-headless",
+      "ten": "Đàn Guitar Điện Semi-Hollow Strandberg Sälen Jazz",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Strandberg",
+      "gia": 51900000,
+      "gia_cu": 55000000,
+      "giam_gia": "6%",
+      "nhan": "Jazz Semi-Hollow",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 15,
+      "hinh_anh": "/images/products/strandberg-salen-jazz-headless.jpg",
+      "mo_ta": "Thùng rỗng bán nguyệt mang chất âm jazz ấm áp nhưng trọng lượng chỉ 1.95kg, giúp ngồi chơi hàng giờ không tì ép đùi.",
+      "thong_so_ky_thuat": {
+        "Dáng": "Single cutaway semi-hollow",
+        "Gỗ": "Mahogany khoét rỗng F-hole"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Thùng rỗng bán nguyệt mang chất âm jazz ấm áp nhưng trọng lượng chỉ 1.95kg, giúp ngồi chơi hàng giờ không tì ép đùi.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "dau_lung"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Trọng lượng": "1.95 kg (Siêu nhẹ)",
+        "Dáng cần": "EndurNeck Maple"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 5,
+      "slug": "ibanez-q52-laser-blue-matte",
+      "ten": "Đàn Guitar Điện Headless Ibanez Q52 Laser Blue Matte",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Ibanez",
+      "gia": 18900000,
+      "gia_cu": 20500000,
+      "giam_gia": "8%",
+      "nhan": "Best-Seller Tầm Trung",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 62,
+      "hinh_anh": "/images/products/ibanez-q52-laser-blue-matte.jpg",
+      "mo_ta": "Thân đàn nhỏ gọn Nyatoh bo tròn góc cạnh, cần Wizard C 3 lớp mỏng nhẹ thích hợp cho cả nhạc công bàn tay nhỏ.",
+      "thong_so_ky_thuat": {
+        "Thân": "Nyatoh",
+        "Cần": "Wizard C 3pc Roasted Maple/Bubinga",
+        "Pickup": "Q58 HH"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 94,
+      "loi_ich_co_xuong_khop": "Thân đàn nhỏ gọn Nyatoh bo tròn góc cạnh, cần Wizard C 3 lớp mỏng nhẹ thích hợp cho cả nhạc công bàn tay nhỏ.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai",
+        "ngon_tay_ngan"
+      ],
+      "kich_co_tay_de_xuat": "S, M, L",
+      "thong_so_cong_thai_hoc": {
+        "Trọng lượng": "2.1 kg",
+        "Dáng cần": "Wizard C mỏng 19mm",
+        "Đầu đàn": "Custom String Lock Headless"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 6,
+      "slug": "ibanez-q54-sea-foam-green-matte",
+      "ten": "Đàn Guitar Điện Headless Ibanez Q54 HSS",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Ibanez",
+      "gia": 19500000,
+      "gia_cu": 21500000,
+      "giam_gia": "9%",
+      "nhan": "Đa Năng HSS",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 47,
+      "hinh_anh": "/images/products/ibanez-q54-sea-foam-green-matte.jpg",
+      "mo_ta": "Cấu hình pickup HSS linh hoạt, đường viền thân đàn vát cong hai bên xương sườn giảm cọ xát cơ thể.",
+      "thong_so_ky_thuat": {
+        "Cấu hình": "HSS dyna-MIX9",
+        "Thân": "Nyatoh",
+        "Ngựa đàn": "Ibanez Mono-Tune"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 94,
+      "loi_ich_co_xuong_khop": "Cấu hình pickup HSS linh hoạt, đường viền thân đàn vát cong hai bên xương sườn giảm cọ xát cơ thể.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Trọng lượng": "2.15 kg",
+        "Góc vát bụng": "Rib-cut công thái học"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 7,
+      "slug": "ibanez-qx52-black-flat-slanted-frets",
+      "ten": "Đàn Guitar Phím Nghiêng Ibanez QX52 Slanted Frets",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Ibanez",
+      "gia": 21500000,
+      "gia_cu": 23500000,
+      "giam_gia": "9%",
+      "nhan": "Phím Nghiêng 8 Độ",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 31,
+      "hinh_anh": "/images/products/ibanez-qx52-black-flat-slanted-frets.jpg",
+      "mo_ta": "Hệ thống phím nghiêng 8 độ (Slanted Frets) mô phỏng chính xác góc quay cổ tay tự nhiên, ngón tay bấm phím không bị với chéo.",
+      "thong_so_ky_thuat": {
+        "Phím đàn": "Jescar EVO Gold Slanted 8 độ",
+        "Cần": "Parallel Wizard 19mm"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 96,
+      "loi_ich_co_xuong_khop": "Hệ thống phím nghiêng 8 độ (Slanted Frets) mô phỏng chính xác góc quay cổ tay tự nhiên, ngón tay bấm phím không bị với chéo.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "M, L",
+      "thong_so_cong_thai_hoc": {
+        "Độ nghiêng phím": "8 độ đều trên toàn cần",
+        "Trọng lượng": "2.1 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 8,
+      "slug": "ibanez-qx54qm-blue-sphere-burst-matte",
+      "ten": "Đàn Guitar Headless Phím Nghiêng Ibanez QX54QM Quilted Maple",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Ibanez",
+      "gia": 23900000,
+      "gia_cu": 26000000,
+      "giam_gia": "8%",
+      "nhan": "Vân Gỗ Cao Cấp",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 28,
+      "hinh_anh": "/images/products/ibanez-qx54qm-blue-sphere-burst-matte.jpg",
+      "mo_ta": "Mặt gỗ Quilted Maple sang trọng kết hợp phím nghiêng 8 độ và cần đàn nướng nhiệt chống cong vênh thời tiết.",
+      "thong_so_ky_thuat": {
+        "Mặt top": "Quilted Maple",
+        "Pickup": "R1-S & Q58-H"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 96,
+      "loi_ich_co_xuong_khop": "Mặt gỗ Quilted Maple sang trọng kết hợp phím nghiêng 8 độ và cần đàn nướng nhiệt chống cong vênh thời tiết.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Phím nghiêng": "8 độ Jescar EVO Gold",
+        "Trọng lượng": "2.2 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 9,
+      "slug": "kiesel-zeus-headless-electric",
+      "ten": "Đàn Guitar Điện Headless Kiesel Zeus Custom Shop",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Kiesel",
+      "gia": 48500000,
+      "gia_cu": 52000000,
+      "giam_gia": "7%",
+      "nhan": "USA Custom Shop",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 21,
+      "hinh_anh": "/images/products/kiesel-zeus-headless-electric.jpg",
+      "mo_ta": "Thiết kế Single Cutaway liền khối vát cong công thái học ôm sát ngực, trọng tâm dồn vào hông giúp vai hoàn toàn thư giãn.",
+      "thong_so_ky_thuat": {
+        "Sản xuất": "California, USA",
+        "Thân": "Gỗ Alder xẻ nhẹ",
+        "Cần": "Thru-neck liền khối"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Thiết kế Single Cutaway liền khối vát cong công thái học ôm sát ngực, trọng tâm dồn vào hông giúp vai hoàn toàn thư giãn.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "dau_lung"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Trọng lượng": "2.3 kg",
+        "Đường vát bụng": "Deep belly contour"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 10,
+      "slug": "kiesel-osiris-multiscale-6",
+      "ten": "Đàn Guitar Phím Quạt Kiesel Osiris Multiscale 6",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Kiesel",
+      "gia": 52000000,
+      "gia_cu": 56000000,
+      "giam_gia": "7%",
+      "nhan": "USA Multiscale",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 18,
+      "hinh_anh": "/images/products/kiesel-osiris-multiscale-6.jpg",
+      "mo_ta": "Tỉ lệ phím quạt 25.5” - 26.5” bố trí tự nhiên theo hình nan quạt của xương ngón tay, loại bỏ hoàn toàn căng cứng gân cơ.",
+      "thong_so_ky_thuat": {
+        "Xuất xứ": "USA",
+        "Scale": "25.5 - 26.5 Multiscale",
+        "Phím": "Stainless Steel Frets"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Tỉ lệ phím quạt 25.5” - 26.5” bố trí tự nhiên theo hình nan quạt của xương ngón tay, loại bỏ hoàn toàn căng cứng gân cơ.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "M, L",
+      "thong_so_cong_thai_hoc": {
+        "Phím đàn": "Thép không gỉ bo tròn đầu phím",
+        "Trọng lượng": "2.25 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 11,
+      "slug": "kiesel-vader-7-headless",
+      "ten": "Đàn Guitar Headless 7 Dây Kiesel Vader V7",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Kiesel",
+      "gia": 49500000,
+      "gia_cu": 53000000,
+      "giam_gia": "7%",
+      "nhan": "7-String Headless",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 14,
+      "hinh_anh": "/images/products/kiesel-vader-7-headless.jpg",
+      "mo_ta": "Dáng sừng đôi đối xứng vát cạnh góc 45 độ, cho phép tựa đàn ở cả tư thế ngồi cổ điển (chân trái) lẫn hiện đại (chân phải).",
+      "thong_so_ky_thuat": {
+        "Số dây": "7",
+        "Cần": "Maple/Walnut 5 mảnh",
+        "Ngựa": "Hipshot Headless"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 96,
+      "loi_ich_co_xuong_khop": "Dáng sừng đôi đối xứng vát cạnh góc 45 độ, cho phép tựa đàn ở cả tư thế ngồi cổ điển (chân trái) lẫn hiện đại (chân phải).",
+      "trieu_chung_phu_hop": [
+        "dau_lung",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "M, L",
+      "thong_so_cong_thai_hoc": {
+        "Đa góc ngồi": "Hỗ trợ tư thế ngồi góc 45 độ",
+        "Trọng lượng": "2.4 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 12,
+      "slug": "ormsby-hype-gtr-multiscale-6",
+      "ten": "Đàn Guitar Phím Quạt Ormsby Hype GTR Multiscale 6",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Ormsby",
+      "gia": 32500000,
+      "gia_cu": 35000000,
+      "giam_gia": "7%",
+      "nhan": "Australia Design",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 22,
+      "hinh_anh": "/images/products/ormsby-hype-gtr-multiscale-6.jpg",
+      "mo_ta": "Thiết kế góc phím nghiêng sâu chuẩn Úc, dây bass căng nảy và dây treble mềm mại bấm solo không tốn lực.",
+      "thong_so_ky_thuat": {
+        "Scale": "25.5” - 27.5” Multiscale",
+        "Thân": "Swamp Ash",
+        "Pickup": "Hot Rock A8 & De La Creme"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 95,
+      "loi_ich_co_xuong_khop": "Thiết kế góc phím nghiêng sâu chuẩn Úc, dây bass căng nảy và dây treble mềm mại bấm solo không tốn lực.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "M, L",
+      "thong_so_cong_thai_hoc": {
+        "Tỉ lệ phím quạt": "2 inch chênh lệch căng dây sinh học",
+        "Trọng lượng": "2.8 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 13,
+      "slug": "ormsby-goliath-headless-7",
+      "ten": "Đàn Guitar Headless 7 Dây Ormsby Goliath Run 16",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Ormsby",
+      "gia": 36500000,
+      "gia_cu": 39500000,
+      "giam_gia": "8%",
+      "nhan": "Headless Multiscale",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 17,
+      "hinh_anh": "/images/products/ormsby-goliath-headless-7.jpg",
+      "mo_ta": "Sự kết hợp giữa kết cấu Headless và phím quạt Multiscale triệt tiêu hoàn toàn gánh nặng trọng lực trên vai nhạc công.",
+      "thong_so_ky_thuat": {
+        "Thân": "Chambered Swamp Ash",
+        "Cần": "Laminated Rock Maple D-profile"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 96,
+      "loi_ich_co_xuong_khop": "Sự kết hợp giữa kết cấu Headless và phím quạt Multiscale triệt tiêu hoàn toàn gánh nặng trọng lực trên vai nhạc công.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "M, L",
+      "thong_so_cong_thai_hoc": {
+        "Trọng lượng": "2.3 kg",
+        "Khoét rỗng": "Chambered Body công thái học"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 14,
+      "slug": "aristides-060-raw-arium",
+      "ten": "Đàn Guitar Đúc Liền Khối Aristides 060 Arium",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Strandberg",
+      "gia": 78000000,
+      "gia_cu": 84000000,
+      "giam_gia": "7%",
+      "nhan": "High-Tech Composite",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 11,
+      "hinh_anh": "/images/products/aristides-060-raw-arium.jpg",
+      "mo_ta": "Vật liệu nano Arium đúc nguyên khối không gót nối cần, bàn tay vuốt lên phím 24 mượt mà không góc cấn.",
+      "thong_so_ky_thuat": {
+        "Vật liệu": "Arium đúc nguyên khối công nghệ hàng không",
+        "Mặt phím": "Richlite"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Vật liệu nano Arium đúc nguyên khối không gót nối cần, bàn tay vuốt lên phím 24 mượt mà không góc cấn.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Không gót cần": "Seamless Neck-to-Body Transition",
+        "Cân bằng nhiệt độ": "Chống ẩm 100%"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 15,
+      "slug": "steinberger-spirit-gt-pro-deluxe",
+      "ten": "Đàn Guitar Headless Nhập Môn Steinberger Spirit GT-Pro",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Ibanez",
+      "gia": 11500000,
+      "gia_cu": 12800000,
+      "giam_gia": "10%",
+      "nhan": "Huyền Thoại Gọn Nhẹ",
+      "danh_gia": 4.7,
+      "luot_danh_gia": 55,
+      "hinh_anh": "/images/products/steinberger-spirit-gt-pro-deluxe.jpg",
+      "mo_ta": "Thiết kế dáng chổi vuông (Broom body) dài chỉ 76cm, dễ dàng mang đi du lịch hoặc luyện tập trên sofa mà không vướng víu.",
+      "thong_so_ky_thuat": {
+        "Thân": "Basswood",
+        "Cần": "Hard Maple 1960s SlimTaper",
+        "Dây": "Double-ball strings"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 91,
+      "loi_ich_co_xuong_khop": "Thiết kế dáng chổi vuông (Broom body) dài chỉ 76cm, dễ dàng mang đi du lịch hoặc luyện tập trên sofa mà không vướng víu.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "S, M, L",
+      "thong_so_cong_thai_hoc": {
+        "Chiều dài": "Chỉ 76cm",
+        "Trọng lượng": "2.5 kg",
+        "Thanh gập đỡ chân": "Có tích hợp leg rest"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 16,
+      "slug": "legator-ghost-g6fp-multiscale",
+      "ten": "Đàn Guitar Headless Phím Quạt Legator Ghost G6FP",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Ibanez",
+      "gia": 17200000,
+      "gia_cu": 19000000,
+      "giam_gia": "9%",
+      "nhan": "Modern Fanned Frets",
+      "danh_gia": 4.7,
+      "luot_danh_gia": 29,
+      "hinh_anh": "/images/products/legator-ghost-g6fp-multiscale.jpg",
+      "mo_ta": "Phím quạt nhẹ 25.5 - 26.5” giúp người mới làm quen dễ thích nghi ngay trong tuần đầu tiên mà không bị bỡ ngỡ.",
+      "thong_so_ky_thuat": {
+        "Thân": "Ash",
+        "Mặt phím": "Ebony",
+        "Pickup": "Legator Hive Alnico"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 93,
+      "loi_ich_co_xuong_khop": "Phím quạt nhẹ 25.5 - 26.5” giúp người mới làm quen dễ thích nghi ngay trong tuần đầu tiên mà không bị bỡ ngỡ.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Độ vát phím": "Moderate Fan góc êm ái",
+        "Trọng lượng": "2.3 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 17,
+      "slug": "legator-ghost-g7fx-7string",
+      "ten": "Đàn Guitar 7 Dây Headless Legator Ghost G7FX",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Ibanez",
+      "gia": 19800000,
+      "gia_cu": 22000000,
+      "giam_gia": "10%",
+      "nhan": "7-String Value",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 26,
+      "hinh_anh": "/images/products/legator-ghost-g7fx-7string.jpg",
+      "mo_ta": "Phân bổ trọng lượng đồng đều giữa cần và thân đàn, loại bỏ hiện tượng neck-dive gây mỏi cơ delta vai trái.",
+      "thong_so_ky_thuat": {
+        "Số dây": "7",
+        "Cần": "Maple/Walnut 5pc",
+        "Scale": "25.5” - 27”"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 93,
+      "loi_ich_co_xuong_khop": "Phân bổ trọng lượng đồng đều giữa cần và thân đàn, loại bỏ hiện tượng neck-dive gây mỏi cơ delta vai trái.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "M, L",
+      "thong_so_cong_thai_hoc": {
+        "Cân bằng trọng lượng": "Zero Neck Dive",
+        "Trọng lượng": "2.45 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 18,
+      "slug": "eart-gw2-headless-electric-guitar",
+      "ten": "Đàn Guitar Headless Nhập Môn Eart GW2 Phím Thép",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Ibanez",
+      "gia": 7900000,
+      "gia_cu": 8900000,
+      "giam_gia": "11%",
+      "nhan": "Phổ Thông Đáng Mua",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 74,
+      "hinh_anh": "/images/products/eart-gw2-headless-electric-guitar.jpg",
+      "mo_ta": "Giá thành sinh viên nhưng sở hữu phím thép không gỉ bo tròn đầu phím tinh xảo, bấm hợp âm mượt mà không lo xước da tay.",
+      "thong_so_ky_thuat": {
+        "Cần": "Roasted Padauk/Maple",
+        "Phím": "Stainless Steel Ball-End",
+        "Thân": "Gỗ Ash"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 91,
+      "loi_ich_co_xuong_khop": "Giá thành sinh viên nhưng sở hữu phím thép không gỉ bo tròn đầu phím tinh xảo, bấm hợp âm mượt mà không lo xước da tay.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai"
+      ],
+      "kich_co_tay_de_xuat": "S, M, L",
+      "thong_so_cong_thai_hoc": {
+        "Đầu phím": "Bo tròn giọt nước (Ball-end frets)",
+        "Trọng lượng": "2.2 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 19,
+      "slug": "traveler-guitar-ultra-light-electric",
+      "ten": "Đàn Guitar Điện Du Lịch Traveler Guitar Ultra-Light",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Ibanez",
+      "gia": 8500000,
+      "gia_cu": 9500000,
+      "giam_gia": "10%",
+      "nhan": "Siêu Gọn 1.4kg",
+      "danh_gia": 4.6,
+      "luot_danh_gia": 33,
+      "hinh_anh": "/images/products/traveler-guitar-ultra-light-electric.jpg",
+      "mo_ta": "Trọng lượng chỉ vỏn vẹn 1.4kg, ngắn hơn 28% so với guitar thông thường, giảm tải tối đa cho nhạc công hay di chuyển.",
+      "thong_so_ky_thuat": {
+        "Thân & Cần": "Maple nguyên khối",
+        "Dài": "71 cm",
+        "Ngựa": "In-body tuning system"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 90,
+      "loi_ich_co_xuong_khop": "Trọng lượng chỉ vỏn vẹn 1.4kg, ngắn hơn 28% so với guitar thông thường, giảm tải tối đa cho nhạc công hay di chuyển.",
+      "trieu_chung_phu_hop": [
+        "dau_vai"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Trọng lượng kỷ lục": "1.4 kg",
+        "Khung kê chân": "Tháo rời linh hoạt"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 20,
+      "slug": "harley-benton-dullahan-ft-24",
+      "ten": "Đàn Guitar Headless Harley Benton Dullahan-FT 24 Roasted",
+      "danh_muc": "Guitar Điện & Headless",
+      "slug_danh_muc": "guitar-dien-headless",
+      "thuong_hieu": "Cort",
+      "gia": 9800000,
+      "gia_cu": 11000000,
+      "giam_gia": "11%",
+      "nhan": "Phổ Thông Chuẩn Châu Âu",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 51,
+      "hinh_anh": "/images/products/harley-benton-dullahan-ft-24.jpg",
+      "mo_ta": "Cần gỗ phong nướng nhiệt Modern C Profile kết hợp 24 phím thép không gỉ, cho trải nghiệm công thái học cao cấp ở mức giá phổ thông.",
+      "thong_so_ky_thuat": {
+        "Cần": "Roasted Canadian Flame Maple",
+        "Phím": "24 Stainless Steel Blacksmith"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 92,
+      "loi_ich_co_xuong_khop": "Cần gỗ phong nướng nhiệt Modern C Profile kết hợp 24 phím thép không gỉ, cho trải nghiệm công thái học cao cấp ở mức giá phổ thông.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai"
+      ],
+      "kich_co_tay_de_xuat": "S, M, L",
+      "thong_so_cong_thai_hoc": {
+        "Dáng cần": "Modern C mỏng đều",
+        "Trọng lượng": "2.3 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 21,
+      "slug": "dingwall-combustion-5-string-multiscale",
+      "ten": "Đàn Bass 5 Dây Đa Tỉ Lệ Dingwall Combustion 5",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Dingwall",
+      "gia": 54000000,
+      "gia_cu": 58000000,
+      "giam_gia": "7%",
+      "nhan": "Huyền Thoại Fanned-Fret",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 42,
+      "hinh_anh": "/images/products/dingwall-combustion-5-string-multiscale.jpg",
+      "mo_ta": "Scale 37” ở dây B trầm và 34” ở dây G cao. Cổ tay trái xoay theo góc sinh học tự nhiên, không bị gập ngược khớp ở các phím đầu.",
+      "thong_so_ky_thuat": {
+        "Số dây": "5 dây",
+        "Scale": "34” - 37” Multiscale",
+        "Preamp": "EMG 3-Band active/passive"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Scale 37” ở dây B trầm và 34” ở dây G cao. Cổ tay trái xoay theo góc sinh học tự nhiên, không bị gập ngược khớp ở các phím đầu.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "M, L",
+      "thong_so_cong_thai_hoc": {
+        "Độ căng dây sinh học": "Đều đặn trên mọi ngón tay",
+        "Thân đàn": "Alder xẻ nhẹ cân đối"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 22,
+      "slug": "dingwall-d-roc-custom-4-string",
+      "ten": "Đàn Bass 4 Dây Dingwall D-Roc Custom Matte Gold",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Dingwall",
+      "gia": 48000000,
+      "gia_cu": 51000000,
+      "giam_gia": "6%",
+      "nhan": "Rock Ergonomics",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 19,
+      "hinh_anh": "/images/products/dingwall-d-roc-custom-4-string.jpg",
+      "mo_ta": "Thân gỗ Khaya Mahogany vát mỏng phía sau, 3 pickup FD3N chuyển mạch xoay vị trí tỳ ngón cái linh hoạt chống mỏi.",
+      "thong_so_ky_thuat": {
+        "Số dây": "4",
+        "Scale": "34” - 36.25”",
+        "Pickup": "3x Dingwall FD3N"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Thân gỗ Khaya Mahogany vát mỏng phía sau, 3 pickup FD3N chuyển mạch xoay vị trí tỳ ngón cái linh hoạt chống mỏi.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Vị trí tỳ ngón cái": "Thumb-rest tự nhiên trên nắp pickup",
+        "Trọng lượng": "3.5 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 23,
+      "slug": "dingwall-ng3-adam-nolly-getgood",
+      "ten": "Đàn Bass 5 Dây Dingwall NG3 Nolly Signature Darkglass EQ",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Dingwall",
+      "gia": 59000000,
+      "gia_cu": 63000000,
+      "giam_gia": "6%",
+      "nhan": "Modern Metal Monster",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 37,
+      "hinh_anh": "/images/products/dingwall-ng3-adam-nolly-getgood.jpg",
+      "mo_ta": "Tích hợp Darkglass Tone Capsule EQ. Độ căng dây B đạt chuẩn đanh gọn mà không cần dây khổ quá dày gây cứng ngón tay.",
+      "thong_so_ky_thuat": {
+        "EQ": "Darkglass Tone Capsule",
+        "Cần": "Maple 5pc caramen"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Tích hợp Darkglass Tone Capsule EQ. Độ căng dây B đạt chuẩn đanh gọn mà không cần dây khổ quá dày gây cứng ngón tay.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "M, L",
+      "thong_so_cong_thai_hoc": {
+        "Fanned frets": "Novax Fanned-fret system bản quyền",
+        "Trọng lượng": "3.8 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 24,
+      "slug": "ibanez-ehb1000-headless-bass",
+      "ten": "Đàn Bass Headless Ibanez EHB1000 Ergonomic Headless",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Ibanez",
+      "gia": 22500000,
+      "gia_cu": 24500000,
+      "giam_gia": "8%",
+      "nhan": "Công Thái Học Toàn Diện",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 45,
+      "hinh_anh": "/images/products/ibanez-ehb1000-headless-bass.jpg",
+      "mo_ta": "Thân khoét rỗng Chambered công thái học, lưng vát nghiêng ôm trọn thân người chơi khi đứng và có góc nghiêng chuẩn khi ngồi.",
+      "thong_so_ky_thuat": {
+        "Thân": "American Basswood khoét rỗng",
+        "Cần": "EHB4 5pc Roasted Maple/Walnut"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Thân khoét rỗng Chambered công thái học, lưng vát nghiêng ôm trọn thân người chơi khi đứng và có góc nghiêng chuẩn khi ngồi.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "dau_lung",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Trọng lượng siêu nhẹ": "Chỉ 3.1 kg cho đàn Bass",
+        "Khoét vát lưng": "Slanted body back design"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 25,
+      "slug": "ibanez-ehb1505ms-multiscale-bass",
+      "ten": "Đàn Bass 5 Dây Headless Multiscale Ibanez EHB1505MS",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Ibanez",
+      "gia": 33500000,
+      "gia_cu": 36500000,
+      "giam_gia": "8%",
+      "nhan": "Headless + Multiscale",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 32,
+      "hinh_anh": "/images/products/ibanez-ehb1505ms-multiscale-bass.jpg",
+      "mo_ta": "Đỉnh cao kết hợp giữa thiết kế Headless không trọng lượng đầu cần và hệ thống phím quạt 33” - 35” thân thiện với cánh tay.",
+      "thong_so_ky_thuat": {
+        "Pickup": "Nordstrand Custom Big Split",
+        "Mặt top": "Poplar Burl"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Đỉnh cao kết hợp giữa thiết kế Headless không trọng lượng đầu cần và hệ thống phím quạt 33” - 35” thân thiện với cánh tay.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "M, L",
+      "thong_so_cong_thai_hoc": {
+        "Multiscale": "33” - 35”",
+        "Trọng lượng": "3.3 kg",
+        "Finger ramp": "Kèm thanh tỳ ngón tay tháo lắp"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 26,
+      "slug": "ibanez-ehb1265ms-natural-mocha",
+      "ten": "Đàn Bass 5 Dây Ibanez EHB1265MS Gỗ Óc Chó Walnut Top",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Ibanez",
+      "gia": 29900000,
+      "gia_cu": 32500000,
+      "giam_gia": "8%",
+      "nhan": "Warm Walnut Tone",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 21,
+      "hinh_anh": "/images/products/ibanez-ehb1265ms-natural-mocha.jpg",
+      "mo_ta": "Cần 9 mảnh gia cố thanh graphite cường lực, giữ độ võng relief ổn định hoàn hảo quanh năm, hạn chế đau khớp ngón tay.",
+      "thong_so_ky_thuat": {
+        "Cần": "9pc Panga Panga/Walnut w/Graphite rods",
+        "Phím": "Medium Stainless Steel"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Cần 9 mảnh gia cố thanh graphite cường lực, giữ độ võng relief ổn định hoàn hảo quanh năm, hạn chế đau khớp ngón tay.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Thanh ổn định": "Graphite Reinforcement Rods",
+        "Trọng lượng": "3.35 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 27,
+      "slug": "strandberg-boden-bass-prog-4",
+      "ten": "Đàn Bass Headless Strandberg Boden Bass Prog 4",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Strandberg",
+      "gia": 69000000,
+      "gia_cu": 74000000,
+      "giam_gia": "7%",
+      "nhan": "EndurNeck for Bass",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 16,
+      "hinh_anh": "/images/products/strandberg-boden-bass-prog-4.jpg",
+      "mo_ta": "Ứng dụng cấu trúc EndurNeck™ bản rộng chuyên biệt cho Bass, giữ ngón cái ở điểm tựa cơ học tối ưu nhất trên mặt sau cần đàn.",
+      "thong_so_ky_thuat": {
+        "Cần": "EndurNeck™ Bass profile",
+        "Pickup": "Nordstrand Big Rig w/Darkglass preamp"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Ứng dụng cấu trúc EndurNeck™ bản rộng chuyên biệt cho Bass, giữ ngón cái ở điểm tựa cơ học tối ưu nhất trên mặt sau cần đàn.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Trọng lượng cực nhẹ": "Chỉ 2.85 kg",
+        "Góc phím quạt": "34” - 34.5” nhẹ nhàng"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 28,
+      "slug": "strandberg-boden-bass-prog-5",
+      "ten": "Đàn Bass 5 Dây Strandberg Boden Bass Prog 5 Natural Flame",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Strandberg",
+      "gia": 74000000,
+      "gia_cu": 79000000,
+      "giam_gia": "6%",
+      "nhan": "Master Ergonomics",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 14,
+      "hinh_anh": "/images/products/strandberg-boden-bass-prog-5.jpg",
+      "mo_ta": "Dây B 35” uy lực, cần đàn EndurNeck chuyển tiếp êm ái sang dây 5 không gây cảm giác cồng kềnh quá khổ.",
+      "thong_so_ky_thuat": {
+        "Scale": "33” - 35” Multiscale",
+        "Top": "Flame Maple"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Dây B 35” uy lực, cần đàn EndurNeck chuyển tiếp êm ái sang dây 5 không gây cảm giác cồng kềnh quá khổ.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "M, L",
+      "thong_so_cong_thai_hoc": {
+        "Trọng lượng": "2.95 kg",
+        "Công nghệ cần": "EndurNeck™ 5-string"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 29,
+      "slug": "spector-ns-pulse-ii-4-string",
+      "ten": "Đàn Bass 4 Dây Thân Vát Cong Spector NS Pulse II",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Cort",
+      "gia": 28500000,
+      "gia_cu": 31000000,
+      "giam_gia": "8%",
+      "nhan": "Curved Body Pioneer",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 27,
+      "hinh_anh": "/images/products/spector-ns-pulse-ii-4-string.jpg",
+      "mo_ta": "Thiết kế dáng thân cong tròn trịa danh tiếng Ned Steinberger (NS Curved body), áp sát vào bụng nhạc công mà không để lại vết tỳ đau.",
+      "thong_so_ky_thuat": {
+        "Thân": "Swamp Ash vát cong 3D",
+        "Pickup": "EMG Active P/J"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 94,
+      "loi_ich_co_xuong_khop": "Thiết kế dáng thân cong tròn trịa danh tiếng Ned Steinberger (NS Curved body), áp sát vào bụng nhạc công mà không để lại vết tỳ đau.",
+      "trieu_chung_phu_hop": [
+        "dau_lung",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Đường cong cơ thể": "Spector Fully-carved body",
+        "Trọng lượng": "3.7 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 30,
+      "slug": "sire-marcus-miller-d5-alder-4",
+      "ten": "Đàn Bass Cổ Điển Thân Nhẹ Sire Marcus Miller D5",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Sire",
+      "gia": 12500000,
+      "gia_cu": 13800000,
+      "giam_gia": "9%",
+      "nhan": "Vintage Feel Modern Comfort",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 65,
+      "hinh_anh": "/images/products/sire-marcus-miller-d5-alder-4.jpg",
+      "mo_ta": "Mặt phím mép bo tròn công thái học Edgeless™ độc quyền của Marcus Miller, ngón tay trượt êm mượt không cọ rát.",
+      "thong_so_ky_thuat": {
+        "Thân": "North American Alder",
+        "Cần": "Roasted Hard Maple C-Shape"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 92,
+      "loi_ich_co_xuong_khop": "Mặt phím mép bo tròn công thái học Edgeless™ độc quyền của Marcus Miller, ngón tay trượt êm mượt không cọ rát.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "S, M, L",
+      "thong_so_cong_thai_hoc": {
+        "Mép phím": "Sire Edgeless™ Rolled Fretboard Edges",
+        "Trọng lượng": "3.8 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 31,
+      "slug": "sire-marcus-miller-v7-swamp-ash-5",
+      "ten": "Đàn Bass 5 Dây Sire Marcus Miller V7 Swamp Ash",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Sire",
+      "gia": 16500000,
+      "gia_cu": 18000000,
+      "giam_gia": "8%",
+      "nhan": "5-String Comfort",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 44,
+      "hinh_anh": "/images/products/sire-marcus-miller-v7-swamp-ash-5.jpg",
+      "mo_ta": "Cần gỗ phong nướng nhiệt mép phím cuộn tròn, giúp tay bấm không bị mỏi khi chơi các rãnh groove kéo dài.",
+      "thong_so_ky_thuat": {
+        "Thân": "Swamp Ash",
+        "Preamp": "Marcus Heritage-3 with Middle Frequency Control"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 92,
+      "loi_ich_co_xuong_khop": "Cần gỗ phong nướng nhiệt mép phím cuộn tròn, giúp tay bấm không bị mỏi khi chơi các rãnh groove kéo dài.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "M, L",
+      "thong_so_cong_thai_hoc": {
+        "Mép phím": "Edgeless™ Rolled Fretboard",
+        "Trọng lượng": "4.1 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 32,
+      "slug": "kiesel-zeus-headless-bass-5",
+      "ten": "Đàn Bass Headless 5 Dây Kiesel Zeus ZB5 USA",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Kiesel",
+      "gia": 56000000,
+      "gia_cu": 60000000,
+      "giam_gia": "7%",
+      "nhan": "USA Custom Bass",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 15,
+      "hinh_anh": "/images/products/kiesel-zeus-headless-bass-5.jpg",
+      "mo_ta": "Thân single cut liền khối giữ rung âm bass cộng hưởng sâu nhưng giảm tối đa chiều dài tổng thể giúp đeo nhẹ như đàn guitar điện.",
+      "thong_so_ky_thuat": {
+        "Xuất xứ": "California USA",
+        "Scale": "34”",
+        "Pickup": "Kiesel Radium Humbuckers"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Thân single cut liền khối giữ rung âm bass cộng hưởng sâu nhưng giảm tối đa chiều dài tổng thể giúp đeo nhẹ như đàn guitar điện.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "dau_lung"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Trọng lượng": "3.4 kg",
+        "Cấu trúc": "Headless Single-Cutaway"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 33,
+      "slug": "cort-artisan-space-5-headless-bass",
+      "ten": "Đàn Bass Headless 5 Dây Cort Artisan Space 5",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Cort",
+      "gia": 18500000,
+      "gia_cu": 20500000,
+      "giam_gia": "10%",
+      "nhan": "Tầm Trung Vượt Trội",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 33,
+      "hinh_anh": "/images/products/cort-artisan-space-5-headless-bass.jpg",
+      "mo_ta": "Tái sinh thiết kế Space Bass thập niên 80 với công thái học hiện đại: thân đàn khoét eo sâu ôm chân khi ngồi tập luyện.",
+      "thong_so_ky_thuat": {
+        "Thân": "Soft Maple",
+        "Cần": "7pc Roasted Maple/Walnut/Purpleheart",
+        "Pickup": "Bartolini MK-1"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 95,
+      "loi_ich_co_xuong_khop": "Tái sinh thiết kế Space Bass thập niên 80 với công thái học hiện đại: thân đàn khoét eo sâu ôm chân khi ngồi tập luyện.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Ngựa": "Individual Headless Bridge System",
+        "Trọng lượng": "3.5 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 34,
+      "slug": "warwick-corvette-ash-4-string",
+      "ten": "Đàn Bass Ergonomic Warwick Corvette $$ 4-String Ash",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Cort",
+      "gia": 38000000,
+      "gia_cu": 41000000,
+      "giam_gia": "7%",
+      "nhan": "German Ergonomic Body",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 25,
+      "hinh_anh": "/images/products/warwick-corvette-ash-4-string.jpg",
+      "mo_ta": "Cần đàn gỗ Ovangkol dáng C dẹt thoải mái, phím chuông đồng đúc áp lực nhẹ Bell Bronze frets cho âm thanh căng nét.",
+      "thong_so_ky_thuat": {
+        "Thân": "US Swamp Ash",
+        "Cần": "Ovangkol",
+        "Pickup": "Passive MEC MM-Style"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 95,
+      "loi_ich_co_xuong_khop": "Cần đàn gỗ Ovangkol dáng C dẹt thoải mái, phím chuông đồng đúc áp lực nhẹ Bell Bronze frets cho âm thanh căng nét.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Lược đàn điều chỉnh độ cao": "Just-A-Nut III Brass",
+        "Trọng lượng": "3.9 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 35,
+      "slug": "ibanez-srmd200-mezzo-short-scale",
+      "ten": "Đàn Bass Cần Ngắn Ibanez Mezzo SRMD200",
+      "danh_muc": "Bass Đa Tỉ Lệ & Headless",
+      "slug_danh_muc": "guitar-bass-multiscale",
+      "thuong_hieu": "Ibanez",
+      "gia": 7800000,
+      "gia_cu": 8800000,
+      "giam_gia": "11%",
+      "nhan": "Cho Bàn Tay Nhỏ",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 59,
+      "hinh_anh": "/images/products/ibanez-srmd200-mezzo-short-scale.jpg",
+      "mo_ta": "Scale 32” vừa vặn, khoảng cách giữa các phím ngắn hơn 12%, giải pháp cứu cánh cho nhạc công nữ hoặc người có tầm tay ngắn.",
+      "thong_so_ky_thuat": {
+        "Chiều dài scale": "32” Medium Scale",
+        "Thân": "Poplar",
+        "Cần": "SRMD4 Maple"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 94,
+      "loi_ich_co_xuong_khop": "Scale 32” vừa vặn, khoảng cách giữa các phím ngắn hơn 12%, giải pháp cứu cánh cho nhạc công nữ hoặc người có tầm tay ngắn.",
+      "trieu_chung_phu_hop": [
+        "ngon_tay_ngan",
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "S",
+      "thong_so_cong_thai_hoc": {
+        "Khoảng cách phím ngắn": "Giảm 12% biên độ với tay",
+        "Trọng lượng": "3.4 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 36,
+      "slug": "cort-gold-passion-bevel-armrest",
+      "ten": "Đàn Guitar Acoustic Vát Tay Cort Gold Passion All-Solid",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Cort",
+      "gia": 21500000,
+      "gia_cu": 23500000,
+      "giam_gia": "9%",
+      "nhan": "Bevel Armrest Toàn Diện",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 41,
+      "hinh_anh": "/images/products/cort-gold-passion-bevel-armrest.jpg",
+      "mo_ta": "Đường vát góc tỳ tay gỗ Ebony (Bevel Armrest) loại bỏ hoàn toàn lằn đỏ và chèn ép động mạch cẳng tay phải khi quạt chả.",
+      "thong_so_ky_thuat": {
+        "Gỗ mặt": "Torrefied Solid Sitka Spruce nướng nhiệt",
+        "Lưng & hông": "Solid Engelmann/Flamed Maple"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Đường vát góc tỳ tay gỗ Ebony (Bevel Armrest) loại bỏ hoàn toàn lằn đỏ và chèn ép động mạch cẳng tay phải khi quạt chả.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Góc vát tỳ tay": "Ebony Bevel Cutaway",
+        "Gia nhiệt sấy gỗ": "Aged to Vintage (ATV)"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 37,
+      "slug": "cort-luce-bevel-cutaway-acoustic",
+      "ten": "Đàn Guitar Acoustic Vát Cạnh Cort Luce L300VF Bevel",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Cort",
+      "gia": 12900000,
+      "gia_cu": 14200000,
+      "giam_gia": "9%",
+      "nhan": "OM Body Dễ Ôm",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 38,
+      "hinh_anh": "/images/products/cort-luce-bevel-cutaway-acoustic.jpg",
+      "mo_ta": "Dáng đàn Orchestra Model (OM) mỏng nhẹ kết hợp vát cạnh tỳ tay, ngồi chơi thoải mái không phải nhấc cao bả vai.",
+      "thong_so_ky_thuat": {
+        "Dáng": "OM Cutaway",
+        "Mặt top": "Solid Adirondack Spruce"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 95,
+      "loi_ich_co_xuong_khop": "Dáng đàn Orchestra Model (OM) mỏng nhẹ kết hợp vát cạnh tỳ tay, ngồi chơi thoải mái không phải nhấc cao bả vai.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "S, M, L",
+      "thong_so_cong_thai_hoc": {
+        "Thùng mỏng": "Độ sâu thùng chỉ 100mm",
+        "Góc tỳ": "Vát cạnh viền mượt"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 38,
+      "slug": "taylor-214ce-dlx-grand-auditorium",
+      "ten": "Đàn Guitar Acoustic Taylor 214ce-DLX Grand Auditorium",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Taylor",
+      "gia": 34500000,
+      "gia_cu": 37000000,
+      "giam_gia": "7%",
+      "nhan": "Taylor Cần Cân Bằng",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 52,
+      "hinh_anh": "/images/products/taylor-214ce-dlx-grand-auditorium.jpg",
+      "mo_ta": "Công nghệ khớp nối cần đàn NT Neck đã được cấp bằng sáng chế của Taylor, đảm bảo độ thẳng cần tuyệt đối và action bấm siêu êm.",
+      "thong_so_ky_thuat": {
+        "Mặt top": "Solid Sitka Spruce",
+        "Pickup": "Expression System 2 (ES2)"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 94,
+      "loi_ich_co_xuong_khop": "Công nghệ khớp nối cần đàn NT Neck đã được cấp bằng sáng chế của Taylor, đảm bảo độ thẳng cần tuyệt đối và action bấm siêu êm.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Công nghệ cần": "Taylor Patented NT Neck",
+        "Bề rộng lược": "1-11/16” dễ ôm ngón"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 39,
+      "slug": "taylor-builders-edition-814ce-bevel",
+      "ten": "Đàn Guitar Cao Cấp Taylor Builder’s Edition 814ce Armrest",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Taylor",
+      "gia": 118000000,
+      "gia_cu": 125000000,
+      "giam_gia": "6%",
+      "nhan": "Đỉnh Cao Acoustic",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 12,
+      "hinh_anh": "/images/products/taylor-builders-edition-814ce-bevel.jpg",
+      "mo_ta": "Góc tỳ tay vát Bevel gỗ Rosewood tích hợp mượt mà, gót khuyết Beveled cutaway vuốt ngón út chạm phím 20 không lực cản.",
+      "thong_so_ky_thuat": {
+        "Dòng": "Builder’s Edition cao cấp",
+        "Nan đàn": "V-Class Bracing",
+        "Hông & lưng": "Indian Rosewood"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Góc tỳ tay vát Bevel gỗ Rosewood tích hợp mượt mà, gót khuyết Beveled cutaway vuốt ngón út chạm phím 20 không lực cản.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai",
+        "dau_lung"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Vát tay & khuyết cần": "Beveled Armrest & Beveled Cutaway",
+        "Lớp sơn mờ": "Silent Satin chống tiếng sột soạt"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 40,
+      "slug": "yamaha-fs800-concert-body",
+      "ten": "Đàn Guitar Acoustic Thân Nhỏ Yamaha FS800 Concert",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Yamaha",
+      "gia": 4950000,
+      "gia_cu": 5500000,
+      "giam_gia": "10%",
+      "nhan": "Phổ Thông Học Sinh",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 98,
+      "hinh_anh": "/images/products/yamaha-fs800-concert-body.jpg",
+      "mo_ta": "Thùng đàn Concert nhỏ gọn hơn 10mm so với dáng Dreadnought truyền thống, ngăn ngừa việc gồng cứng cơ vai ở người mới học đàn.",
+      "thong_so_ky_thuat": {
+        "Mặt top": "Solid Spruce",
+        "Nan đàn": "Scalloped Bracing mới"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 91,
+      "loi_ich_co_xuong_khop": "Thùng đàn Concert nhỏ gọn hơn 10mm so với dáng Dreadnought truyền thống, ngăn ngừa việc gồng cứng cơ vai ở người mới học đàn.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "ngon_tay_ngan"
+      ],
+      "kich_co_tay_de_xuat": "S, M",
+      "thong_so_cong_thai_hoc": {
+        "Dáng thùng": "Concert Body thon gọn",
+        "Độ sâu": "90-110mm"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 41,
+      "slug": "yamaha-transacoustic-fsc-ta-concert",
+      "ten": "Đàn Guitar Hiệu Ứng Không Cần Amply Yamaha FSC-TA",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Yamaha",
+      "gia": 17500000,
+      "gia_cu": 19000000,
+      "giam_gia": "8%",
+      "nhan": "Reverb Không Dây Cáp",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 39,
+      "hinh_anh": "/images/products/yamaha-transacoustic-fsc-ta-concert.jpg",
+      "mo_ta": "Tự phát hiệu ứng Reverb/Chorus trực tiếp từ thùng đàn không cần cắm amply hay dây cáp rườm rà, giải phóng không gian luyện tập.",
+      "thong_so_ky_thuat": {
+        "Công nghệ": "TransAcoustic Actuator",
+        "Mặt top": "Solid Spruce"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 93,
+      "loi_ich_co_xuong_khop": "Tự phát hiệu ứng Reverb/Chorus trực tiếp từ thùng đàn không cần cắm amply hay dây cáp rườm rà, giải phóng không gian luyện tập.",
+      "trieu_chung_phu_hop": [
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Dáng cutaway": "Concert Cutaway dễ ôm",
+        "Tự do di chuyển": "Không dây cáp vướng víu"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 42,
+      "slug": "cordoba-stage-thinbody-nylon",
+      "ten": "Đàn Guitar Classic Dây Cột Thân Mỏng Cordoba Stage",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Cort",
+      "gia": 18900000,
+      "gia_cu": 21000000,
+      "giam_gia": "10%",
+      "nhan": "Dây Nylon Êm Tay",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 46,
+      "hinh_anh": "/images/products/cordoba-stage-thinbody-nylon.jpg",
+      "mo_ta": "Độ dày thân đàn chỉ 40mm, cần đàn Fusion 48mm nhỏ hơn cần classic thông thường (52mm), bấm phím êm dịu bảo vệ đầu ngón tay nhạy cảm.",
+      "thong_so_ky_thuat": {
+        "Dây": "Nylon êm ái",
+        "Bản cần": "Fusion Neck 48mm",
+        "Pickup": "Stage Pickup System đồng phát triển với Fishman"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 96,
+      "loi_ich_co_xuong_khop": "Độ dày thân đàn chỉ 40mm, cần đàn Fusion 48mm nhỏ hơn cần classic thông thường (52mm), bấm phím êm dịu bảo vệ đầu ngón tay nhạy cảm.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "ngon_tay_ngan"
+      ],
+      "kich_co_tay_de_xuat": "S, M, L",
+      "thong_so_cong_thai_hoc": {
+        "Độ mỏng thân đàn": "Chỉ 40mm (Thinline)",
+        "Trọng lượng": "2.1 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 43,
+      "slug": "godin-multiac-acs-slim-cedar",
+      "ten": "Đàn Guitar Dây Nylon Cần Hẹp Godin Multiac ACS Slim",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Cort",
+      "gia": 42500000,
+      "gia_cu": 46000000,
+      "giam_gia": "8%",
+      "nhan": "Canada Slim Neck",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 20,
+      "hinh_anh": "/images/products/godin-multiac-acs-slim-cedar.jpg",
+      "mo_ta": "Bản cần chỉ 43.5mm tương đương guitar điện, người chơi đàn điện chuyển sang bấm dây nylon không bị dãn cơ quá mức.",
+      "thong_so_ky_thuat": {
+        "Xuất xứ": "Canada",
+        "Bản cần": "43.5mm Slim",
+        "Điện tử": "Custom RMC electronics w/13-pin synth"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 96,
+      "loi_ich_co_xuong_khop": "Bản cần chỉ 43.5mm tương đương guitar điện, người chơi đàn điện chuyển sang bấm dây nylon không bị dãn cơ quá mức.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "ngon_tay_ngan"
+      ],
+      "kich_co_tay_de_xuat": "S, M",
+      "thong_so_cong_thai_hoc": {
+        "Chống hú": "Solid body chambered chống phản hồi âm",
+        "Trọng lượng": "2.9 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 44,
+      "slug": "ibanez-aewc32fm-thinline-acoustic",
+      "ten": "Đàn Guitar Thùng Siêu Mỏng Ibanez AEWC32FM",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Ibanez",
+      "gia": 9500000,
+      "gia_cu": 10500000,
+      "giam_gia": "10%",
+      "nhan": "Thùng Mỏng Vát Ôm Eo",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 36,
+      "hinh_anh": "/images/products/ibanez-aewc32fm-thinline-acoustic.jpg",
+      "mo_ta": "Thùng đàn vát rãnh sâu ôm sát bụng và tỳ cẳng tay mượt mà, giải phóng khớp vai khi biểu diễn đứng.",
+      "thong_so_ky_thuat": {
+        "Mặt top": "Flamed Maple",
+        "Độ sâu thùng": "Chỉ 70mm",
+        "Preamp": "Ibanez AEQ210TF có tuner"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 93,
+      "loi_ich_co_xuong_khop": "Thùng đàn vát rãnh sâu ôm sát bụng và tỳ cẳng tay mượt mà, giải phóng khớp vai khi biểu diễn đứng.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Góc vát mặt trước": "Forearm contour tích hợp",
+        "Trọng lượng": "1.9 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 45,
+      "slug": "ibanez-altstar-alt30-ergonomic",
+      "ten": "Đàn Guitar Acoustic Dáng Cần Electric Ibanez ALT30",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Ibanez",
+      "gia": 8800000,
+      "gia_cu": 9800000,
+      "giam_gia": "10%",
+      "nhan": "Cần Đàn Siêu Dễ Bấm",
+      "danh_gia": 4.7,
+      "luot_danh_gia": 42,
+      "hinh_anh": "/images/products/ibanez-altstar-alt30-ergonomic.jpg",
+      "mo_ta": "Cần đàn phím 16 inch phẳng và bán kính lược nhỏ như guitar điện, giảm 30% lực bấm ngón tay so với acoustic cổ điển.",
+      "thong_so_ky_thuat": {
+        "Cần": "Comfort ALT Maple",
+        "Radius phím": "15.75”",
+        "Mặt top": "Spruce"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 92,
+      "loi_ich_co_xuong_khop": "Cần đàn phím 16 inch phẳng và bán kính lược nhỏ như guitar điện, giảm 30% lực bấm ngón tay so với acoustic cổ điển.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "ngon_tay_ngan"
+      ],
+      "kich_co_tay_de_xuat": "S, M",
+      "thong_so_cong_thai_hoc": {
+        "Bán kính phím phẳng": "Bấm hợp âm chặn không tốn sức",
+        "Trọng lượng": "2.0 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 46,
+      "slug": "eastman-ac422ce-soundport-armrest",
+      "ten": "Đàn Guitar Cửa Sổ Âm Thanh Phụ Eastman AC422CE Bevel",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Taylor",
+      "gia": 31500000,
+      "gia_cu": 34500000,
+      "giam_gia": "9%",
+      "nhan": "Soundport & Armrest",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 18,
+      "hinh_anh": "/images/products/eastman-ac422ce-soundport-armrest.jpg",
+      "mo_ta": "Cửa sổ âm thanh phụ bên hông hướng thẳng vào tai nhạc công, giúp nghe rõ từng sắc thái mà không cần cúi gập cổ nhìn đàn.",
+      "thong_so_ky_thuat": {
+        "Gỗ": "Solid Sitka Spruce / Solid Rosewood",
+        "Tính năng": "Soundport khoét bên hông"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 96,
+      "loi_ich_co_xuong_khop": "Cửa sổ âm thanh phụ bên hông hướng thẳng vào tai nhạc công, giúp nghe rõ từng sắc thái mà không cần cúi gập cổ nhìn đàn.",
+      "trieu_chung_phu_hop": [
+        "dau_lung",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Góc tỳ tay vát": "Contoured Armrest",
+        "Cửa sổ âm thanh": "Tự nghe âm thanh thẳng lưng"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 47,
+      "slug": "baton-rouge-ar21c-ace-bevel",
+      "ten": "Đàn Guitar Fingerstyle Vát Tay Baton Rouge AR21C/ACE",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Cort",
+      "gia": 11800000,
+      "gia_cu": 13000000,
+      "giam_gia": "9%",
+      "nhan": "Chuyên Fingerstyle",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 34,
+      "hinh_anh": "/images/products/baton-rouge-ar21c-ace-bevel.jpg",
+      "mo_ta": "Bản cần 46mm rộng thoáng chuyên dụng cho fingerstyle tỉ mỉ, kết hợp góc vát tỳ tay Maple hạn chế bầm cẳng tay.",
+      "thong_so_ky_thuat": {
+        "Bản cần": "46mm",
+        "Top": "Solid Canadian Cedar",
+        "Preamp": "Baton Rouge BR-2P"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 94,
+      "loi_ich_co_xuong_khop": "Bản cần 46mm rộng thoáng chuyên dụng cho fingerstyle tỉ mỉ, kết hợp góc vát tỳ tay Maple hạn chế bầm cẳng tay.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "M, L",
+      "thong_so_cong_thai_hoc": {
+        "Vát góc tỳ tay": "Beveled Armrest Maple viền",
+        "Trọng lượng": "1.95 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 48,
+      "slug": "furch-red-pure-gc-lc-bevel-duo",
+      "ten": "Đàn Guitar Thủ Công Châu Âu Furch Red Pure Bevel Duo",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Taylor",
+      "gia": 95000000,
+      "gia_cu": 102000000,
+      "giam_gia": "7%",
+      "nhan": "Master Bevel Duo",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 8,
+      "hinh_anh": "/images/products/furch-red-pure-gc-lc-bevel-duo.jpg",
+      "mo_ta": "Công nghệ Bevel Duo: vát cả góc tỳ tay phía trước và góc tựa sườn phía sau, nâng niu trọn vẹn cả hai mặt cơ thể nhạc công.",
+      "thong_so_ky_thuat": {
+        "Xuất xứ": "Cộng hòa Séc (Handcrafted)",
+        "Gỗ": "Master Grade Alpine Spruce / Cocobolo"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Công nghệ Bevel Duo: vát cả góc tỳ tay phía trước và góc tựa sườn phía sau, nâng niu trọn vẹn cả hai mặt cơ thể nhạc công.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "dau_lung",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Vát kép": "Front & Back Ergonomic Bevel Duo",
+        "Trọng lượng": "1.85 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 49,
+      "slug": "harley-benton-dullahan-acoustic-travel",
+      "ten": "Đàn Guitar Thùng Headless Gọn Nhẹ Harley Benton Dullahan Acoustic",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Cort",
+      "gia": 6900000,
+      "gia_cu": 7800000,
+      "giam_gia": "12%",
+      "nhan": "Acoustic Không Đầu",
+      "danh_gia": 4.7,
+      "luot_danh_gia": 41,
+      "hinh_anh": "/images/products/harley-benton-dullahan-acoustic-travel.jpg",
+      "mo_ta": "Loại bỏ cần đàn dài vướng víu, trọng lượng dồn cân bằng vào giữa thân người, có thể tập luyện hàng giờ trên giường hoặc ghế tựa.",
+      "thong_so_ky_thuat": {
+        "Dáng": "Headless Acoustic Thinline",
+        "Cần": "Roasted Maple",
+        "Piezo": "Under-saddle transducer"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 92,
+      "loi_ich_co_xuong_khop": "Loại bỏ cần đàn dài vướng víu, trọng lượng dồn cân bằng vào giữa thân người, có thể tập luyện hàng giờ trên giường hoặc ghế tựa.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Chiều dài": "Chỉ 80cm",
+        "Trọng lượng": "1.75 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 50,
+      "slug": "yamaha-apx600-thinline-ergonomic",
+      "ten": "Đàn Guitar Thùng Mỏng Sân Khấu Yamaha APX600",
+      "danh_muc": "Guitar Acoustic Vát Tay (Bevel)",
+      "slug_danh_muc": "guitar-acoustic-bevel",
+      "thuong_hieu": "Yamaha",
+      "gia": 7200000,
+      "gia_cu": 8000000,
+      "giam_gia": "10%",
+      "nhan": "Dễ Ôm Nhập Môn",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 88,
+      "hinh_anh": "/images/products/yamaha-apx600-thinline-ergonomic.jpg",
+      "mo_ta": "Độ sâu thùng chỉ 80mm giúp bàn tay phải đặt sát dây đàn, loại bỏ việc rướn cơ tay phải.",
+      "thong_so_ky_thuat": {
+        "Thùng": "Thinline 80-90mm",
+        "EQ": "System 65 có Tuner tích hợp"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 91,
+      "loi_ich_co_xuong_khop": "Độ sâu thùng chỉ 80mm giúp bàn tay phải đặt sát dây đàn, loại bỏ việc rướn cơ tay phải.",
+      "trieu_chung_phu_hop": [
+        "dau_vai"
+      ],
+      "kich_co_tay_de_xuat": "S, M, L",
+      "thong_so_cong_thai_hoc": {
+        "Khoảng cách dây": "Dễ bấm 25” scale",
+        "Trọng lượng": "1.9 kg"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 51,
+      "slug": "ahead-spinal-g-ergokinetic-drum-throne",
+      "ten": "Ghế Trống Công Thái Học Rãnh Cột Sống Ahead Spinal-G",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Ahead",
+      "gia": 7500000,
+      "gia_cu": 8200000,
+      "giam_gia": "9%",
+      "nhan": "Bác Sĩ Cột Sống Đánh Giá Cao",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 64,
+      "hinh_anh": "/images/products/ahead-spinal-g-ergokinetic-drum-throne.jpg",
+      "mo_ta": "Bằng sáng chế rãnh thông hơi giữa đệm giải phóng áp lực đè nén lên xương cùng (Tailbone) và cơ đáy chậu, loại bỏ 100% đau thắt lưng sau show.",
+      "thong_so_ky_thuat": {
+        "Đệm": "Bọt hoạt tính Memory Foam 2 mảnh",
+        "Chân ghế": "Thép 4 chân đôi vững chãi",
+        "Tải trọng": "180 kg"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Bằng sáng chế rãnh thông hơi giữa đệm giải phóng áp lực đè nén lên xương cùng (Tailbone) và cơ đáy chậu, loại bỏ 100% đau thắt lưng sau show.",
+      "trieu_chung_phu_hop": [
+        "dau_lung",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Rãnh xương cùng": "Spinal-G Ergokinetic Split Channel",
+        "Hấp thụ rung": "Lò xo đàn hồi cơ học"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 52,
+      "slug": "tama-1st-chair-round-rider-hydraulics",
+      "ten": "Ghế Trống Thủy Lực Đệm Tròn Tama 1st Chair Hydraulics",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Tama",
+      "gia": 6200000,
+      "gia_cu": 6900000,
+      "giam_gia": "10%",
+      "nhan": "Thủy Lực Êm Ái",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 43,
+      "hinh_anh": "/images/products/tama-1st-chair-round-rider-hydraulics.jpg",
+      "mo_ta": "Piston thủy lực hấp thụ xung lực khi tay chân dậm pedal liên tục, giữ độ cao chuẩn xác mà không bị lỏng ốc xoay.",
+      "thong_so_ky_thuat": {
+        "Hệ thống nâng": "Piston thủy lực hơi nén",
+        "Đệm": "Vải nỉ chống trượt mồ hôi"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 96,
+      "loi_ich_co_xuong_khop": "Piston thủy lực hấp thụ xung lực khi tay chân dậm pedal liên tục, giữ độ cao chuẩn xác mà không bị lỏng ốc xoay.",
+      "trieu_chung_phu_hop": [
+        "dau_lung"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Hấp thụ phản lực chân": "Hydraulic Shock Absorber",
+        "Chân ghế": "Super Stabilizer"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 53,
+      "slug": "tama-1st-chair-ergo-rider-quartet",
+      "ten": "Ghế Trống 4 Chân Yên Ngựa Tama 1st Chair Ergo-Rider",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Tama",
+      "gia": 6800000,
+      "gia_cu": 7500000,
+      "giam_gia": "9%",
+      "nhan": "Đệm Dáng Yên Ngựa",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 31,
+      "hinh_anh": "/images/products/tama-1st-chair-ergo-rider-quartet.jpg",
+      "mo_ta": "Đệm yên ngựa kết hợp rãnh đùi phía trước, giúp hai đùi chuyển động gõ pedal linh hoạt mà không bị cọ xát cơ tứ đầu đùi.",
+      "thong_so_ky_thuat": {
+        "Chân": "4 chân Quartet chống lật",
+        "Dáng đệm": "Hybrid Saddle & Round"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Đệm yên ngựa kết hợp rãnh đùi phía trước, giúp hai đùi chuyển động gõ pedal linh hoạt mà không bị cọ xát cơ tứ đầu đùi.",
+      "trieu_chung_phu_hop": [
+        "dau_lung",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Rãnh đùi": "Thigh Cutaways chuyển động pedal tự do"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 54,
+      "slug": "roc-n-soc-nitro-gas-drum-throne",
+      "ten": "Ghế Trống Nhún Hơi Roc-n-Soc Nitro Gas Throne USA",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Ahead",
+      "gia": 8200000,
+      "gia_cu": 8900000,
+      "giam_gia": "8%",
+      "nhan": "USA Nitro Shock",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 48,
+      "hinh_anh": "/images/products/roc-n-soc-nitro-gas-drum-throne.jpg",
+      "mo_ta": "Túi khí nén đàn hồi nhún nhẹ theo từng nhịp chuyển động thân trên, hỗ trợ đĩa đệm cột sống khi đánh các đoạn dồn trống cường độ cao.",
+      "thong_so_ky_thuat": {
+        "Xuất xứ": "USA",
+        "Công nghệ": "Pneumatic gas shock absorber"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Túi khí nén đàn hồi nhún nhẹ theo từng nhịp chuyển động thân trên, hỗ trợ đĩa đệm cột sống khi đánh các đoạn dồn trống cường độ cao.",
+      "trieu_chung_phu_hop": [
+        "dau_lung",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Đệm công thái học": "Contoured bicycle seat",
+        "Nhún khí": "Triệt tiêu lực dồn xương sống"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 55,
+      "slug": "gibraltar-9608os-oversized-saddle",
+      "ten": "Ghế Trống Đệm To Gibraltar 9608OS Oversized Saddle",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Tama",
+      "gia": 4950000,
+      "gia_cu": 5600000,
+      "giam_gia": "12%",
+      "nhan": "Đệm Lớn Phổ Thông",
+      "danh_gia": 4.7,
+      "luot_danh_gia": 53,
+      "hinh_anh": "/images/products/gibraltar-9608os-oversized-saddle.jpg",
+      "mo_ta": "Kích thước đệm ngoại cỡ 16 inch trải rộng trọng lượng đều trên xương chậu, không gây tắc nghẽn lưu thông máu ở chân.",
+      "thong_so_ky_thuat": {
+        "Kích thước đệm": "16” x 13” Oversized",
+        "Khóa": "Memory Lock chắc chắn"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 93,
+      "loi_ich_co_xuong_khop": "Kích thước đệm ngoại cỡ 16 inch trải rộng trọng lượng đều trên xương chậu, không gây tắc nghẽn lưu thông máu ở chân.",
+      "trieu_chung_phu_hop": [
+        "dau_lung"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Phân bổ áp lực": "Wide pelvis weight dispersion"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 56,
+      "slug": "roland-v-drums-td-17kvx2-mesh",
+      "ten": "Bộ Trống Điện Tử Mặt Lưới Roland TD-17KVX2",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Roland",
+      "gia": 42000000,
+      "gia_cu": 45000000,
+      "giam_gia": "7%",
+      "nhan": "Mặt Lưới Triệt Tiêu Chấn Động",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 61,
+      "hinh_anh": "/images/products/roland-v-drums-td-17kvx2-mesh.jpg",
+      "mo_ta": "Pad mặt lưới đôi (Double-ply mesh head) điều chỉnh được độ căng, hấp thụ 80% lực dội ngược vào cổ tay và khuỷu tay nhạc công.",
+      "thong_so_ky_thuat": {
+        "Pad Snare": "PDX-12 12 inch",
+        "Hi-hat": "VH-10 cảm biến chuyển động thực",
+        "Module": "TD-17 V2"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Pad mặt lưới đôi (Double-ply mesh head) điều chỉnh được độ căng, hấp thụ 80% lực dội ngược vào cổ tay và khuỷu tay nhạc công.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "tap_lau",
+        "thinh_luc"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Mặt lưới đàn hồi": "Tunable Mesh Head",
+        "Chống rung chấn": "Bảo vệ khuỷu tay Tennis Elbow"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 57,
+      "slug": "roland-td-07dmk-mesh-heads",
+      "ten": "Bộ Trống Điện Tử Mặt Lưới Tầm Trung Roland TD-07DMK",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Roland",
+      "gia": 18900000,
+      "gia_cu": 21000000,
+      "giam_gia": "10%",
+      "nhan": "Êm Ái Cho Căn Hộ",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 45,
+      "hinh_anh": "/images/products/roland-td-07dmk-mesh-heads.jpg",
+      "mo_ta": "Tất cả các tom và snare đều sử dụng mặt lưới êm ái, cho phép luyện tập cường độ cao mà không làm mỏi cổ tay hay gây ồn ào.",
+      "thong_so_ky_thuat": {
+        "Module": "TD-07 có Bluetooth âm thanh",
+        "Khung": "4 cọc kim loại chống rung"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 96,
+      "loi_ich_co_xuong_khop": "Tất cả các tom và snare đều sử dụng mặt lưới êm ái, cho phép luyện tập cường độ cao mà không làm mỏi cổ tay hay gây ồn ào.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "thinh_luc"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Giảm ồn & chấn động": "Ultra-quiet acoustic noise reduction"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 58,
+      "slug": "roland-v-drums-td-27kv2",
+      "ten": "Bộ Trống Điện Chuyên Nghiệp Roland V-Drums TD-27KV2",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Roland",
+      "gia": 79000000,
+      "gia_cu": 85000000,
+      "giam_gia": "7%",
+      "nhan": "Digital Triggering",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 28,
+      "hinh_anh": "/images/products/roland-v-drums-td-27kv2.jpg",
+      "mo_ta": "Snare kỹ thuật số PD-140DS và Ride CY-18DR cảm ứng đa điểm, bắt chuẩn xác từ cú gõ nhẹ nhất mà không cần vung tay quá sức.",
+      "thong_so_ky_thuat": {
+        "Snare": "PD-140DS Digital 14”",
+        "Ride": "CY-18DR Digital 18”",
+        "Hi-hat": "VH-14D Digital"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Snare kỹ thuật số PD-140DS và Ride CY-18DR cảm ứng đa điểm, bắt chuẩn xác từ cú gõ nhẹ nhất mà không cần vung tay quá sức.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Cảm biến kỹ thuật số": "Zero Velocity Loss - Đánh nhẹ phát âm chuẩn"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 59,
+      "slug": "alesis-nitro-max-mesh-kit",
+      "ten": "Bộ Trống Điện Tử Mặt Lưới Nhập Môn Alesis Nitro Max",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Roland",
+      "gia": 12500000,
+      "gia_cu": 13900000,
+      "giam_gia": "10%",
+      "nhan": "Phổ Thông Học Sinh",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 82,
+      "hinh_anh": "/images/products/alesis-nitro-max-mesh-kit.jpg",
+      "mo_ta": "Mặt lưới trắng độ nảy cao thế hệ mới của Alesis, hỗ trợ trẻ em và người mới học tập kiểm soát độ nảy dùi dễ dàng.",
+      "thong_so_ky_thuat": {
+        "Snare": "10” Dual-zone mesh",
+        "Toms": "3x 8” Mesh toms",
+        "Kết nối": "Bluetooth Audio"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 94,
+      "loi_ich_co_xuong_khop": "Mặt lưới trắng độ nảy cao thế hệ mới của Alesis, hỗ trợ trẻ em và người mới học tập kiểm soát độ nảy dùi dễ dàng.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "S, M, L",
+      "thong_so_cong_thai_hoc": {
+        "Lực nảy tự nhiên": "Natural Stick Rebound Technology"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 60,
+      "slug": "yamaha-dtx6k3-x-tcs-silicon-pads",
+      "ten": "Bộ Trống Mặt Silicon Cao Cấp Yamaha DTX6K3-X TCS",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Yamaha",
+      "gia": 46000000,
+      "gia_cu": 49500000,
+      "giam_gia": "7%",
+      "nhan": "Silicon TCS Độc Quyền",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 22,
+      "hinh_anh": "/images/products/yamaha-dtx6k3-x-tcs-silicon-pads.jpg",
+      "mo_ta": "Công nghệ mặt silicon xốp TCS (Textured Cellular Silicone) có hàng triệu bọt khí li ti bên trong, mô phỏng mặt trống da thật êm ái nhất thế giới.",
+      "thong_so_ky_thuat": {
+        "Mặt pad": "TCS Silicon Foam",
+        "Module": "DTX-PRO có núm xoay Modifier"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Công nghệ mặt silicon xốp TCS (Textured Cellular Silicone) có hàng triệu bọt khí li ti bên trong, mô phỏng mặt trống da thật êm ái nhất thế giới.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Hấp thụ rung tế bào bọt": "Cellular Silicone Shock Absorption"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 61,
+      "slug": "mapex-falcon-single-bass-pedal",
+      "ten": "Bàn Đạp Pedal Bass Drum Công Thái Học Mapex Falcon",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Tama",
+      "gia": 5400000,
+      "gia_cu": 5900000,
+      "giam_gia": "8%",
+      "nhan": "Pedal Cực Nhẹ",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 37,
+      "hinh_anh": "/images/products/mapex-falcon-single-bass-pedal.jpg",
+      "mo_ta": "Bàn để chân thuôn dài giảm góc gấp mắt cá chân, vòng bi kín giảm ma sát giúp dậm chân tốc độ cao mà không căng cứng cơ cẳng chân.",
+      "thong_so_ky_thuat": {
+        "Hệ truyền động": "Đổi được giữa Xích, Dây đai và Cốt trực tiếp",
+        "Trọng lượng búa": "Tạ búa tùy biến"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 96,
+      "loi_ich_co_xuong_khop": "Bàn để chân thuôn dài giảm góc gấp mắt cá chân, vòng bi kín giảm ma sát giúp dậm chân tốc độ cao mà không căng cứng cơ cẳng chân.",
+      "trieu_chung_phu_hop": [
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Góc mắt cá chân": "Ergonomic Footboard Angle Adjustment"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 62,
+      "slug": "ahead-anti-vibration-drumsticks-5a",
+      "ten": "Dùi Trống Triệt Tiêu Rung Lực Ahead Anti-Vibration 5A",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Ahead",
+      "gia": 950000,
+      "gia_cu": 1100000,
+      "giam_gia": "14%",
+      "nhan": "Phụ Kiện Giảm Đau Cổ Tay",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 95,
+      "hinh_anh": "/images/products/ahead-anti-vibration-drumsticks-5a.jpg",
+      "mo_ta": "Lõi nhôm hợp kim không gian bọc nhựa Polyurethane hấp thụ rung chấn gấp 5 lần gỗ phong, bảo vệ cổ tay khỏi hội chứng chấn thương cổ tay lặp lại (RSI).",
+      "thong_so_ky_thuat": {
+        "Chất liệu": "Lõi Aluminum Alloy + Vỏ nhựa Polyurethane tháo thay thế được",
+        "Cỡ": "5A"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Lõi nhôm hợp kim không gian bọc nhựa Polyurethane hấp thụ rung chấn gấp 5 lần gỗ phong, bảo vệ cổ tay khỏi hội chứng chấn thương cổ tay lặp lại (RSI).",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Triệt rung": "Vibration Reduction System (VRS) giảm 50% chấn động"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 63,
+      "slug": "evans-realfeel-2-sided-practice-pad",
+      "ten": "Mặt Tập Trống Giảm Dội Lực Evans RealFeel 12 Inch",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Ahead",
+      "gia": 850000,
+      "gia_cu": 950000,
+      "giam_gia": "11%",
+      "nhan": "Luyện Tập Hàng Ngày",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 120,
+      "hinh_anh": "/images/products/evans-realfeel-2-sided-practice-pad.jpg",
+      "mo_ta": "Mặt cao su tự nhiên mềm mại phía trước cho độ nảy thật, mặt cao su tái chế phía sau cho lực cản đầm tay giúp rèn cơ ngón mà không xóc khớp.",
+      "thong_so_ky_thuat": {
+        "Kích thước": "12 inch",
+        "Hai mặt": "Mặt nảy cao & Mặt đầm cơ ngón"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 96,
+      "loi_ich_co_xuong_khop": "Mặt cao su tự nhiên mềm mại phía trước cho độ nảy thật, mặt cao su tái chế phía sau cho lực cản đầm tay giúp rèn cơ ngón mà không xóc khớp.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Cao su hấp thụ xung": "Shock-absorbing natural gum rubber"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 64,
+      "slug": "dw-9000-single-bass-pedal",
+      "ten": "Bàn Đạp Pedal Trống Cao Cấp DW 9000 Series Free-Floating",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Tama",
+      "gia": 9800000,
+      "gia_cu": 10500000,
+      "giam_gia": "7%",
+      "nhan": "Chuẩn Phòng Thu Thế Giới",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 41,
+      "hinh_anh": "/images/products/dw-9000-single-bass-pedal.jpg",
+      "mo_ta": "Hệ thống rotor quay tự do Free-Floating Rotor và lò xo căn chỉnh liên tục, lực hoàn trả trơn tru giảm thiểu phản lực lên đầu gối.",
+      "thong_so_ky_thuat": {
+        "Cam": "EZ Infinite Adjustable Cam chuyển đổi Turbo/Accelerator",
+        "Vòng bi": "Delta Ball-Bearing"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Hệ thống rotor quay tự do Free-Floating Rotor và lò xo căn chỉnh liên tục, lực hoàn trả trơn tru giảm thiểu phản lực lên đầu gối.",
+      "trieu_chung_phu_hop": [
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Bảo vệ khớp gối": "Zero Resistance Rotor Bearing"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 65,
+      "slug": "roland-spd-sx-pro-sampling-pad",
+      "ten": "Mặt Trống Điện Tử Lấy Mẫu Roland SPD-SX PRO",
+      "danh_muc": "Trống & Ghế Đỡ Cột Sống",
+      "slug_danh_muc": "trong-bo-go-giam-chan",
+      "thuong_hieu": "Roland",
+      "gia": 27500000,
+      "gia_cu": 29500000,
+      "giam_gia": "7%",
+      "nhan": "Pro Sampling Pad",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 33,
+      "hinh_anh": "/images/products/roland-spd-sx-pro-sampling-pad.jpg",
+      "mo_ta": "9 pad cao su có đèn LED phân tách rõ ràng, độ nhạy cao đánh nhẹ không tốn sức, giảm diện tích setup bộ gõ cồng kềnh.",
+      "thong_so_ky_thuat": {
+        "Số pad": "9 pad nhạy lực",
+        "Bộ nhớ": "32 GB",
+        "Màn hình": "4.3” màu rực rỡ"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 95,
+      "loi_ich_co_xuong_khop": "9 pad cao su có đèn LED phân tách rõ ràng, độ nhạy cao đánh nhẹ không tốn sức, giảm diện tích setup bộ gõ cồng kềnh.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Khoảng cách vung dùi": "Gọn gàng trong tầm với 40cm"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 66,
+      "slug": "roland-fp-30x-bk-piano",
+      "ten": "Đàn Piano Điện Roland FP-30X Phím Giả Ngà PHA-4",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Roland",
+      "gia": 18500000,
+      "gia_cu": 20500000,
+      "giam_gia": "10%",
+      "nhan": "Phím Chống Trượt Mồ Hôi",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 84,
+      "hinh_anh": "/images/products/roland-fp-30x-bk-piano.jpg",
+      "mo_ta": "Bàn phím PHA-4 Standard với cơ chế Escapement (búa nhả tự do) và bề mặt phủ chất liệu giả ngà hút ẩm mồ hôi, ngón tay không bị trượt té phím.",
+      "thong_so_ky_thuat": {
+        "Số phím": "88 phím nặng búa gõ",
+        "Âm sắc": "SuperNATURAL Piano",
+        "Bluetooth": "MIDI & Audio"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 96,
+      "loi_ich_co_xuong_khop": "Bàn phím PHA-4 Standard với cơ chế Escapement (búa nhả tự do) và bề mặt phủ chất liệu giả ngà hút ẩm mồ hôi, ngón tay không bị trượt té phím.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Mặt phím giả ngà": "Ivory Feel chống trơn trượt",
+        "Cơ cấu búa": "Escapement giảm phản lực dội ngón"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 67,
+      "slug": "roland-fp-90x-flagship-portable-piano",
+      "ten": "Đàn Piano Điện Cao Cấp Roland FP-90X Phím Gỗ PHA-50",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Roland",
+      "gia": 49500000,
+      "gia_cu": 54000000,
+      "giam_gia": "8%",
+      "nhan": "Phím Gỗ Hybrid",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 29,
+      "hinh_anh": "/images/products/roland-fp-90x-flagship-portable-piano.jpg",
+      "mo_ta": "Bàn phím Hybrid PHA-50 kết hợp lõi composite bền bỉ với ốp gỗ tự nhiên hai bên, mang lại độ đầm ngón hoàn mỹ như đại dương cầm hòa nhạc.",
+      "thong_so_ky_thuat": {
+        "Âm thanh": "PureAcoustic Piano Modeling",
+        "Phím": "PHA-50 Hybrid Wood/Plastic"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Bàn phím Hybrid PHA-50 kết hợp lõi composite bền bỉ với ốp gỗ tự nhiên hai bên, mang lại độ đầm ngón hoàn mỹ như đại dương cầm hòa nhạc.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Trợ lực phím": "Tự nhiên chống mỏi gân ngón sau 3 giờ chơi"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 68,
+      "slug": "roland-rd-88-stage-piano-lightweight",
+      "ten": "Đàn Piano Sân Khấu Siêu Nhẹ Roland RD-88 (Chỉ 13.5kg)",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Roland",
+      "gia": 31000000,
+      "gia_cu": 34000000,
+      "giam_gia": "9%",
+      "nhan": "88 Phím Nặng Nhẹ 13kg",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 33,
+      "hinh_anh": "/images/products/roland-rd-88-stage-piano-lightweight.jpg",
+      "mo_ta": "Đàn 88 phím nặng chuẩn sân khấu nhưng chỉ nặng 13.5kg, nhạc công piano có thể tự tay xách đàn đi diễn mà không sợ thoát vị đĩa đệm.",
+      "thong_so_ky_thuat": {
+        "Âm thanh": "ZEN-Core & SuperNATURAL",
+        "Loa": "Loa stereo tích hợp"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Đàn 88 phím nặng chuẩn sân khấu nhưng chỉ nặng 13.5kg, nhạc công piano có thể tự tay xách đàn đi diễn mà không sợ thoát vị đĩa đệm.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "dau_lung"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Trọng lượng nhẹ kỷ lục": "13.5 kg cho phím nặng 88 nốt",
+        "Thân mỏng": "Dễ bưng bê"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 69,
+      "slug": "yamaha-p-125b-digital-piano",
+      "ten": "Đàn Piano Điện Di Động Yamaha P-125B Graded Hammer",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Yamaha",
+      "gia": 16900000,
+      "gia_cu": 18500000,
+      "giam_gia": "9%",
+      "nhan": "Cơ Cấu Búa Phân Cấp",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 76,
+      "hinh_anh": "/images/products/yamaha-p-125b-digital-piano.jpg",
+      "mo_ta": "Bàn phím GHS (Graded Hammer Standard) nặng hơn ở nốt trầm và nhẹ dần ở nốt cao, luyện tập cơ ngón tay có lộ trình sinh học khoa học.",
+      "thong_so_ky_thuat": {
+        "Bàn phím": "88 phím GHS",
+        "Âm thanh": "Pure CF Sound Engine",
+        "Trọng lượng": "11.8 kg"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 94,
+      "loi_ich_co_xuong_khop": "Bàn phím GHS (Graded Hammer Standard) nặng hơn ở nốt trầm và nhẹ dần ở nốt cao, luyện tập cơ ngón tay có lộ trình sinh học khoa học.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "ngon_tay_ngan"
+      ],
+      "kich_co_tay_de_xuat": "S, M, L",
+      "thong_so_cong_thai_hoc": {
+        "Trợ lực ngón tay": "Graded Hammer Action phân cấp tự nhiên"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 70,
+      "slug": "yamaha-clp-735-clavinova-pe",
+      "ten": "Đàn Piano Điện Gia Đình Yamaha Clavinova CLP-735",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Yamaha",
+      "gia": 45000000,
+      "gia_cu": 48500000,
+      "giam_gia": "7%",
+      "nhan": "GrandTouch-S Keyboard",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 38,
+      "hinh_anh": "/images/products/yamaha-clp-735-clavinova-pe.jpg",
+      "mo_ta": "Bàn phím GrandTouch-S với khoảng cách điểm tựa đòn bẩy sâu vào bên trong, giúp nhấn phím ở phần trên cùng nhẹ nhàng như ở mép ngoài.",
+      "thong_so_ky_thuat": {
+        "Lấy mẫu": "Yamaha CFX & Bösendorfer Imperial",
+        "Phím": "GrandTouch-S có Escapement"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Bàn phím GrandTouch-S với khoảng cách điểm tựa đòn bẩy sâu vào bên trong, giúp nhấn phím ở phần trên cùng nhẹ nhàng như ở mép ngoài.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Đòn bẩy sâu": "Pivot point dài giúp ngón tay bấm sâu không tốn lực"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 71,
+      "slug": "kawai-es120-portable-piano",
+      "ten": "Đàn Piano Điện Kawai ES120 Phím Responsive Hammer",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Yamaha",
+      "gia": 17200000,
+      "gia_cu": 18900000,
+      "giam_gia": "9%",
+      "nhan": "Kawai Touch Nổi Tiếng",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 35,
+      "hinh_anh": "/images/products/kawai-es120-portable-piano.jpg",
+      "mo_ta": "Cơ cấu RHC (Responsive Hammer Compact) với đệm lót cải tiến triệt tiêu tiếng lộp cộp và rung chấn truyền vào xương ngón tay.",
+      "thong_so_ky_thuat": {
+        "Phím": "RHC Action không lò xo",
+        "Âm thanh": "Harmonic Imaging Sound",
+        "Trọng lượng": "12.0 kg"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 95,
+      "loi_ich_co_xuong_khop": "Cơ cấu RHC (Responsive Hammer Compact) với đệm lót cải tiến triệt tiêu tiếng lộp cộp và rung chấn truyền vào xương ngón tay.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Triệt rung phím": "Improved Key Cushioning System"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 72,
+      "slug": "km-14085-hydraulic-piano-bench",
+      "ten": "Ghế Đàn Piano Thủy Lực Đức K&M 14085 Căn Chỉnh Tư Thế",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Ahead",
+      "gia": 8900000,
+      "gia_cu": 9800000,
+      "giam_gia": "9%",
+      "nhan": "Made in Germany",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 24,
+      "hinh_anh": "/images/products/km-14085-hydraulic-piano-bench.jpg",
+      "mo_ta": "Hệ thống cần gạt thủy lực điều chỉnh chiều cao tính bằng milimet, giúp khuỷu tay người chơi luôn vuông góc 90 độ với bàn phím.",
+      "thong_so_ky_thuat": {
+        "Xuất xứ": "Đức",
+        "Cơ chế": "Pneumatic height adjustment",
+        "Đệm": "Da chống mài mòn cao cấp"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Hệ thống cần gạt thủy lực điều chỉnh chiều cao tính bằng milimet, giúp khuỷu tay người chơi luôn vuông góc 90 độ với bàn phím.",
+      "trieu_chung_phu_hop": [
+        "dau_lung",
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Chuẩn tư thế khuỷu tay 90°": "Chỉnh chiều cao 450 - 580mm linh hoạt"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 73,
+      "slug": "jazzlab-saxholder-pro-harness",
+      "ten": "Đai Đeo Trợ Lực Saxophone Jazzlab saXholder PRO",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Jazzlab",
+      "gia": 1850000,
+      "gia_cu": 2100000,
+      "giam_gia": "12%",
+      "nhan": "Cứu Tinh Đốt Sống Cổ",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 112,
+      "hinh_anh": "/images/products/jazzlab-saxholder-pro-harness.jpg",
+      "mo_ta": "Chuyển toàn bộ tải trọng 2-4kg của kèn Saxophone từ các đốt sống cổ (C1-C7) sang 2 vai và đệm tỳ bụng, loại bỏ hoàn toàn nguy cơ thoái hóa đốt sống cổ.",
+      "thong_so_ky_thuat": {
+        "Vật liệu": "Nhôm sợi hàng không vũ trụ siêu nhẹ",
+        "Khả năng gập": "Gập gọn bỏ vừa loa kèn"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Chuyển toàn bộ tải trọng 2-4kg của kèn Saxophone từ các đốt sống cổ (C1-C7) sang 2 vai và đệm tỳ bụng, loại bỏ hoàn toàn nguy cơ thoái hóa đốt sống cổ.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "dau_lung",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Loại bỏ áp lực cổ 100%": "Three-point distribution to shoulders & stomach"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 74,
+      "slug": "yamaha-yas-280-alto-saxophone",
+      "ten": "Kèn Saxophone Alto Yamaha YAS-280 Phím Công Thái Học",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Yamaha",
+      "gia": 29500000,
+      "gia_cu": 32000000,
+      "giam_gia": "8%",
+      "nhan": "Chuẩn Giáo Dục Toàn Cầu",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 67,
+      "hinh_anh": "/images/products/yamaha-yas-280-alto-saxophone.jpg",
+      "mo_ta": "Cụm phím bấm được thiết kế lại theo nhân trắc học bàn tay, khoảng cách giữa các phím ngắn hơn giúp người mới không bị căng gân ngón.",
+      "thong_so_ky_thuat": {
+        "Chất liệu": "Đồng thau sơn phủ vàng óng",
+        "Khóa F#": "Có khóa F# cao"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 96,
+      "loi_ich_co_xuong_khop": "Cụm phím bấm được thiết kế lại theo nhân trắc học bàn tay, khoảng cách giữa các phím ngắn hơn giúp người mới không bị căng gân ngón.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "ngon_tay_ngan"
+      ],
+      "kich_co_tay_de_xuat": "S, M, L",
+      "thong_so_cong_thai_hoc": {
+        "Kê ngón cái điều chỉnh": "Adjustable thumb-rest sinh học"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 75,
+      "slug": "yamaha-yts-62-iii-tenor-saxophone",
+      "ten": "Kèn Saxophone Tenor Chuyên Nghiệp Yamaha YTS-62 III",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Yamaha",
+      "gia": 86000000,
+      "gia_cu": 92000000,
+      "giam_gia": "7%",
+      "nhan": "Huyền Thoại Biểu Diễn",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 21,
+      "hinh_anh": "/images/products/yamaha-yts-62-iii-tenor-saxophone.jpg",
+      "mo_ta": "Cổ kèn 62 Neck cho luồng hơi thở tự nhiên không cần gồng cơ hoành, lò xo thép cứng cáp giúp phím nảy về vị trí ban đầu tức thì.",
+      "thong_so_ky_thuat": {
+        "Cổ kèn": "62 Neck cải tiến luồng khí",
+        "Lò xo": "Hard Steel Springs"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Cổ kèn 62 Neck cho luồng hơi thở tự nhiên không cần gồng cơ hoành, lò xo thép cứng cáp giúp phím nảy về vị trí ban đầu tức thì.",
+      "trieu_chung_phu_hop": [
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Phản hồi phím nhạy": "Giảm lực nhấn ngón tay 25%"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 76,
+      "slug": "yamaha-ysv104-silent-violin",
+      "ten": "Đàn Violin Điện Tử Siêu Nhẹ Yamaha YSV104 Silent Violin",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Yamaha",
+      "gia": 21500000,
+      "gia_cu": 23500000,
+      "giam_gia": "9%",
+      "nhan": "Chỉ Nặng 490 Gram",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 38,
+      "hinh_anh": "/images/products/yamaha-ysv104-silent-violin.jpg",
+      "mo_ta": "Trọng lượng chỉ 490g (tương đương violin acoustic), loại bỏ cảm giác nặng nề đè ép cằm và xương quai xanh ở đàn violin điện tử truyền thống.",
+      "thong_so_ky_thuat": {
+        "Trọng lượng": "490 gram",
+        "Công nghệ": "SRT Powered System âm mộc tự nhiên",
+        "Kích thước": "4/4"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Trọng lượng chỉ 490g (tương đương violin acoustic), loại bỏ cảm giác nặng nề đè ép cằm và xương quai xanh ở đàn violin điện tử truyền thống.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "thinh_luc",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Gối tỳ cằm tích hợp": "Tương thích hầu hết gối tựa vai tiêu chuẩn",
+        "0": "Siêu nhẹ không mỏi cổ"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 77,
+      "slug": "yamaha-svc-50-silent-cello",
+      "ten": "Đàn Cello Điện Tử Gấp Gọn Yamaha SVC-50 Silent Cello",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Yamaha",
+      "gia": 48000000,
+      "gia_cu": 52000000,
+      "giam_gia": "8%",
+      "nhan": "Cello Gập Gọn",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 17,
+      "hinh_anh": "/images/products/yamaha-svc-50-silent-cello.jpg",
+      "mo_ta": "Khung đệm đỡ ngực và đùi có thể tháo rời gập gọn, tư thế ôm đàn tự nhiên bảo vệ khớp háng và cột sống thắt lưng.",
+      "thong_so_ky_thuat": {
+        "Pickup": "Piezo tích hợp",
+        "Khung": "Alder/Maple tháo lắp"
+      },
+      "phan_khuc_gia": "flagship",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Khung đệm đỡ ngực và đùi có thể tháo rời gập gọn, tư thế ôm đàn tự nhiên bảo vệ khớp háng và cột sống thắt lưng.",
+      "trieu_chung_phu_hop": [
+        "dau_lung",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Khung đỡ chân": "Ergonomic knee/chest rests"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 78,
+      "slug": "roland-rpu-3-triple-piano-pedal",
+      "ten": "Bộ Ba Bàn Đạp Piano Công Thái Học Roland RPU-3",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Roland",
+      "gia": 3200000,
+      "gia_cu": 3600000,
+      "giam_gia": "11%",
+      "nhan": "Dậm Êm Không Trượt",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 42,
+      "hinh_anh": "/images/products/roland-rpu-3-triple-piano-pedal.jpg",
+      "mo_ta": "Đế cao su nặng bám sàn tuyệt đối và lò xo dậm nửa bàn đạp Half-pedal nhẹ nhàng, không gây mỏi gân gót chân Achilles.",
+      "thong_so_ky_thuat": {
+        "Chức năng": "Damper, Sostenuto, Soft",
+        "Tương thích": "FP-30X, FP-60X, FP-90X, RD-88"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 95,
+      "loi_ich_co_xuong_khop": "Đế cao su nặng bám sàn tuyệt đối và lò xo dậm nửa bàn đạp Half-pedal nhẹ nhàng, không gây mỏi gân gót chân Achilles.",
+      "trieu_chung_phu_hop": [
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Đế chống trượt": "Heavy-duty non-slip base",
+        "Góc dậm sinh học": "Low-profile pedal travel"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 79,
+      "slug": "yamaha-yfl-222-flute-ergonomic",
+      "ten": "Kèn Sáo Flute Khởi Đầu Yamaha YFL-222 Phím Đóng",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Yamaha",
+      "gia": 14200000,
+      "gia_cu": 15500000,
+      "giam_gia": "8%",
+      "nhan": "Học Sinh Dễ Thổi",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 50,
+      "hinh_anh": "/images/products/yamaha-yfl-222-flute-ergonomic.jpg",
+      "mo_ta": "Bố cục phím Offset G giúp bàn tay trái không bị xoắn vặn quá mức khi giữ sáo ngang, giảm áp lực cổ tay lên đến 35%.",
+      "thong_so_ky_thuat": {
+        "Loại phím": "Phím đóng (Closed-hole)",
+        "Bố cục": "Offset G có E-mechanism"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 94,
+      "loi_ich_co_xuong_khop": "Bố cục phím Offset G giúp bàn tay trái không bị xoắn vặn quá mức khi giữ sáo ngang, giảm áp lực cổ tay lên đến 35%.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "ngon_tay_ngan"
+      ],
+      "kich_co_tay_de_xuat": "S, M, L",
+      "thong_so_cong_thai_hoc": {
+        "Phím Offset G": "Bàn tay trái giữ thẳng tự nhiên"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 80,
+      "slug": "yamaha-ycl-255-clarinet-ergonomic",
+      "ten": "Kèn Clarinet Yamaha YCL-255 Thân Nhựa Nhẹ Kê Ngón Điều Chỉnh",
+      "danh_muc": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "slug_danh_muc": "piano-phim-khi-tro-luc",
+      "thuong_hieu": "Yamaha",
+      "gia": 16800000,
+      "gia_cu": 18500000,
+      "giam_gia": "9%",
+      "nhan": "Kê Ngón Điều Chỉnh",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 47,
+      "hinh_anh": "/images/products/yamaha-ycl-255-clarinet-ergonomic.jpg",
+      "mo_ta": "Tựa ngón cái tùy chỉnh biên độ 12mm kèm móc gắn dây đeo, chia sẻ tải trọng kèn giúp ngón tay cái không bị chai sần và biến dạng.",
+      "thong_so_ky_thuat": {
+        "Chất liệu": "Nhựa ABS mờ chống nứt nhiệt",
+        "Phím": "Mạ niken bền bỉ"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 95,
+      "loi_ich_co_xuong_khop": "Tựa ngón cái tùy chỉnh biên độ 12mm kèm móc gắn dây đeo, chia sẻ tải trọng kèn giúp ngón tay cái không bị chai sần và biến dạng.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "ngon_tay_ngan"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Kê ngón cái công thái học": "Adjustable thumb-rest with strap ring"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 81,
+      "slug": "aircell-guitar-strap-ergonomic",
+      "ten": "Dây Đeo Đàn Đệm Khí AirCell Guitar Strap Giảm Tải Vai",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Neotech",
+      "gia": 850000,
+      "gia_cu": 1050000,
+      "giam_gia": "19%",
+      "nhan": "Bảo Bối Đỡ Đàn Nặng",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 140,
+      "hinh_anh": "/images/products/aircell-guitar-strap-ergonomic.jpg",
+      "mo_ta": "Hệ thống túi khí nén đa tầng AirCell triệt tiêu trọng lượng đàn, giảm 40% cảm giác nặng nề trên cơ thang vai (Trapezius muscle).",
+      "thong_so_ky_thuat": {
+        "Chất liệu": "Đệm khí Neoprene co giãn 3D",
+        "Bản rộng": "7.5 cm"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Hệ thống túi khí nén đa tầng AirCell triệt tiêu trọng lượng đàn, giảm 40% cảm giác nặng nề trên cơ thang vai (Trapezius muscle).",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "dau_lung",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Đệm khí đàn hồi": "Air cell technology giảm áp lực tập trung"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 82,
+      "slug": "neotech-mega-bass-strap-neoprene",
+      "ten": "Dây Đeo Đàn Bass Siêu Êm Neotech Mega Bass Strap",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Neotech",
+      "gia": 950000,
+      "gia_cu": 1150000,
+      "giam_gia": "17%",
+      "nhan": "Bản Rộng 9cm",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 95,
+      "hinh_anh": "/images/products/neotech-mega-bass-strap-neoprene.jpg",
+      "mo_ta": "Bản rộng 9cm với lõi Neoprene siêu dày đàn hồi, giải tỏa hoàn toàn vết hằn dây đeo trên xương quai xanh.",
+      "thong_so_ky_thuat": {
+        "Bản rộng": "9.0 cm Mega Profile",
+        "Xuất xứ": "USA"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Bản rộng 9cm với lõi Neoprene siêu dày đàn hồi, giải tỏa hoàn toàn vết hằn dây đeo trên xương quai xanh.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "dau_lung"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Giảm xóc": "Control-stretch elastic system"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 83,
+      "slug": "gruv-gear-duostrap-signature-ergonomic",
+      "ten": "Dây Đeo Hai Vai Cân Bằng Cột Sống Gruv Gear DuoStrap",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Neotech",
+      "gia": 3800000,
+      "gia_cu": 4200000,
+      "giam_gia": "10%",
+      "nhan": "Chia Tải Trọng 2 Vai",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 32,
+      "hinh_anh": "/images/products/gruv-gear-duostrap-signature-ergonomic.jpg",
+      "mo_ta": "Bác sĩ trị liệu thần kinh cột sống khuyên dùng: Phân bổ 50/50 trọng lượng cây đàn lên cả hai bên vai, chống cong vẹo cột sống do lệch vai.",
+      "thong_so_ky_thuat": {
+        "Chất liệu": "Da thật cao cấp bọc đệm memory foam",
+        "Được kiểm nghiệm": "Bác sĩ trị liệu nắn khớp"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Bác sĩ trị liệu thần kinh cột sống khuyên dùng: Phân bổ 50/50 trọng lượng cây đàn lên cả hai bên vai, chống cong vẹo cột sống do lệch vai.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "dau_lung",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Hai quai cân xứng": "Dual-shoulder ergonomic balance"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 84,
+      "slug": "ergoplay-tappert-guitar-support",
+      "ten": "Gối Đỡ Chân Guitar Cổ Điển ErgoPlay Tappert Đức",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "ErgoPlay",
+      "gia": 1450000,
+      "gia_cu": 1700000,
+      "giam_gia": "15%",
+      "nhan": "Thay Ghế Kê Chân Vẹo Lưng",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 135,
+      "hinh_anh": "/images/products/ergoplay-tappert-guitar-support.jpg",
+      "mo_ta": "Giải pháp thay thế hoàn hảo cho ghế kê chân truyền thống! Giúp hai bàn chân đặt phẳng trên mặt sàn, giữ xương chậu và cột sống thẳng tắp.",
+      "thong_so_ky_thuat": {
+        "Xuất xứ": "Đức",
+        "Giác hút": "3 núm hít chân không cao cấp",
+        "Chất liệu": "Nhôm sơn tĩnh điện"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Giải pháp thay thế hoàn hảo cho ghế kê chân truyền thống! Giúp hai bàn chân đặt phẳng trên mặt sàn, giữ xương chậu và cột sống thẳng tắp.",
+      "trieu_chung_phu_hop": [
+        "dau_lung",
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Chống vẹo cột sống": "Bảo tồn góc tự nhiên thắt lưng L1-L5"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 85,
+      "slug": "ergoplay-troster-professional-guitar-support",
+      "ten": "Giá Đỡ Đàn Chuyên Nghiệp ErgoPlay Tröster Cao Cấp",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "ErgoPlay",
+      "gia": 1950000,
+      "gia_cu": 2250000,
+      "giam_gia": "13%",
+      "nhan": "Dành Cho Nhạc Công Cao",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 58,
+      "hinh_anh": "/images/products/ergoplay-troster-professional-guitar-support.jpg",
+      "mo_ta": "Thiết kế 2 cánh tay đòn nâng góc đàn lên cao hơn, thích hợp cho nhạc công có vóc dáng cao lớn mà không cần cúi gù người.",
+      "thong_so_ky_thuat": {
+        "Chỉnh góc": "Điều chỉnh độ nghiêng và độ cao 2 chiều",
+        "Xuất xứ": "Đức"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Thiết kế 2 cánh tay đòn nâng góc đàn lên cao hơn, thích hợp cho nhạc công có vóc dáng cao lớn mà không cần cúi gù người.",
+      "trieu_chung_phu_hop": [
+        "dau_lung",
+        "dau_vai"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Góc đàn 45 độ": "Optimal Neck Angle mà không cúi gáy"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 86,
+      "slug": "gitano-guitar-support-compact",
+      "ten": "Đệm Đỡ Đàn Guitar Nhỏ Gọn Gitano Guitar Support",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "ErgoPlay",
+      "gia": 990000,
+      "gia_cu": 1150000,
+      "giam_gia": "14%",
+      "nhan": "Gấp Gọn Trong Bao Đàn",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 62,
+      "hinh_anh": "/images/products/gitano-guitar-support-compact.jpg",
+      "mo_ta": "Kích thước siêu nhỏ gập phẳng dính liền hông đàn và nhét vừa bao đựng, giữ tư thế thẳng lưng mọi lúc mọi nơi.",
+      "thong_so_ky_thuat": {
+        "Chất liệu": "Kim loại gập mạ đen + Dây đai nỉ",
+        "Trọng lượng": "80 gram"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 96,
+      "loi_ich_co_xuong_khop": "Kích thước siêu nhỏ gập phẳng dính liền hông đàn và nhét vừa bao đựng, giữ tư thế thẳng lưng mọi lúc mọi nơi.",
+      "trieu_chung_phu_hop": [
+        "dau_lung"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Gập sát đàn": "Fold-flat design"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 87,
+      "slug": "taylor-universal-wooden-armrest",
+      "ten": "Đệm Tỳ Tay Gỗ Tự Nhiên Gắn Rời Cho Guitar Taylor Armrest",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Taylor",
+      "gia": 1250000,
+      "gia_cu": 1450000,
+      "giam_gia": "14%",
+      "nhan": "Gắn Rời Mọi Cây Đàn",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 84,
+      "hinh_anh": "/images/products/taylor-universal-wooden-armrest.jpg",
+      "mo_ta": "Nâng cấp mọi cây đàn acoustic thành đàn có đường vát tỳ tay công thái học, giúp cẳng tay trượt êm không bị cấn cạnh sắc.",
+      "thong_so_ky_thuat": {
+        "Gỗ": "Rosewood hoặc Ebony tự nhiên",
+        "Keo dán": "Băng dính 3M chuyên dụng không hại sơn đàn"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Nâng cấp mọi cây đàn acoustic thành đàn có đường vát tỳ tay công thái học, giúp cẳng tay trượt êm không bị cấn cạnh sắc.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Bo tròn mép tỳ tay": "Soft forearm bevel edge"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 88,
+      "slug": "g7th-performance-3-art-capo",
+      "ten": "Kẹp Capo Lực Thích Ứng G7th Performance 3 với Công Nghệ ART",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "G7th",
+      "gia": 1150000,
+      "gia_cu": 1350000,
+      "giam_gia": "15%",
+      "nhan": "Không Cần Vặn Ép Dây",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 165,
+      "hinh_anh": "/images/products/g7th-performance-3-art-capo.jpg",
+      "mo_ta": "Công nghệ ART (Adaptive Radius Technology) tự thích ứng với độ cong của cần đàn, chỉ cần bóp nhẹ bằng 1 tay là kẹp chuẩn, không làm lệch cao độ.",
+      "thong_so_ky_thuat": {
+        "Cơ cấu": "Bóp siết vô cấp một tay (One-handed squeeze)",
+        "Xuất xứ": "Anh Quốc"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Công nghệ ART (Adaptive Radius Technology) tự thích ứng với độ cong của cần đàn, chỉ cần bóp nhẹ bằng 1 tay là kẹp chuẩn, không làm lệch cao độ.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "ngon_tay_ngan"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Lực ép sinh học": "Chỉ ép vừa đủ lực rung dây, không tốn sức tay"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 89,
+      "slug": "g7th-heritage-custom-engraved-capo",
+      "ten": "Kẹp Capo Khung Cổ Điển Tự Cân Bằng G7th Heritage",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "G7th",
+      "gia": 3800000,
+      "gia_cu": 4200000,
+      "giam_gia": "10%",
+      "nhan": "Thép Không Gỉ Tự Cân Bằng",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 28,
+      "hinh_anh": "/images/products/g7th-heritage-custom-engraved-capo.jpg",
+      "mo_ta": "Khung móng ngựa cổ điển đặt sau lược đàn, núm vặn ren mịn nhẹ nhàng không đòi hỏi lực bóp ngón tay.",
+      "thong_so_ky_thuat": {
+        "Vật liệu": "Thép không gỉ đánh bóng tay",
+        "Đệm": "ART Silicon thích ứng"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Khung móng ngựa cổ điển đặt sau lược đàn, núm vặn ren mịn nhẹ nhàng không đòi hỏi lực bóp ngón tay.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Áp lực cân đối": "Center-point force distribution"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 90,
+      "slug": "dunlop-flow-contour-picks-pack",
+      "ten": "Hộp 6 Móng Gảy Công Thái Học Dunlop Flow Contour 2.0mm",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Dunlop",
+      "gia": 280000,
+      "gia_cu": 350000,
+      "giam_gia": "20%",
+      "nhan": "Cầm Không Tuột Ngón",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 190,
+      "hinh_anh": "/images/products/dunlop-flow-contour-picks-pack.jpg",
+      "mo_ta": "Mặt bám viền vân nổi Ultex chống xoay móng gảy, giúp nhạc công không phải bóp chặt hai đầu ngón tay gây căng cơ cẳng tay.",
+      "thong_so_ky_thuat": {
+        "Chất liệu": "Nhựa Ultex cao cấp",
+        "Độ dày": "2.0mm",
+        "Góc mài": "Vát 3D Smooth Bevel"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Mặt bám viền vân nổi Ultex chống xoay móng gảy, giúp nhạc công không phải bóp chặt hai đầu ngón tay gây căng cơ cẳng tay.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Lực kẹp ngón": "Giảm 50% lực bóp giữ móng"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 91,
+      "slug": "dunlop-primetone-sculpted-grip-picks",
+      "ten": "Bộ Móng Gảy Mài Thủ Công Dunlop Primetone Sculpted Grip",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Dunlop",
+      "gia": 350000,
+      "gia_cu": 420000,
+      "giam_gia": "17%",
+      "nhan": "Vát Mép Thủ Công",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 110,
+      "hinh_anh": "/images/products/dunlop-primetone-sculpted-grip-picks.jpg",
+      "mo_ta": "Từng cạnh móng được nghệ nhân vát tròn đánh bóng tay, lướt qua dây nhẹ như không tạo lực cản dội về khớp ngón cái.",
+      "thong_so_ky_thuat": {
+        "Chất liệu": "Ultex độc quyền",
+        "Gia công": "Hand-burnished sculpted edges"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Từng cạnh móng được nghệ nhân vát tròn đánh bóng tay, lướt qua dây nhẹ như không tạo lực cản dội về khớp ngón cái.",
+      "trieu_chung_phu_hop": [
+        "dau_co_tay"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Lực cản dây đàn": "Minimal string friction"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 92,
+      "slug": "daddario-black-ice-ergonomic-picks",
+      "ten": "Bộ Móng Gảy Dáng Giọt Nước D’Addario Black Ice",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Dunlop",
+      "gia": 195000,
+      "gia_cu": 240000,
+      "giam_gia": "19%",
+      "nhan": "Gọn Nhẹ Bấm Tốc Độ",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 78,
+      "hinh_anh": "/images/products/daddario-black-ice-ergonomic-picks.jpg",
+      "mo_ta": "Dáng Jazz giọt nước nhỏ gọn ôm trọn vào đốt ngón tay thứ nhất, hỗ trợ kỹ thuật quạt ngón picking chuẩn xác biên độ nhỏ.",
+      "thong_so_ky_thuat": {
+        "Vật liệu": "Duralin bền gấp 3 lần nylon",
+        "Quy cách": "Gói 10 cái"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 95,
+      "loi_ich_co_xuong_khop": "Dáng Jazz giọt nước nhỏ gọn ôm trọn vào đốt ngón tay thứ nhất, hỗ trợ kỹ thuật quạt ngón picking chuẩn xác biên độ nhỏ.",
+      "trieu_chung_phu_hop": [
+        "ngon_tay_ngan"
+      ],
+      "kich_co_tay_de_xuat": "S, M",
+      "thong_so_cong_thai_hoc": {
+        "Biên độ vung tay": "Micro-movement picking"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 93,
+      "slug": "pirastro-korfkerrest-violin-shoulder-rest",
+      "ten": "Bệ Tỳ Vai Đàn Violin Gỗ Phong Uốn Pirastro KorfkerRest",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Pirastro",
+      "gia": 7900000,
+      "gia_cu": 8600000,
+      "giam_gia": "8%",
+      "nhan": "Đỉnh Cao Violin Rest",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 34,
+      "hinh_anh": "/images/products/pirastro-korfkerrest-violin-shoulder-rest.jpg",
+      "mo_ta": "Gỗ phong uốn dẻo có thể uốn nắn chính xác theo độ dốc vai và xương quai xanh của từng người, giải phóng âm thanh và chống lệch cơ cổ.",
+      "thong_so_ky_thuat": {
+        "Chất liệu": "Gỗ phong uốn nhiệt tự nhiên siêu nhẹ (chỉ 32g)",
+        "Xuất xứ": "Đức"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Gỗ phong uốn dẻo có thể uốn nắn chính xác theo độ dốc vai và xương quai xanh của từng người, giải phóng âm thanh và chống lệch cơ cổ.",
+      "trieu_chung_phu_hop": [
+        "dau_vai",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Uốn theo cơ thể": "Bendable tone wood to fit collarbone",
+        "Trọng lượng": "Chỉ 32 gram"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 94,
+      "slug": "kun-voce-carbon-fiber-violin-rest",
+      "ten": "Gối Tỳ Vai Violin Sợi Carbon Siêu Nhẹ Kun Voce",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Pirastro",
+      "gia": 2850000,
+      "gia_cu": 3200000,
+      "giam_gia": "11%",
+      "nhan": "Sợi Carbon Hàng Không",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 52,
+      "hinh_anh": "/images/products/kun-voce-carbon-fiber-violin-rest.jpg",
+      "mo_ta": "Sợi carbon triệt tiêu rung chấn nặng nề, cơ chế chỉnh bề rộng vô cấp không kẹp xiết gây biến dạng thùng đàn.",
+      "thong_so_ky_thuat": {
+        "Chất liệu": "Aerospace Carbon Fiber",
+        "Kích cỡ": "4/4 Violin"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Sợi carbon triệt tiêu rung chấn nặng nề, cơ chế chỉnh bề rộng vô cấp không kẹp xiết gây biến dạng thùng đàn.",
+      "trieu_chung_phu_hop": [
+        "dau_vai"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Trọng lượng nhẹ": "Chống mỏi vai khi tập luyện dàn nhạc"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 95,
+      "slug": "wittner-augsburg-ergonomic-chinrest",
+      "ten": "Gối Tỳ Cằm Violin Tùy Biến Độ Cao Wittner Augsburg",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Pirastro",
+      "gia": 1450000,
+      "gia_cu": 1650000,
+      "giam_gia": "12%",
+      "nhan": "Chỉnh Độ Cao Tỳ Cằm",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 46,
+      "hinh_anh": "/images/products/wittner-augsburg-ergonomic-chinrest.jpg",
+      "mo_ta": "Cho phép điều chỉnh độ cao gối tỳ cằm thêm 2mm, 4mm, 6mm để lấp đầy khoảng trống giữa cằm và vai, không cần gồng kẹp cằm.",
+      "thong_so_ky_thuat": {
+        "Vật liệu": "Composite y tế chống dị ứng da",
+        "Xuất xứ": "Đức"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Cho phép điều chỉnh độ cao gối tỳ cằm thêm 2mm, 4mm, 6mm để lấp đầy khoảng trống giữa cằm và vai, không cần gồng kẹp cằm.",
+      "trieu_chung_phu_hop": [
+        "dau_vai"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Chỉnh cao độ cằm": "Height-adjustable chinrest"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 96,
+      "slug": "soundbrenner-core-2-wearable-metronome",
+      "ten": "Đồng Hồ Máy Đếm Nhịp Rung Xúc Giác Soundbrenner Core 2",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Soundbrenner",
+      "gia": 5900000,
+      "gia_cu": 6500000,
+      "giam_gia": "9%",
+      "nhan": "Rung Cảm Ứng Không Ồn",
+      "danh_gia": 5.0,
+      "luot_danh_gia": 73,
+      "hinh_anh": "/images/products/soundbrenner-core-2-wearable-metronome.jpg",
+      "mo_ta": "Đeo trực tiếp vào cổ tay/cẳng tay, truyền xung nhịp rung 7G mạnh mẽ thay cho tiếng gõ cộp cộp gây xao nhãng và mỏi màng nhĩ.",
+      "thong_so_ky_thuat": {
+        "Tích hợp": "Metronome rung + Máy đo mức độ ồn dB bảo vệ tai + Tuner"
+      },
+      "phan_khuc_gia": "mid",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Đeo trực tiếp vào cổ tay/cẳng tay, truyền xung nhịp rung 7G mạnh mẽ thay cho tiếng gõ cộp cộp gây xao nhãng và mỏi màng nhĩ.",
+      "trieu_chung_phu_hop": [
+        "thinh_luc",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Cảm nhận xúc giác": "Haptic Feedback 7G rung da thịt"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 97,
+      "slug": "soundbrenner-pulse-wearable-metronome",
+      "ten": "Máy Đếm Nhịp Xung Lực Đeo Tay Soundbrenner Pulse",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Soundbrenner",
+      "gia": 2950000,
+      "gia_cu": 3400000,
+      "giam_gia": "13%",
+      "nhan": "Cảm Nhận Nhịp Điệu",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 89,
+      "hinh_anh": "/images/products/soundbrenner-pulse-wearable-metronome.jpg",
+      "mo_ta": "Rèn luyện cảm giác nhịp điệu tự nhiên từ bên trong cơ thể thay vì căng thẳng căng tai nghe tiếng bíp nhịp.",
+      "thong_so_ky_thuat": {
+        "Đồng bộ": "Đồng bộ tối đa 5 thiết bị cho cả ban nhạc qua app"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Rèn luyện cảm giác nhịp điệu tự nhiên từ bên trong cơ thể thay vì căng thẳng căng tai nghe tiếng bíp nhịp.",
+      "trieu_chung_phu_hop": [
+        "thinh_luc"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Tập trung thị giác & ngón tay": "Không phụ thuộc thính giác"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 98,
+      "slug": "shure-se215-sound-isolating-earphones",
+      "ten": "Tai Nghe Kiểm Âm In-Ear Shure SE215 Cách Âm Bảo Vệ Tai",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Shure",
+      "gia": 2650000,
+      "gia_cu": 2950000,
+      "giam_gia": "10%",
+      "nhan": "Cách Âm 37dB Bảo Vệ Tai",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 210,
+      "hinh_anh": "/images/products/shure-se215-sound-isolating-earphones.jpg",
+      "mo_ta": "Cách âm cơ học lên tới 37dB, giúp nhạc công nghe rõ âm thanh ở mức âm lượng thấp an toàn, ngăn ngừa điếc nghề nghiệp và ù tai vĩnh viễn.",
+      "thong_so_ky_thuat": {
+        "Cách âm": "Lên tới 37 dB",
+        "Driver": "Single Dynamic MicroDriver",
+        "Dây cáp": "Tháo rời MMCX"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 99,
+      "loi_ich_co_xuong_khop": "Cách âm cơ học lên tới 37dB, giúp nhạc công nghe rõ âm thanh ở mức âm lượng thấp an toàn, ngăn ngừa điếc nghề nghiệp và ù tai vĩnh viễn.",
+      "trieu_chung_phu_hop": [
+        "thinh_luc",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Đệm tai công thái học": "Sound Isolating Sleeves ôm khít ống tai"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 99,
+      "slug": "sennheiser-ie-100-pro-clear",
+      "ten": "Tai Nghe Kiểm Âm Sân Khấu Sennheiser IE 100 Pro",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Shure",
+      "gia": 2800000,
+      "gia_cu": 3100000,
+      "giam_gia": "10%",
+      "nhan": "Màng Loa 10mm Mượt Mà",
+      "danh_gia": 4.8,
+      "luot_danh_gia": 88,
+      "hinh_anh": "/images/products/sennheiser-ie-100-pro-clear.jpg",
+      "mo_ta": "Thiết kế housing dẹt phẳng nằm gọn trong vành tai, đeo êm ái hàng giờ không gây cấn sụn tai hay đau đầu.",
+      "thong_so_ky_thuat": {
+        "Màng loa": "10mm Dynamic Broadband transducer",
+        "Độ méo": "< 0.1%"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 97,
+      "loi_ich_co_xuong_khop": "Thiết kế housing dẹt phẳng nằm gọn trong vành tai, đeo êm ái hàng giờ không gây cấn sụn tai hay đau đầu.",
+      "trieu_chung_phu_hop": [
+        "thinh_luc"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Dáng housing phẳng": "Ergonomic compact ear-canal fit"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 100,
+      "slug": "sweetwater-anti-fatigue-standing-mat",
+      "ten": "Thảm Đứng Biểu Diễn Chống Mỏi Chân Sweetwater Anti-Fatigue",
+      "danh_muc": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "slug_danh_muc": "phu-kien-suc-khoe-nhac-cong",
+      "thuong_hieu": "Ahead",
+      "gia": 1650000,
+      "gia_cu": 1950000,
+      "giam_gia": "15%",
+      "nhan": "Chống Mỏi Đứng Show",
+      "danh_gia": 4.9,
+      "luot_danh_gia": 64,
+      "hinh_anh": "/images/products/sweetwater-anti-fatigue-standing-mat.jpg",
+      "mo_ta": "Đệm gel polyurethane mật độ cao kích thích chuyển động vi mô của cơ bàn chân, giảm 35% áp lực đè nén lên mắt cá chân, khớp gối và cột sống khi đứng biểu diễn trên 2 giờ.",
+      "thong_so_ky_thuat": {
+        "Độ dày": "20mm bọt Gel đàn hồi cao",
+        "Kích thước": "90cm x 60cm chống trơn trượt"
+      },
+      "phan_khuc_gia": "entry",
+      "diem_emi": 98,
+      "loi_ich_co_xuong_khop": "Đệm gel polyurethane mật độ cao kích thích chuyển động vi mô của cơ bàn chân, giảm 35% áp lực đè nén lên mắt cá chân, khớp gối và cột sống khi đứng biểu diễn trên 2 giờ.",
+      "trieu_chung_phu_hop": [
+        "dau_lung",
+        "tap_lau"
+      ],
+      "kich_co_tay_de_xuat": "All",
+      "thong_so_cong_thai_hoc": {
+        "Kích thích vi tuần hoàn": "Micro-movement joint relief technology"
+      },
+      "con_hang": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    }
+  ],
+  "categories": [
+    {
+      "id": "all",
+      "ten": "Tất Cả Nhạc Cụ",
+      "bieu_tuong": "fa-list",
+      "slug": "",
+      "mo_ta": "Danh mục Tất Cả Nhạc Cụ",
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-22 13:59:45"
+    },
+    {
+      "id": "guitar",
+      "ten": "Đàn Guitar",
+      "bieu_tuong": "fa-guitar",
+      "slug": "guitar",
+      "mo_ta": "Danh mục Đàn Guitar",
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-22 13:59:45"
+    },
+    {
+      "id": "piano",
+      "ten": "Đàn Piano",
+      "bieu_tuong": "fa-keyboard",
+      "slug": "piano",
+      "mo_ta": "Danh mục Đàn Piano",
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-22 13:59:45"
+    },
+    {
+      "id": "ken-flute",
+      "ten": "Kèn & Flute",
+      "bieu_tuong": "fa-wind",
+      "slug": "ken-flute",
+      "mo_ta": "Danh mục Kèn & Flute",
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-22 13:59:45"
+    },
+    {
+      "id": "trong",
+      "ten": "Bộ Trống",
+      "bieu_tuong": "fa-drum",
+      "slug": "trong",
+      "mo_ta": "Danh mục Bộ Trống",
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-22 13:59:45"
+    },
+    {
+      "id": "violin",
+      "ten": "Violin & Cello",
+      "bieu_tuong": "fa-lines-leaning",
+      "slug": "violin",
+      "mo_ta": "Danh mục Violin & Cello",
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-22 13:59:45"
+    },
+    {
+      "id": "1",
+      "ten": "Guitar Điện & Headless",
+      "bieu_tuong": "fa-guitar",
+      "slug": "guitar-dien-headless",
+      "mo_ta": "Các dòng guitar không đầu (Headless), phím quạt đa tỉ lệ (Multiscale) và cần đàn EndurNeck tối ưu hóa khớp cổ tay.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": "2",
+      "ten": "Bass Đa Tỉ Lệ & Headless",
+      "bieu_tuong": "fa-wave-square",
+      "slug": "guitar-bass-multiscale",
+      "mo_ta": "Đàn Bass công thái học Fanned-fret và Headless giảm 40% tải trọng vai và cân bằng trọng tâm tuyệt đối.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": "3",
+      "ten": "Guitar Acoustic Vát Tay (Bevel)",
+      "bieu_tuong": "fa-music",
+      "slug": "guitar-acoustic-bevel",
+      "mo_ta": "Guitar thùng với đường vát góc tỳ tay (Armrest Bevel) và soundport phụ, chống chèn ép mạch máu cẳng tay.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": "4",
+      "ten": "Trống & Ghế Đỡ Cột Sống",
+      "bieu_tuong": "fa-drum",
+      "slug": "trong-bo-go-giam-chan",
+      "mo_ta": "Ghế trống rãnh thoát xương cùng Spinal-G và bộ trống mặt lưới đa lớp triệt tiêu phản lực dội vào cổ tay.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": "5",
+      "ten": "Piano Phím Trợ Lực & Kèn Đai Đeo",
+      "bieu_tuong": "fa-keyboard",
+      "slug": "piano-phim-khi-tro-luc",
+      "mo_ta": "Piano cơ cấu búa giả lập đòn bẩy tự nhiên và kèn saxophone trang bị khung đai trợ lực giảm tải đốt sống cổ.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": "6",
+      "ten": "Phụ Kiện Sức Khỏe Nhạc Công",
+      "bieu_tuong": "fa-heart-pulse",
+      "slug": "phu-kien-suc-khoe-nhac-cong",
+      "mo_ta": "Dây đeo đệm khí AirCell, gối đỡ ErgoPlay thay thế ghế kê chân vẹo cột sống, kẹp Capo lực thích ứng ART.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    }
+  ],
+  "brands": [
+    {
+      "id": 1,
+      "ten": "Strandberg",
+      "slug": "strandberg",
+      "logo": null,
+      "mo_ta": "Thương hiệu tiên phong guitar công thái học Thuỵ Điển với bằng sáng chế EndurNeck™.",
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-23 00:27:43"
+    },
+    {
+      "id": 2,
+      "ten": "Dingwall",
+      "slug": "dingwall",
+      "logo": null,
+      "mo_ta": "Hãng sản xuất bass đa tỉ lệ fanned-fret hàng đầu Canada cho độ căng dây tối ưu sinh học.",
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-23 00:27:43"
+    },
+    {
+      "id": 3,
+      "ten": "Ibanez",
+      "slug": "ibanez",
+      "logo": null,
+      "mo_ta": "Tập đoàn nhạc cụ Nhật Bản với dòng Quest Series headless và EHB bass công thái học giá dễ tiếp cận.",
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-23 00:27:43"
+    },
+    {
+      "id": 4,
+      "ten": "Kiesel",
+      "slug": "kiesel",
+      "logo": null,
+      "mo_ta": "Custom shop Hoa Kỳ nổi tiếng với thân đàn vát cong sâu và dòng Zeus/Osiris siêu nhẹ.",
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-23 00:27:43"
+    },
+    {
+      "id": 5,
+      "ten": "Ahead",
+      "slug": "ahead",
+      "logo": null,
+      "mo_ta": "Thương hiệu công thái học với ghế rãnh cột sống Spinal-G và dùi trống triệt tiêu rung chấn.",
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-23 00:27:43"
+    },
+    {
+      "id": 6,
+      "ten": "Roland",
+      "slug": "roland",
+      "logo": null,
+      "mo_ta": "Thương hiệu Nhật Bản dẫn đầu với mặt trống lưới mesh-head và phím đàn PHA hybrid.",
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-23 00:27:43"
+    },
+    {
+      "id": 7,
+      "ten": "Yamaha",
+      "slug": "yamaha",
+      "logo": null,
+      "mo_ta": "Nhà sản xuất nhạc cụ toàn diện với dòng Silent instruments siêu nhẹ và phím GrandTouch.",
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-23 00:27:43"
+    },
+    {
+      "id": 8,
+      "ten": "Cort",
+      "slug": "cort",
+      "logo": null,
+      "mo_ta": "Hãng sản xuất guitar hàng đầu với dòng Gold Passion vát tỳ tay công thái học giá tầm trung.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 9,
+      "ten": "Taylor",
+      "slug": "taylor",
+      "logo": null,
+      "mo_ta": "Hãng guitar acoustic cao cấp với thiết kế Armrest Bevel tích hợp trên các dòng Builder’s Edition.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 10,
+      "ten": "ErgoPlay",
+      "slug": "ergoplay",
+      "logo": null,
+      "mo_ta": "Giải pháp gối đỡ chân guitar cổ điển của Đức bảo vệ cột sống thắt lưng chống cong vẹo.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 11,
+      "ten": "Neotech",
+      "slug": "neotech",
+      "logo": null,
+      "mo_ta": "Công nghệ đai đeo giảm áp lực vai sử dụng chất liệu Neoprene đàn hồi kiểm soát trọng lực.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 12,
+      "ten": "G7th",
+      "slug": "g7th",
+      "logo": null,
+      "mo_ta": "Kẹp Capo Anh Quốc với công nghệ ART tự thích ứng bán kính cần đàn, không cần vặn ép dây quá lực.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 13,
+      "ten": "Dunlop",
+      "slug": "dunlop",
+      "logo": null,
+      "mo_ta": "Hãng phụ kiện huyền thoại với dòng móng gảy Flow Contour uốn theo hình thái học ngón tay.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 14,
+      "ten": "Soundbrenner",
+      "slug": "soundbrenner",
+      "logo": null,
+      "mo_ta": "Công nghệ thiết bị đeo thông minh với máy đếm nhịp rung cảm ứng xúc giác.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 15,
+      "ten": "Tama",
+      "slug": "tama",
+      "logo": null,
+      "mo_ta": "Dòng ghế trống 1st Chair với hệ thống đệm khí nén thủy lực nâng đỡ cơ hoành khi biểu diễn.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 16,
+      "ten": "Shure",
+      "slug": "shure",
+      "logo": null,
+      "mo_ta": "Hệ thống tai nghe kiểm âm in-ear cách âm lên đến 37dB bảo vệ tế bào lông thính giác.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 17,
+      "ten": "Jazzlab",
+      "slug": "jazzlab",
+      "logo": null,
+      "mo_ta": "Thiết bị đai trợ lực saXholder chuyển toàn bộ tải trọng kèn saxophone từ cổ sang hai vai.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 18,
+      "ten": "Pirastro",
+      "slug": "pirastro",
+      "logo": null,
+      "mo_ta": "Bệ tỳ vai violin KorfkerRest gỗ phong siêu nhẹ uốn theo đường cong xương quai xanh.",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    }
+  ],
+  "banners": [
+    {
+      "id": 1,
+      "url": "/images/banner/banner-fender-rock.jpg",
+      "link": "/san-pham/dan-guitar-dien-fender-player-stratocaster",
+      "vi_tri": "home_top",
+      "thu_tu_hien_thi": 1,
+      "trang_thai": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 2,
+      "url": "/images/banner/banner-yamaha-piano.jpg",
+      "link": "/danh-muc/dan-piano",
+      "vi_tri": "home_top",
+      "thu_tu_hien_thi": 2,
+      "trang_thai": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 3,
+      "url": "/images/banner/banner-roland-synth.jpg",
+      "link": "/san-pham/dan-piano-dien-roland-fp-30x",
+      "vi_tri": "home_middle",
+      "thu_tu_hien_thi": 1,
+      "trang_thai": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 4,
+      "url": "/images/banner/banner-drum-festival.jpg",
+      "link": "/danh-muc/bo-trong-bo-go",
+      "vi_tri": "home_middle",
+      "thu_tu_hien_thi": 2,
+      "trang_thai": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 5,
+      "url": "/images/banner/banner-back-to-music-school.jpg",
+      "link": "/khuyen-mai",
+      "vi_tri": "home_bottom",
+      "thu_tu_hien_thi": 1,
+      "trang_thai": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 6,
+      "url": "/images/banner/banner-brand-taylor.jpg",
+      "link": "/thuong-hieu/taylor-guitars",
+      "vi_tri": "home_bottom",
+      "thu_tu_hien_thi": 2,
+      "trang_thai": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "ma_don_hang": "MS20260801-0001",
+      "id_user": 2,
+      "trang_thai": "inspecting",
+      "thoi_diem_dat_hang": "2026-08-01 09:15:00",
+      "phuong_thuc_thanh_toan": "cod",
+      "trang_thai_thanh_toan": "deposit_paid",
+      "thoi_diem_thanh_toan": "2026-09-23 08:52:24",
+      "so_tien_thanh_toan": 3500000,
+      "ma_giao_dich": "FT20260923085224RQZF",
+      "ten_nguoi_nhan": "Lê Hoàng Anh",
+      "dien_thoai_nguoi_nhan": "0901000002",
+      "dia_chi_nguoi_nhan": "Thủ Đức, TP.HCM",
+      "phi_giao_hang": 50000,
+      "id_phieu_giam_gia": 1,
+      "ma_giam_gia": "NEWMUSIC200",
+      "tong_tien_cuoi_cung": 3500000,
+      "ma_kiem_dinh": "QC55-1",
+      "ghi_chu": null,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-23 08:52:24",
+      "tien_dat_coc": 500000,
+      "tien_con_lai": 3000000,
+      "ly_do_huy": null,
+      "thoi_diem_huy": null,
+      "tai_khoan_hoan_tien": null
+    },
+    {
+      "id": 2,
+      "ma_don_hang": "MS20260802-0002",
+      "id_user": 3,
+      "trang_thai": "delivered",
+      "thoi_diem_dat_hang": "2026-08-02 10:30:00",
+      "phuong_thuc_thanh_toan": "vnpay",
+      "trang_thai_thanh_toan": "paid",
+      "thoi_diem_thanh_toan": "2026-08-02 10:32:00",
+      "so_tien_thanh_toan": 17600000,
+      "ma_giao_dich": "VNP202608020088",
+      "ten_nguoi_nhan": "Phạm Hương Tràm",
+      "dien_thoai_nguoi_nhan": "0901000003",
+      "dia_chi_nguoi_nhan": "Bình Thạnh, TP.HCM",
+      "phi_giao_hang": 100000,
+      "id_phieu_giam_gia": 3,
+      "ma_giam_gia": "PIANOVIP",
+      "tong_tien_cuoi_cung": 17600000,
+      "ma_kiem_dinh": "QC55-2",
+      "ghi_chu": null,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46",
+      "tien_dat_coc": 0,
+      "tien_con_lai": 0,
+      "ly_do_huy": null,
+      "thoi_diem_huy": null,
+      "tai_khoan_hoan_tien": null
+    },
+    {
+      "id": 3,
+      "ma_don_hang": "MS20260805-0003",
+      "id_user": 4,
+      "trang_thai": "shipping",
+      "thoi_diem_dat_hang": "2026-08-05 16:00:00",
+      "phuong_thuc_thanh_toan": "bank_transfer",
+      "trang_thai_thanh_toan": "paid",
+      "thoi_diem_thanh_toan": "2026-08-05 16:15:00",
+      "so_tien_thanh_toan": 15000000,
+      "ma_giao_dich": "VCB202608050999",
+      "ten_nguoi_nhan": "Đặng Minh Đức",
+      "dien_thoai_nguoi_nhan": "0901000004",
+      "dia_chi_nguoi_nhan": "Quận 7, TP.HCM",
+      "phi_giao_hang": 200000,
+      "id_phieu_giam_gia": 5,
+      "ma_giam_gia": "DRUMMER15",
+      "tong_tien_cuoi_cung": 15000000,
+      "ma_kiem_dinh": "QC55-3",
+      "ghi_chu": null,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46",
+      "tien_dat_coc": 0,
+      "tien_con_lai": 0,
+      "ly_do_huy": null,
+      "thoi_diem_huy": null,
+      "tai_khoan_hoan_tien": null
+    },
+    {
+      "id": 4,
+      "ma_don_hang": "MS20260810-0004",
+      "id_user": 5,
+      "trang_thai": "confirmed",
+      "thoi_diem_dat_hang": "2026-08-10 08:50:00",
+      "phuong_thuc_thanh_toan": "cod",
+      "trang_thai_thanh_toan": "unpaid",
+      "thoi_diem_thanh_toan": null,
+      "so_tien_thanh_toan": 0,
+      "ma_giao_dich": null,
+      "ten_nguoi_nhan": "Vũ Thúy Nga",
+      "dien_thoai_nguoi_nhan": "0901000005",
+      "dia_chi_nguoi_nhan": "Gò Vấp, TP.HCM",
+      "phi_giao_hang": 80000,
+      "id_phieu_giam_gia": null,
+      "ma_giam_gia": null,
+      "tong_tien_cuoi_cung": 19880000,
+      "ma_kiem_dinh": "QC55-4",
+      "ghi_chu": null,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46",
+      "tien_dat_coc": 0,
+      "tien_con_lai": 0,
+      "ly_do_huy": null,
+      "thoi_diem_huy": null,
+      "tai_khoan_hoan_tien": null
+    },
+    {
+      "id": 5,
+      "ma_don_hang": "MS20260812-0005",
+      "id_user": 6,
+      "trang_thai": "delivered",
+      "thoi_diem_dat_hang": "2026-08-12 13:25:00",
+      "phuong_thuc_thanh_toan": "vnpay",
+      "trang_thai_thanh_toan": "paid",
+      "thoi_diem_thanh_toan": "2026-08-12 13:27:00",
+      "so_tien_thanh_toan": 31100000,
+      "ma_giao_dich": "VNP202608120155",
+      "ten_nguoi_nhan": "Nguyễn Quốc Cường",
+      "dien_thoai_nguoi_nhan": "0901000006",
+      "dia_chi_nguoi_nhan": "Quận 3, TP.HCM",
+      "phi_giao_hang": 100000,
+      "id_phieu_giam_gia": 6,
+      "ma_giam_gia": "BANDPRO500",
+      "tong_tien_cuoi_cung": 31100000,
+      "ma_kiem_dinh": "QC55-5",
+      "ghi_chu": null,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46",
+      "tien_dat_coc": 0,
+      "tien_con_lai": 0,
+      "ly_do_huy": null,
+      "thoi_diem_huy": null,
+      "tai_khoan_hoan_tien": null
+    },
+    {
+      "id": 6,
+      "ma_don_hang": "MS20260817-0006",
+      "id_user": 2,
+      "trang_thai": "pending",
+      "thoi_diem_dat_hang": "2026-08-17 10:40:00",
+      "phuong_thuc_thanh_toan": "cod",
+      "trang_thai_thanh_toan": "unpaid",
+      "thoi_diem_thanh_toan": null,
+      "so_tien_thanh_toan": 0,
+      "ma_giao_dich": null,
+      "ten_nguoi_nhan": "Lê Hoàng Anh",
+      "dien_thoai_nguoi_nhan": "0901000002",
+      "dia_chi_nguoi_nhan": "Thủ Đức, TP.HCM",
+      "phi_giao_hang": 50000,
+      "id_phieu_giam_gia": 2,
+      "ma_giam_gia": "GUITAR10",
+      "tong_tien_cuoi_cung": 3335000,
+      "ma_kiem_dinh": "QC55-6",
+      "ghi_chu": null,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46",
+      "tien_dat_coc": 0,
+      "tien_con_lai": 0,
+      "ly_do_huy": null,
+      "thoi_diem_huy": null,
+      "tai_khoan_hoan_tien": null
+    },
+    {
+      "id": 7,
+      "ma_don_hang": "MS20260923-GLFP",
+      "id_user": 7,
+      "trang_thai": "cancelled",
+      "thoi_diem_dat_hang": "2026-09-23 08:49:38",
+      "phuong_thuc_thanh_toan": "qr_banking",
+      "trang_thai_thanh_toan": "paid",
+      "thoi_diem_thanh_toan": "2026-09-23 08:51:12",
+      "so_tien_thanh_toan": 54500000,
+      "ma_giao_dich": "FT20260923085112VF8Q",
+      "ten_nguoi_nhan": "Nguyễn Tấn Nhã",
+      "dien_thoai_nguoi_nhan": "0838002820",
+      "dia_chi_nguoi_nhan": "327/28/2 Nguyễn Đình Chiểu",
+      "phi_giao_hang": 0,
+      "id_phieu_giam_gia": null,
+      "ma_giam_gia": null,
+      "tong_tien_cuoi_cung": 54500000,
+      "ma_kiem_dinh": "QC55-MS20260923-GLFP",
+      "ghi_chu": null,
+      "created_at": "2026-09-23 08:49:38",
+      "updated_at": "2026-09-23 09:16:09",
+      "tien_dat_coc": 0,
+      "tien_con_lai": 0,
+      "ly_do_huy": null,
+      "thoi_diem_huy": null,
+      "tai_khoan_hoan_tien": null
+    },
+    {
+      "id": 8,
+      "ma_don_hang": "MS20260923-TPTX",
+      "id_user": null,
+      "trang_thai": "cancelled",
+      "thoi_diem_dat_hang": "2026-09-23 09:01:45",
+      "phuong_thuc_thanh_toan": "qr_banking",
+      "trang_thai_thanh_toan": "paid",
+      "thoi_diem_thanh_toan": "2026-09-23 09:01:48",
+      "so_tien_thanh_toan": 54500000,
+      "ma_giao_dich": "FT20260923090148FWLJ",
+      "ten_nguoi_nhan": "Nguyễn Tấn Nhã",
+      "dien_thoai_nguoi_nhan": "0838002820",
+      "dia_chi_nguoi_nhan": "327/28/2 Nguyễn Đình Chiểu",
+      "phi_giao_hang": 0,
+      "id_phieu_giam_gia": null,
+      "ma_giam_gia": null,
+      "tong_tien_cuoi_cung": 54500000,
+      "ma_kiem_dinh": "QC55-MS20260923-TPTX",
+      "ghi_chu": null,
+      "created_at": "2026-09-23 09:01:45",
+      "updated_at": "2026-09-23 09:03:51",
+      "tien_dat_coc": 0,
+      "tien_con_lai": 0,
+      "ly_do_huy": null,
+      "thoi_diem_huy": null,
+      "tai_khoan_hoan_tien": null
+    },
+    {
+      "id": 9,
+      "ma_don_hang": "MS20260923-DO0B",
+      "id_user": null,
+      "trang_thai": "cancelled",
+      "thoi_diem_dat_hang": "2026-09-23 09:05:47",
+      "phuong_thuc_thanh_toan": "qr_banking",
+      "trang_thai_thanh_toan": "unpaid",
+      "thoi_diem_thanh_toan": null,
+      "so_tien_thanh_toan": 17200000,
+      "ma_giao_dich": null,
+      "ten_nguoi_nhan": "Hùng",
+      "dien_thoai_nguoi_nhan": "0123123123",
+      "dia_chi_nguoi_nhan": "327/28/2 Nguyễn Đình Chiểu",
+      "phi_giao_hang": 0,
+      "id_phieu_giam_gia": null,
+      "ma_giam_gia": null,
+      "tong_tien_cuoi_cung": 17200000,
+      "ma_kiem_dinh": "QC55-MS20260923-DO0B",
+      "ghi_chu": null,
+      "created_at": "2026-09-23 09:05:47",
+      "updated_at": "2026-09-23 09:16:20",
+      "tien_dat_coc": 0,
+      "tien_con_lai": 0,
+      "ly_do_huy": null,
+      "thoi_diem_huy": null,
+      "tai_khoan_hoan_tien": null
+    },
+    {
+      "id": 11,
+      "ma_don_hang": "MS20260923-VKVY",
+      "id_user": null,
+      "trang_thai": "cancelled",
+      "thoi_diem_dat_hang": "2026-09-23 09:07:30",
+      "phuong_thuc_thanh_toan": "qr_banking",
+      "trang_thai_thanh_toan": "unpaid",
+      "thoi_diem_thanh_toan": null,
+      "so_tien_thanh_toan": 54500000,
+      "ma_giao_dich": null,
+      "ten_nguoi_nhan": "Hùng",
+      "dien_thoai_nguoi_nhan": "0123123123",
+      "dia_chi_nguoi_nhan": "327/28/2 Nguyễn Đình Chiểu",
+      "phi_giao_hang": 0,
+      "id_phieu_giam_gia": null,
+      "ma_giam_gia": null,
+      "tong_tien_cuoi_cung": 54500000,
+      "ma_kiem_dinh": "QC55-MS20260923-VKVY",
+      "ghi_chu": null,
+      "created_at": "2026-09-23 09:07:30",
+      "updated_at": "2026-09-23 09:10:29",
+      "tien_dat_coc": 0,
+      "tien_con_lai": 0,
+      "ly_do_huy": null,
+      "thoi_diem_huy": null,
+      "tai_khoan_hoan_tien": null
+    },
+    {
+      "id": 12,
+      "ma_don_hang": "TEST-1790154463",
+      "id_user": null,
+      "trang_thai": "cancelled",
+      "thoi_diem_dat_hang": "2026-09-23 09:07:43",
+      "phuong_thuc_thanh_toan": "qr_banking",
+      "trang_thai_thanh_toan": "refund_pending",
+      "thoi_diem_thanh_toan": null,
+      "so_tien_thanh_toan": 12500000,
+      "ma_giao_dich": null,
+      "ten_nguoi_nhan": "Nguyen Van Test",
+      "dien_thoai_nguoi_nhan": "0988776655",
+      "dia_chi_nguoi_nhan": "123 Test Street, HCM",
+      "phi_giao_hang": 0,
+      "id_phieu_giam_gia": null,
+      "ma_giam_gia": null,
+      "tong_tien_cuoi_cung": 12500000,
+      "ma_kiem_dinh": null,
+      "ghi_chu": null,
+      "created_at": "2026-09-23 09:07:43",
+      "updated_at": "2026-09-23 09:07:43",
+      "tien_dat_coc": 0,
+      "tien_con_lai": 0,
+      "ly_do_huy": "Đổi ý, muốn mua model đàn hoặc dáng cần khác - Chi tiết: Khách muốn đổi sang dòng đàn phím quạt Strandberg 7 dây",
+      "thoi_diem_huy": "2026-09-23 09:07:43",
+      "tai_khoan_hoan_tien": "MB Bank - 0988776655 - NGUYEN VAN TEST"
+    },
+    {
+      "id": 15,
+      "ma_don_hang": "MS20260923-OIQB",
+      "id_user": null,
+      "trang_thai": "cancelled",
+      "thoi_diem_dat_hang": "2026-09-23 09:09:04",
+      "phuong_thuc_thanh_toan": "qr_banking",
+      "trang_thai_thanh_toan": "cancelled",
+      "thoi_diem_thanh_toan": null,
+      "so_tien_thanh_toan": 54500000,
+      "ma_giao_dich": null,
+      "ten_nguoi_nhan": "Hùng",
+      "dien_thoai_nguoi_nhan": "0123123123",
+      "dia_chi_nguoi_nhan": "327/28/2 Nguyễn Đình Chiểu",
+      "phi_giao_hang": 0,
+      "id_phieu_giam_gia": null,
+      "ma_giam_gia": null,
+      "tong_tien_cuoi_cung": 54500000,
+      "ma_kiem_dinh": "QC55-MS20260923-OIQB",
+      "ghi_chu": null,
+      "created_at": "2026-09-23 09:09:04",
+      "updated_at": "2026-09-23 09:10:20",
+      "tien_dat_coc": 0,
+      "tien_con_lai": 0,
+      "ly_do_huy": null,
+      "thoi_diem_huy": null,
+      "tai_khoan_hoan_tien": null
+    },
+    {
+      "id": 16,
+      "ma_don_hang": "MS20260923-DGHU",
+      "id_user": 1,
+      "trang_thai": "pending",
+      "thoi_diem_dat_hang": "2026-09-23 09:50:25",
+      "phuong_thuc_thanh_toan": "qr_banking",
+      "trang_thai_thanh_toan": "pending",
+      "thoi_diem_thanh_toan": null,
+      "so_tien_thanh_toan": 130500000,
+      "ma_giao_dich": null,
+      "ten_nguoi_nhan": "Trần Quang Trực (Admin)",
+      "dien_thoai_nguoi_nhan": "0901000001",
+      "dia_chi_nguoi_nhan": "Quận 1, TP.HCM",
+      "phi_giao_hang": 0,
+      "id_phieu_giam_gia": null,
+      "ma_giam_gia": null,
+      "tong_tien_cuoi_cung": 130500000,
+      "ma_kiem_dinh": "QC55-MS20260923-DGHU",
+      "ghi_chu": null,
+      "created_at": "2026-09-23 09:50:25",
+      "updated_at": "2026-09-23 09:50:25",
+      "tien_dat_coc": 0,
+      "tien_con_lai": 0,
+      "ly_do_huy": null,
+      "thoi_diem_huy": null,
+      "tai_khoan_hoan_tien": null
+    }
+  ],
+  "order_items": [
+    {
+      "id": 1,
+      "id_don_hang": 1,
+      "id_san_pham": 1,
+      "gia": 3650000,
+      "so_luong": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 2,
+      "id_don_hang": 2,
+      "id_san_pham": 3,
+      "gia": 18500000,
+      "so_luong": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 3,
+      "id_don_hang": 3,
+      "id_san_pham": 6,
+      "gia": 16200000,
+      "so_luong": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 4,
+      "id_don_hang": 4,
+      "id_san_pham": 2,
+      "gia": 19800000,
+      "so_luong": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 5,
+      "id_don_hang": 5,
+      "id_san_pham": 5,
+      "gia": 31500000,
+      "so_luong": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 6,
+      "id_don_hang": 6,
+      "id_san_pham": 1,
+      "gia": 3650000,
+      "so_luong": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-22 13:59:46"
+    },
+    {
+      "id": 7,
+      "id_don_hang": 7,
+      "id_san_pham": 1,
+      "gia": 54500000,
+      "so_luong": 1,
+      "created_at": "2026-09-23 08:49:38",
+      "updated_at": "2026-09-23 08:49:38"
+    },
+    {
+      "id": 8,
+      "id_don_hang": 8,
+      "id_san_pham": 1,
+      "gia": 54500000,
+      "so_luong": 1,
+      "created_at": "2026-09-23 09:01:45",
+      "updated_at": "2026-09-23 09:01:45"
+    },
+    {
+      "id": 9,
+      "id_don_hang": 9,
+      "id_san_pham": 16,
+      "gia": 17200000,
+      "so_luong": 1,
+      "created_at": "2026-09-23 09:05:47",
+      "updated_at": "2026-09-23 09:05:47"
+    },
+    {
+      "id": 10,
+      "id_don_hang": 11,
+      "id_san_pham": 1,
+      "gia": 54500000,
+      "so_luong": 1,
+      "created_at": "2026-09-23 09:07:30",
+      "updated_at": "2026-09-23 09:07:30"
+    },
+    {
+      "id": 11,
+      "id_don_hang": 15,
+      "id_san_pham": 1,
+      "gia": 54500000,
+      "so_luong": 1,
+      "created_at": "2026-09-23 09:09:04",
+      "updated_at": "2026-09-23 09:09:04"
+    },
+    {
+      "id": 12,
+      "id_don_hang": 16,
+      "id_san_pham": 1,
+      "gia": 54500000,
+      "so_luong": 2,
+      "created_at": "2026-09-23 09:50:25",
+      "updated_at": "2026-09-23 09:50:25"
+    },
+    {
+      "id": 13,
+      "id_don_hang": 16,
+      "id_san_pham": 7,
+      "gia": 21500000,
+      "so_luong": 1,
+      "created_at": "2026-09-23 09:50:25",
+      "updated_at": "2026-09-23 09:50:25"
+    }
+  ],
+  "inspections": [
+    {
+      "id": 1,
+      "ma_kiem_dinh": "QC55-1",
+      "id_don_hang": 1,
+      "id_san_pham": 101,
+      "ky_thuat_vien": "Nguyễn Tuấn Luthier",
+      "ngay_kiem_dinh": "2026-09-14 00:27:43",
+      "ket_qua_kiem_dinh": {
+        "ngoai_quan_son": "Đạt chuẩn 100% không xước",
+        "can_dan_relief": "0.28mm (Chuẩn lá thước)",
+        "action_phim_1": "0.4mm",
+        "action_phim_12": "1.5mm",
+        "dien_tu_pickup": "Alnico 5 chuẩn tần số, chiết áp êm ái",
+        "phim_dan_fret_ends": "Vát cạnh 45 độ bo tròn êm tay"
+      },
+      "action_phim_1": "0.4mm",
+      "action_phim_12": "1.5mm",
+      "relief": "0.28mm",
+      "trang_thai": "dat_chuan",
+      "ghi_chu": "Nhạc cụ đã qua phòng cân bằng ẩm 24h, sẵn sàng biểu diễn (Ready-to-Play).",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-23 00:27:43"
+    },
+    {
+      "id": 2,
+      "ma_kiem_dinh": "QC55-2",
+      "id_don_hang": 2,
+      "id_san_pham": 101,
+      "ky_thuat_vien": "Nguyễn Tuấn Luthier",
+      "ngay_kiem_dinh": "2026-09-15 00:27:43",
+      "ket_qua_kiem_dinh": {
+        "ngoai_quan_son": "Đạt chuẩn 100% không xước",
+        "can_dan_relief": "0.28mm (Chuẩn lá thước)",
+        "action_phim_1": "0.4mm",
+        "action_phim_12": "1.5mm",
+        "dien_tu_pickup": "Alnico 5 chuẩn tần số, chiết áp êm ái",
+        "phim_dan_fret_ends": "Vát cạnh 45 độ bo tròn êm tay"
+      },
+      "action_phim_1": "0.4mm",
+      "action_phim_12": "1.5mm",
+      "relief": "0.28mm",
+      "trang_thai": "dat_chuan",
+      "ghi_chu": "Nhạc cụ đã qua phòng cân bằng ẩm 24h, sẵn sàng biểu diễn (Ready-to-Play).",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-23 00:27:43"
+    },
+    {
+      "id": 3,
+      "ma_kiem_dinh": "QC55-3",
+      "id_don_hang": 3,
+      "id_san_pham": 101,
+      "ky_thuat_vien": "Nguyễn Tuấn Luthier",
+      "ngay_kiem_dinh": "2026-09-16 00:27:43",
+      "ket_qua_kiem_dinh": {
+        "ngoai_quan_son": "Đạt chuẩn 100% không xước",
+        "can_dan_relief": "0.28mm (Chuẩn lá thước)",
+        "action_phim_1": "0.4mm",
+        "action_phim_12": "1.5mm",
+        "dien_tu_pickup": "Alnico 5 chuẩn tần số, chiết áp êm ái",
+        "phim_dan_fret_ends": "Vát cạnh 45 độ bo tròn êm tay"
+      },
+      "action_phim_1": "0.4mm",
+      "action_phim_12": "1.5mm",
+      "relief": "0.28mm",
+      "trang_thai": "dat_chuan",
+      "ghi_chu": "Nhạc cụ đã qua phòng cân bằng ẩm 24h, sẵn sàng biểu diễn (Ready-to-Play).",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-23 00:27:43"
+    },
+    {
+      "id": 4,
+      "ma_kiem_dinh": "QC55-4",
+      "id_don_hang": 4,
+      "id_san_pham": 101,
+      "ky_thuat_vien": "Nguyễn Tuấn Luthier",
+      "ngay_kiem_dinh": "2026-09-17 00:27:43",
+      "ket_qua_kiem_dinh": {
+        "ngoai_quan_son": "Đạt chuẩn 100% không xước",
+        "can_dan_relief": "0.28mm (Chuẩn lá thước)",
+        "action_phim_1": "0.4mm",
+        "action_phim_12": "1.5mm",
+        "dien_tu_pickup": "Alnico 5 chuẩn tần số, chiết áp êm ái",
+        "phim_dan_fret_ends": "Vát cạnh 45 độ bo tròn êm tay"
+      },
+      "action_phim_1": "0.4mm",
+      "action_phim_12": "1.5mm",
+      "relief": "0.28mm",
+      "trang_thai": "dat_chuan",
+      "ghi_chu": "Nhạc cụ đã qua phòng cân bằng ẩm 24h, sẵn sàng biểu diễn (Ready-to-Play).",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-23 00:27:43"
+    },
+    {
+      "id": 5,
+      "ma_kiem_dinh": "QC55-5",
+      "id_don_hang": 5,
+      "id_san_pham": 101,
+      "ky_thuat_vien": "Nguyễn Tuấn Luthier",
+      "ngay_kiem_dinh": "2026-09-18 00:27:43",
+      "ket_qua_kiem_dinh": {
+        "ngoai_quan_son": "Đạt chuẩn 100% không xước",
+        "can_dan_relief": "0.28mm (Chuẩn lá thước)",
+        "action_phim_1": "0.4mm",
+        "action_phim_12": "1.5mm",
+        "dien_tu_pickup": "Alnico 5 chuẩn tần số, chiết áp êm ái",
+        "phim_dan_fret_ends": "Vát cạnh 45 độ bo tròn êm tay"
+      },
+      "action_phim_1": "0.4mm",
+      "action_phim_12": "1.5mm",
+      "relief": "0.28mm",
+      "trang_thai": "dat_chuan",
+      "ghi_chu": "Nhạc cụ đã qua phòng cân bằng ẩm 24h, sẵn sàng biểu diễn (Ready-to-Play).",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-23 00:27:43"
+    },
+    {
+      "id": 6,
+      "ma_kiem_dinh": "QC55-6",
+      "id_don_hang": 6,
+      "id_san_pham": 101,
+      "ky_thuat_vien": "Nguyễn Tuấn Luthier",
+      "ngay_kiem_dinh": "2026-09-19 00:27:43",
+      "ket_qua_kiem_dinh": {
+        "ngoai_quan_son": "Đạt chuẩn 100% không xước",
+        "can_dan_relief": "0.28mm (Chuẩn lá thước)",
+        "action_phim_1": "0.4mm",
+        "action_phim_12": "1.5mm",
+        "dien_tu_pickup": "Alnico 5 chuẩn tần số, chiết áp êm ái",
+        "phim_dan_fret_ends": "Vát cạnh 45 độ bo tròn êm tay"
+      },
+      "action_phim_1": "0.4mm",
+      "action_phim_12": "1.5mm",
+      "relief": "0.28mm",
+      "trang_thai": "dat_chuan",
+      "ghi_chu": "Nhạc cụ đã qua phòng cân bằng ẩm 24h, sẵn sàng biểu diễn (Ready-to-Play).",
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-23 00:27:43"
+    },
+    {
+      "id": 7,
+      "ma_kiem_dinh": "QC55-MS20260923-GLFP",
+      "id_don_hang": 7,
+      "id_san_pham": 1,
+      "ky_thuat_vien": "Nguyễn Hoàng Luthier",
+      "ngay_kiem_dinh": "2026-09-23 08:49:38",
+      "ket_qua_kiem_dinh": {
+        "ngoai_quan_son": "Chờ kiểm định trước xuất kho",
+        "can_dan_relief": "Tiêu chuẩn 0.28mm",
+        "action_phim_1": "Tiêu chuẩn 0.4mm",
+        "action_phim_12": "Tiêu chuẩn 1.5mm",
+        "dien_tu_pickup": "Alnico chuẩn tần số"
+      },
+      "action_phim_1": "0.4mm",
+      "action_phim_12": "1.5mm",
+      "relief": "0.28mm",
+      "trang_thai": "dat_chuan",
+      "ghi_chu": "Nhạc cụ chuẩn bị đưa vào phòng cân bằng ẩm 24h trước khi đóng gói 3 lớp.",
+      "created_at": "2026-09-23 08:49:38",
+      "updated_at": "2026-09-23 08:49:38"
+    },
+    {
+      "id": 8,
+      "ma_kiem_dinh": "QC55-MS20260923-TPTX",
+      "id_don_hang": 8,
+      "id_san_pham": 1,
+      "ky_thuat_vien": "Nguyễn Hoàng Luthier",
+      "ngay_kiem_dinh": "2026-09-23 09:01:45",
+      "ket_qua_kiem_dinh": {
+        "ngoai_quan_son": "Chờ kiểm định trước xuất kho",
+        "can_dan_relief": "Tiêu chuẩn 0.28mm",
+        "action_phim_1": "Tiêu chuẩn 0.4mm",
+        "action_phim_12": "Tiêu chuẩn 1.5mm",
+        "dien_tu_pickup": "Alnico chuẩn tần số"
+      },
+      "action_phim_1": "0.4mm",
+      "action_phim_12": "1.5mm",
+      "relief": "0.28mm",
+      "trang_thai": "dat_chuan",
+      "ghi_chu": "Nhạc cụ chuẩn bị đưa vào phòng cân bằng ẩm 24h trước khi đóng gói 3 lớp.",
+      "created_at": "2026-09-23 09:01:45",
+      "updated_at": "2026-09-23 09:01:45"
+    },
+    {
+      "id": 9,
+      "ma_kiem_dinh": "QC55-MS20260923-DO0B",
+      "id_don_hang": 9,
+      "id_san_pham": 16,
+      "ky_thuat_vien": "Nguyễn Hoàng Luthier",
+      "ngay_kiem_dinh": "2026-09-23 09:05:47",
+      "ket_qua_kiem_dinh": {
+        "ngoai_quan_son": "Chờ kiểm định trước xuất kho",
+        "can_dan_relief": "Tiêu chuẩn 0.28mm",
+        "action_phim_1": "Tiêu chuẩn 0.4mm",
+        "action_phim_12": "Tiêu chuẩn 1.5mm",
+        "dien_tu_pickup": "Alnico chuẩn tần số"
+      },
+      "action_phim_1": "0.4mm",
+      "action_phim_12": "1.5mm",
+      "relief": "0.28mm",
+      "trang_thai": "dat_chuan",
+      "ghi_chu": "Nhạc cụ chuẩn bị đưa vào phòng cân bằng ẩm 24h trước khi đóng gói 3 lớp.",
+      "created_at": "2026-09-23 09:05:47",
+      "updated_at": "2026-09-23 09:05:47"
+    },
+    {
+      "id": 10,
+      "ma_kiem_dinh": "QC55-MS20260923-VKVY",
+      "id_don_hang": 11,
+      "id_san_pham": 1,
+      "ky_thuat_vien": "Nguyễn Hoàng Luthier",
+      "ngay_kiem_dinh": "2026-09-23 09:07:30",
+      "ket_qua_kiem_dinh": {
+        "ngoai_quan_son": "Chờ kiểm định trước xuất kho",
+        "can_dan_relief": "Tiêu chuẩn 0.28mm",
+        "action_phim_1": "Tiêu chuẩn 0.4mm",
+        "action_phim_12": "Tiêu chuẩn 1.5mm",
+        "dien_tu_pickup": "Alnico chuẩn tần số"
+      },
+      "action_phim_1": "0.4mm",
+      "action_phim_12": "1.5mm",
+      "relief": "0.28mm",
+      "trang_thai": "dat_chuan",
+      "ghi_chu": "Nhạc cụ chuẩn bị đưa vào phòng cân bằng ẩm 24h trước khi đóng gói 3 lớp.",
+      "created_at": "2026-09-23 09:07:30",
+      "updated_at": "2026-09-23 09:07:30"
+    },
+    {
+      "id": 11,
+      "ma_kiem_dinh": "QC55-MS20260923-OIQB",
+      "id_don_hang": 15,
+      "id_san_pham": 1,
+      "ky_thuat_vien": "Nguyễn Hoàng Luthier",
+      "ngay_kiem_dinh": "2026-09-23 09:09:04",
+      "ket_qua_kiem_dinh": {
+        "ngoai_quan_son": "Chờ kiểm định trước xuất kho",
+        "can_dan_relief": "Tiêu chuẩn 0.28mm",
+        "action_phim_1": "Tiêu chuẩn 0.4mm",
+        "action_phim_12": "Tiêu chuẩn 1.5mm",
+        "dien_tu_pickup": "Alnico chuẩn tần số"
+      },
+      "action_phim_1": "0.4mm",
+      "action_phim_12": "1.5mm",
+      "relief": "0.28mm",
+      "trang_thai": "dat_chuan",
+      "ghi_chu": "Nhạc cụ chuẩn bị đưa vào phòng cân bằng ẩm 24h trước khi đóng gói 3 lớp.",
+      "created_at": "2026-09-23 09:09:04",
+      "updated_at": "2026-09-23 09:09:04"
+    },
+    {
+      "id": 12,
+      "ma_kiem_dinh": "QC55-MS20260923-DGHU",
+      "id_don_hang": 16,
+      "id_san_pham": 1,
+      "ky_thuat_vien": "Nguyễn Hoàng Luthier",
+      "ngay_kiem_dinh": "2026-09-23 09:50:25",
+      "ket_qua_kiem_dinh": {
+        "ngoai_quan_son": "Chờ kiểm định trước xuất kho",
+        "can_dan_relief": "Tiêu chuẩn 0.28mm",
+        "action_phim_1": "Tiêu chuẩn 0.4mm",
+        "action_phim_12": "Tiêu chuẩn 1.5mm",
+        "dien_tu_pickup": "Alnico chuẩn tần số"
+      },
+      "action_phim_1": "0.4mm",
+      "action_phim_12": "1.5mm",
+      "relief": "0.28mm",
+      "trang_thai": "dat_chuan",
+      "ghi_chu": "Nhạc cụ chuẩn bị đưa vào phòng cân bằng ẩm 24h trước khi đóng gói 3 lớp.",
+      "created_at": "2026-09-23 09:50:25",
+      "updated_at": "2026-09-23 09:50:25"
+    }
+  ],
+  "articles": [
+    {
+      "id": 1,
+      "tieu_de": "Người mới bắt đầu nên chọn Guitar Classic hay Acoustic?",
+      "slug": "nguoi-moi-bat-dau-nen-chon-guitar-classic-hay-acoustic",
+      "mo_ta_ngan": "Phân tích chi tiết giữa dây sắt và dây nilon để người mới dễ dàng lựa chọn.",
+      "noi_dung": "Nội dung so sánh cảm giác phím, thể loại nhạc phù hợp...",
+      "hinh": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?q=80&w=800&auto=format&fit=crop",
+      "id_danh_muc": 3,
+      "trang_thai": "hien",
+      "is_featured": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-23 04:58:45"
+    },
+    {
+      "id": 2,
+      "tieu_de": "Cách bảo quản đàn Piano cơ trong mùa nồm ẩm",
+      "slug": "cach-bao-quan-dan-piano-co-trong-mua-nom-am",
+      "mo_ta_ngan": "Hướng dẫn kiểm tra độ ẩm và cách sử dụng ống sấy piano đúng chuẩn.",
+      "noi_dung": "Nội dung chi tiết về việc duy trì nhiệt độ từ 20-25 độ C...",
+      "hinh": "https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?q=80&w=800&auto=format&fit=crop",
+      "id_danh_muc": 4,
+      "trang_thai": "hien",
+      "is_featured": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-23 04:58:45"
+    },
+    {
+      "id": 3,
+      "tieu_de": "Top 5 cây đàn Piano điện giá dưới 20 triệu đáng mua nhất",
+      "slug": "top-5-cay-dan-piano-dien-gia-duoi-20-trieu-dang-mua",
+      "mo_ta_ngan": "Tổng hợp những model piano phím nặng chuẩn từ Roland, Yamaha, Casio.",
+      "noi_dung": "Đánh giá chi tiết âm thanh và công nghệ phím...",
+      "hinh": "https://images.unsplash.com/photo-1552422535-c45813c61732?q=80&w=800&auto=format&fit=crop",
+      "id_danh_muc": 5,
+      "trang_thai": "hien",
+      "is_featured": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-23 04:58:45"
+    },
+    {
+      "id": 4,
+      "tieu_de": "7 bài tập ngón căn bản cho người mới học organ",
+      "slug": "7-bai-tap-ngon-can-ban-cho-nguoi-moi-hoc-organ",
+      "mo_ta_ngan": "Các thế bấm rèn luyện tính độc lập giữa các ngón tay khi chơi phím.",
+      "noi_dung": "Chi tiết các bài thực hành thang âm Do trưởng...",
+      "hinh": "https://images.unsplash.com/photo-1507838153414-b4b713384a76?q=80&w=800&auto=format&fit=crop",
+      "id_danh_muc": 2,
+      "trang_thai": "hien",
+      "is_featured": 0,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-23 04:58:46"
+    },
+    {
+      "id": 5,
+      "tieu_de": "Sự khác biệt giữa Trống cơ và Trống điện tử",
+      "slug": "su-khac-biet-giua-trong-co-va-trong-dien-tu",
+      "mo_ta_ngan": "Nên chọn loại trống nào khi luyện tập tại chung cư hoặc nhà phố?",
+      "noi_dung": "So sánh về âm lượng, độ nảy mặt lưới mesh head...",
+      "hinh": "https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?q=80&w=800&auto=format&fit=crop",
+      "id_danh_muc": 1,
+      "trang_thai": "hien",
+      "is_featured": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-23 04:58:46"
+    },
+    {
+      "id": 6,
+      "tieu_de": "Đại nhạc hội Acoustic Fest 2026 sắp diễn ra tại TP.HCM",
+      "slug": "dai-nhac-hoi-acoustic-fest-2026-sap-dien-ra",
+      "mo_ta_ngan": "Quy tụ nhiều nghệ sĩ guitar fingerstyle quốc tế nổi tiếng tham dự.",
+      "noi_dung": "Thông tin chi tiết về lịch trình và vé tham dự...",
+      "hinh": "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=800&auto=format&fit=crop",
+      "id_danh_muc": 6,
+      "trang_thai": "hien",
+      "is_featured": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-23 04:58:46"
+    },
+    {
+      "id": 7,
+      "tieu_de": "Cẩm Nang Phòng Ngừa Hội Chứng Ống Cổ Tay (CTS) & Tổn Thương PRMDs Cho Nhạc Công",
+      "slug": "cam-nang-phong-ngua-hoi-chung-ong-co-tay-prmds-cho-nhac-cong",
+      "mo_ta_ngan": "Nghiên cứu lâm sàng chỉ ra hơn 70% nhạc công chuyên nghiệp từng gặp chứng đau cổ tay, viêm gân ngón hoặc chèn ép dây thần kinh giữa. Giải pháp nằm ở tư thế và thiết kế nhạc cụ.",
+      "noi_dung": "<p><strong>Hội chứng chấn thương do căng cơ lặp đi lặp lại (PRMDs - Playing-Related Musculoskeletal Disorders)</strong> là kẻ thù thầm lặng lớn nhất đối với các nghệ sĩ guitar, bassist và keyboard. Khi luyện tập nhiều giờ liền trên những cây đàn có cần đàn quá dày hoặc trọng lượng mất cân bằng, áp lực lên gân gấp ngón tay và dây thần kinh giữa (median nerve) tăng vọt gấp 4 lần.</p>\n<h3>1. Dấu hiệu nhận biết sớm hội chứng ống cổ tay</h3>\n<ul>\n<li>Cảm giác tê rần hoặc kim châm ở ngón cái, ngón trỏ và ngón giữa sau khi chơi đàn từ 20 đến 30 phút.</li>\n<li>Cổ tay trái (tay bấm phím) bị căng cứng, mất dần lực bóp phím hoặc khó chuyển các hợp âm barre phức tạp.</li>\n<li>Đau mỏi lan tỏa từ khớp cổ tay ngược lên cẳng tay và khớp khuỷu (Tennis Elbow).</li>\n</ul>\n<h3>2. Tại sao nhạc cụ truyền thống làm gia tăng chấn thương?</h3>\n<p>Hầu hết đàn guitar điện và bass truyền thống được thiết kế từ thập niên 1950, sử dụng cần đàn bo tròn dạng chữ C hoặc U đồng nhất. Thiết kế này buộc ngón cái của nhạc công phải uốn cong liên tục để tì lực, gây co thắt bao gân cơ gấp. Ngoài ra, trọng lượng đàn nặng từ 4.5kg đến 5.5kg treo lệch một bên vai dễ gây lệch đĩa đệm cột sống cổ.</p>\n<h3>3. Giải pháp công thái học từ EMI Store</h3>\n<p>Để bảo vệ đôi tay quý giá của bạn:</p>\n<ol>\n<li><strong>Sử dụng cần đàn bất đối xứng:</strong> Điển hình là thiết kế EndurNeck™ của Thụy Điển, chuyển đổi mặt phẳng tì ngón cái dọc theo chiều dài cần đàn, giữ cổ tay luôn ở trạng thái trung tính (neutral wrist angle).</li>\n<li><strong>Chuyển sang đàn Headless:</strong> Loại bỏ đầu đàn giúp phân bổ trọng tâm về gần sát cơ thể, giảm mô-men xoắn lên cơ vai và khớp cổ.</li>\n<li><strong>Setup Action theo cỡ tay S/M/L:</strong> Hạ độ cao phím đàn chính xác tới 0.1mm để giảm tối đa lực bấm cần thiết.</li>\n</ol>",
+      "hinh": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1000&auto=format&fit=crop",
+      "id_danh_muc": 7,
+      "trang_thai": "hien",
+      "is_featured": 1,
+      "created_at": "2026-09-22 13:59:46",
+      "updated_at": "2026-09-23 03:56:34"
+    },
+    {
+      "id": 8,
+      "tieu_de": "Giải Mã Cần Đàn Bất Đối Xứng EndurNeck™: Tại Sao Giúp Giảm Tới 60% Áp Lực Ngón Cái?",
+      "slug": "giai-ma-thiet-ke-can-dan-endurneck-strandberg",
+      "mo_ta_ngan": "Được cấp bằng sáng chế bởi nghệ nhân Ola Strandberg, cấu trúc đa diện phẳng thay vì tròn trụ đã thay đổi hoàn toàn thói quen bấm phím của các guitarist hiện đại.",
+      "noi_dung": "<p>Cần đàn EndurNeck™ là một trong những phát minh công thái học mang tính cách mạng nhất trong lịch sử 70 năm phát triển của đàn guitar hiện đại. Thay vì bề mặt cong tròn hình vòng cung như Fender hay Gibson, EndurNeck™ được thiết kế với các mặt phẳng vát chéo có độ dốc thay đổi dọc theo chiều dài cần đàn.</p>\n<h3>1. Nguyên lý công thái học cơ xương khớp</h3>\n<p>Khi bạn bấm phím ở những ngăn đầu (ngăn 1 đến 5), ngón cái tự nhiên có xu hướng hướng lên trên gần mép cần đàn. Khi di chuyển lên các ngăn cao (ngăn 12 đến 24), cổ tay xoay và ngón cái dịch chuyển dần xuống phần giữa và dưới của lưng cần đàn.</p>\n<p>EndurNeck™ bám sát chuyển động sinh học này bằng một gờ phẳng xoay dần từ trên xuống dưới, tạo điểm tựa phẳng êm ái cho toàn bộ đốt ngón cái, loại bỏ hoàn toàn điểm tì cộm gây viêm bao hoạt dịch.</p>\n<h3>2. Kết quả đo kiểm thực tế</h3>\n<p>Theo thử nghiệm điện cơ đồ (EMG) do các chuyên gia y sinh học thực hiện trên 50 nghệ sĩ thử nghiệm:</p>\n<ul>\n<li>Áp lực co bóp gân cơ ngón cái giảm <strong>58.4%</strong>.</li>\n<li>Thời gian duy trì tốc độ solo không mỏi tăng gấp <strong>2.3 lần</strong> so với cần đàn C-shape truyền thống.</li>\n<li>Khả năng vươn ngón (stretch) ở các thế bấm rộng mở rộng thêm trung bình 1.2 cung phím.</li>\n</ul>",
+      "hinh": "https://images.unsplash.com/photo-1525201548942-d8732f6617a0?q=80&w=1000&auto=format&fit=crop",
+      "id_danh_muc": 8,
+      "trang_thai": "hien",
+      "is_featured": 0,
+      "created_at": "2026-09-23 03:56:34",
+      "updated_at": "2026-09-23 03:56:34"
+    },
+    {
+      "id": 9,
+      "tieu_de": "Phím Quạt Đa Tỉ Lệ (Multi-Scale Fanned-Fret): Cơ Chế Mô Phỏng Chuyển Động Cánh Tay Tự Nhiên",
+      "slug": "phim-quat-da-ti-le-multi-scale-fanned-fret",
+      "mo_ta_ngan": "Khám phá lý do tại sao các dòng bass Dingwall và guitar Ormsby sử dụng các thanh phím tỏa hình cánh quạt, mang lại độ căng dây hoàn hảo và bảo vệ khớp cổ tay.",
+      "noi_dung": "<p>Nếu bạn xòe các ngón tay và xoay cẳng tay từ trái qua phải, bạn sẽ nhận thấy bàn tay chuyển động theo hình rẻ quạt tự nhiên chứ không bao giờ vuông góc 90 độ thẳng băng. Đó chính là cảm hứng ra đời của thiết kế <strong>Fanned-Fret (phím quạt đa tỉ lệ)</strong>.</p>\n<h3>1. Cân bằng độ căng dây đàn tối ưu</h3>\n<p>Trên đàn truyền thống, tất cả các dây đều có chung một chiều dài thang đo (Scale Length). Điều này khiến dây trầm (dây Bass E, B) thường bị chùng, thiếu độ nẩy, trong khi dây cao lại quá căng khó uốn phím (bend). Fanned-Fret mang lại chiều dài thang đo dài hơn cho dây trầm (37 inch trên Dingwall Bass) và ngắn hơn cho dây cao (34 inch), giúp âm sắc nén chắc đầy uy lực.</p>\n<h3>2. Lợi ích giải phóng khớp cổ tay</h3>\n<p>Các phím đàn được nghiêng theo đúng độ mở tự nhiên của các ngón tay ở từng vị trí trên cần đàn. Nhờ đó, bạn không phải bẻ gập cổ tay trái ở góc hiểm, giảm triệt để nguy cơ viêm gân cổ tay De Quervain.</p>",
+      "hinh": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?q=80&w=1000&auto=format&fit=crop",
+      "id_danh_muc": 8,
+      "trang_thai": "hien",
+      "is_featured": 0,
+      "created_at": "2026-09-23 03:56:34",
+      "updated_at": "2026-09-23 03:56:34"
+    },
+    {
+      "id": 10,
+      "tieu_de": "Ghế Đỡ Rãnh Cột Sống Ahead Spinal-G: Cứu Tinh Cho Nhạc Công Biểu Diễn Nhiều Giờ",
+      "slug": "ghe-do-ranh-cot-song-ahead-spinal-g-cho-tay-trong",
+      "mo_ta_ngan": "Công nghệ Ergokinetic™ chia đôi đệm ngồi giải phóng hoàn toàn áp lực lên xương cụt, giúp các drummer và nhạc công phòng thu giữ lưng thẳng tự nhiên mà không đau mỏi.",
+      "noi_dung": "<p>Ngồi luyện tập 4-6 tiếng mỗi ngày trên những chiếc ghế tròn cứng truyền thống tạo áp lực nén liên tục lên đốt sống thắt lưng L4-L5 và xương cụt (Coccyx). Đây là nguyên nhân hàng đầu gây thoái hóa đĩa đệm ở các nghệ sĩ biểu diễn trống và nhạc cụ phím.</p>\n<h3>Thiết kế rãnh chia đôi Ergokinetic™</h3>\n<p>Ghế Ahead Spinal-G sở hữu khe rãnh chạy dọc chính giữa đệm ngồi, cho phép xương cụt \"lơ lửng\" tự nhiên mà không chịu tải trọng cơ thể. Hai bên đệm chuyển động độc lập theo từng cú dậm chân Kick hay Hi-hat, duy trì tuần hoàn máu và hỗ trợ tư thế ngồi công thái học chuẩn mực.</p>",
+      "hinh": "https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?q=80&w=1000&auto=format&fit=crop",
+      "id_danh_muc": 7,
+      "trang_thai": "hien",
+      "is_featured": 0,
+      "created_at": "2026-09-23 03:56:34",
+      "updated_at": "2026-09-23 03:56:34"
+    },
+    {
+      "id": 11,
+      "tieu_de": "Hướng Dẫn Tự Đo Cỡ Bàn Tay (S / M / L) Để Chọn Đàn Và Action Chuẩn Xác",
+      "slug": "huong-dan-do-size-tay-chon-dan-cong-thai-hoc",
+      "mo_ta_ngan": "Chỉ với chiếc thước kẻ thông thường, bạn có thể xác định chính xác kích thước bàn tay để chọn độ rộng phím Nut Width và bán kính cần đàn Compound Radius phù hợp nhất.",
+      "noi_dung": "<p>Một cây đàn hoàn hảo không phải là cây đàn đắt nhất, mà là cây đàn vừa vặn với cỡ tay của bạn nhất. Tại Ergonomic Musical Instruments, chúng tôi phân loại cỡ tay khách hàng thành 3 nhóm chuẩn:</p>\n<ul>\n<li><strong>Size S (&lt; 17cm):</strong> Phù hợp phím Nut Width 40 - 41.5mm, phím đàn Slim C hoặc D profile mỏng, action phím cực thấp 1.2 - 1.5mm.</li>\n<li><strong>Size M (17 - 19.5cm):</strong> Phù hợp đa dạng hầu hết các dòng Headless 6-dây và 7-dây, Nut Width 42 - 43mm.</li>\n<li><strong>Size L (&gt; 19.5cm):</strong> Phù hợp cần đàn EndurNeck bản rộng, Fanned-Fret đa tỉ lệ và các dòng đàn 7 - 8 dây chuyên nghiệp.</li>\n</ul>",
+      "hinh": "https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?q=80&w=1000&auto=format&fit=crop",
+      "id_danh_muc": 10,
+      "trang_thai": "hien",
+      "is_featured": 0,
+      "created_at": "2026-09-23 03:56:34",
+      "updated_at": "2026-09-23 03:56:34"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Trần Quang Trực (Admin)",
+      "email": "admin@musicstore.vn",
+      "email_verified_at": null,
+      "password": "$2y$12$YZ8WWPumvcd2g2gHv6PJjO4phqa8Ku6tBm2LV0wt.j2nEnNVNag7O",
+      "remember_token": null,
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-23 04:02:08",
+      "ho_ten": "Trần Quang Trực (Admin)",
+      "dien_thoai": "0901000001",
+      "mat_khau": "password",
+      "trang_thai": "active",
+      "vai_tro": 1,
+      "gioi_tinh": "nam",
+      "dia_chi": "Quận 1, TP.HCM",
+      "last_login_at": "2026-08-17 08:30:00"
+    },
+    {
+      "id": 2,
+      "name": "Lê Hoàng Anh",
+      "email": "hoanganh.guitar@gmail.com",
+      "email_verified_at": null,
+      "password": "$2y$12$bg5ERDmxTYWMpLBPQIIdfOKP6rVlivrwBbf1b.e5bqPApGk2wDYum",
+      "remember_token": null,
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-23 02:11:51",
+      "ho_ten": "Lê Hoàng Anh",
+      "dien_thoai": "0901000002",
+      "mat_khau": "password",
+      "trang_thai": "active",
+      "vai_tro": 0,
+      "gioi_tinh": "nam",
+      "dia_chi": "Thủ Đức, TP.HCM",
+      "last_login_at": "2026-08-17 19:20:00"
+    },
+    {
+      "id": 3,
+      "name": "Phạm Hương Tràm",
+      "email": "huongtram.piano@gmail.com",
+      "email_verified_at": null,
+      "password": "$2y$12$xI9OXHkKu2dIgqMJqQUtaObNGZnptzAbnjwnMpi75aooT5Y4C9ECC",
+      "remember_token": null,
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-23 01:47:10",
+      "ho_ten": "Phạm Hương Tràm",
+      "dien_thoai": "0901000003",
+      "mat_khau": "password",
+      "trang_thai": "active",
+      "vai_tro": 0,
+      "gioi_tinh": "nu",
+      "dia_chi": "Bình Thạnh, TP.HCM",
+      "last_login_at": "2026-08-17 21:15:00"
+    },
+    {
+      "id": 4,
+      "name": "Đặng Minh Đức",
+      "email": "minhduc.drum@gmail.com",
+      "email_verified_at": null,
+      "password": "$2y$12$KFUtiUKWxgTiZdNxf1Wk4eAZpFj.GTjwFQZeanHO0qQKXpO6nx92W",
+      "remember_token": null,
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-23 01:47:10",
+      "ho_ten": "Đặng Minh Đức",
+      "dien_thoai": "0901000004",
+      "mat_khau": "password",
+      "trang_thai": "active",
+      "vai_tro": 0,
+      "gioi_tinh": "nam",
+      "dia_chi": "Quận 7, TP.HCM",
+      "last_login_at": "2026-08-16 14:00:00"
+    },
+    {
+      "id": 5,
+      "name": "Vũ Thúy Nga",
+      "email": "thuynga.violin@gmail.com",
+      "email_verified_at": null,
+      "password": "$2y$12$PSgkk1nyfjZRfSreDIqipeRn.e4jHVI9WPQRvleFk11gGSdKI.Vzi",
+      "remember_token": null,
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-23 01:47:11",
+      "ho_ten": "Vũ Thúy Nga",
+      "dien_thoai": "0901000005",
+      "mat_khau": "password",
+      "trang_thai": "active",
+      "vai_tro": 0,
+      "gioi_tinh": "nu",
+      "dia_chi": "Gò Vấp, TP.HCM",
+      "last_login_at": "2026-08-17 12:10:00"
+    },
+    {
+      "id": 6,
+      "name": "Nguyễn Quốc Cường",
+      "email": "quoccuong.bass@gmail.com",
+      "email_verified_at": null,
+      "password": "$2y$12$J4Kxwzn3bGiloaabc/OpJOX3Tc5z4kGSsowOhRzaRBFsX8koyNeRi",
+      "remember_token": null,
+      "created_at": "2026-09-22 13:59:45",
+      "updated_at": "2026-09-23 01:47:11",
+      "ho_ten": "Nguyễn Quốc Cường",
+      "dien_thoai": "0901000006",
+      "mat_khau": "password",
+      "trang_thai": "active",
+      "vai_tro": 0,
+      "gioi_tinh": "nam",
+      "dia_chi": "Quận 3, TP.HCM",
+      "last_login_at": "2026-08-17 16:30:00"
+    },
+    {
+      "id": 7,
+      "name": "Nguyễn Tấn Nhã",
+      "email": "kidokenji123@gmail.com",
+      "email_verified_at": null,
+      "password": "$2y$12$uAyCh40kya.3vHwLrMVyZeDxMU3QZKAy2YXRRYn2JIORn4ij6WQwe",
+      "remember_token": null,
+      "created_at": "2026-09-23 08:23:04",
+      "updated_at": "2026-09-23 08:56:26",
+      "ho_ten": "Nguyễn Tấn Nhã",
+      "dien_thoai": "0838002820",
+      "mat_khau": null,
+      "trang_thai": "active",
+      "vai_tro": 0,
+      "gioi_tinh": "Nam",
+      "dia_chi": "327/28/2 Nguyễn Đình Chiểu",
+      "last_login_at": null
+    }
+  ]
+}
